@@ -1,10 +1,10 @@
 {
   "source": "@Khazix0918",
   "timezone": "Asia/Shanghai",
-  "checked_at": "2026-11-28 10:42",
-  "newest_post_id": "2126330602836349432",
+  "checked_at": "2026-11-30 16:32",
+  "newest_post_id": "2127239354338971897",
   "oldest_post_id": "2010583610324140081",
-  "coverage_note": "覆盖公开接口可见的 @Khazix0918 非转发帖，时间范围 2026-01-12 13:24 至 2026-11-27 23:01（Asia/Shanghai）。共入库 876 条（已合并 74 条同一帖的编辑快照；原始抓取 911 条，此后按例行监控新增 39 条）。账号公开 tweet_count 约 958；对 2026-01-12 之前、以及转发（is:retweet）的搜索与时间线查询均返回空，差额可能来自转发、已删除帖或接口不可见的更早内容，不编造未拉到的帖。2026-01-12 至 2026-11-18 期间按月分页已翻到没有 next_token；用户时间线交叉核对补上了少量搜索遗漏。X Article 均已回填标题、preview 与 article id。2026-11-19 起按例行监控追加新帖。",
+  "coverage_note": "覆盖公开接口可见的 @Khazix0918 非转发帖，时间范围 2026-01-12 13:24 至 2026-11-30 11:12（Asia/Shanghai）。共入库 877 条（已合并 74 条同一帖的编辑快照；原始抓取 911 条，此后按例行监控新增 40 条）。账号公开 tweet_count 约 958；对 2026-01-12 之前、以及转发（is:retweet）的搜索与时间线查询均返回空，差额可能来自转发、已删除帖或接口不可见的更早内容，不编造未拉到的帖。2026-01-12 至 2026-11-18 期间按月分页已翻到没有 next_token；用户时间线交叉核对补上了少量搜索遗漏。X Article 均已回填标题、preview 与 article id。2026-11-19 起按例行监控追加新帖。",
   "taxonomy": {
     "forms": [
       {
@@ -68,7 +68,7 @@
   },
   "counts": {
     "by_form": {
-      "article": 189,
+      "article": 190,
       "reply": 437,
       "main": 234,
       "note": 16
@@ -79,7 +79,7 @@
       "misc": 438,
       "model-review": 105,
       "hiring": 11,
-      "industry": 90,
+      "industry": 91,
       "creation": 23
     },
     "by_form_topic": {
@@ -87,7 +87,7 @@
         "tools": 63,
         "workflow": 35,
         "model-review": 25,
-        "industry": 55,
+        "industry": 56,
         "creation": 9,
         "hiring": 2
       },
@@ -112,12 +112,24 @@
         "misc": 16
       }
     },
-    "total": 876,
-    "articles": 189,
+    "total": 877,
+    "articles": 190,
     "raw_fetched": 911,
     "edit_snapshots_collapsed": 74
   },
   "items": [
+    {
+      "id": "2127239354338971897",
+      "created_at_shanghai": "2026-11-30 11:12",
+      "form": "article",
+      "topic": "industry",
+      "topic_secondary": null,
+      "title": "我去了中国AI公司最密集的街头，看到了一个被折叠的真实世界丨ChatGPT四周年特辑。",
+      "summary": "ChatGPT 上线四周年（2022年11月30日）之际，他去了北京海淀原点大厦的星巴克，随机采访这四年里普通人的生活变化。",
+      "url": "https://x.com/Khazix0918/status/2127239354338971897",
+      "article_url": "https://x.com/i/article/2127238464328658944",
+      "likes": 132
+    },
     {
       "id": "2126330602836349432",
       "created_at_shanghai": "2026-11-27 23:01",
