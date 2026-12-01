@@ -1,10 +1,10 @@
 {
   "source": "@Khazix0918",
   "timezone": "Asia/Shanghai",
-  "checked_at": "2026-12-01 14:36",
-  "newest_post_id": "2127636586569588762",
+  "checked_at": "2026-12-01 16:42",
+  "newest_post_id": "2127675246287421674",
   "oldest_post_id": "2010583610324140081",
-  "coverage_note": "覆盖公开接口可见的 @Khazix0918 非转发帖，时间范围 2026-01-12 13:24 至 2026-12-01 13:31（Asia/Shanghai）。共入库 892 条（已合并 78 条同一帖的编辑快照；原始抓取 911 条，此后按例行监控新增 55 条）。账号公开 tweet_count 约 978；对 2026-01-12 之前、以及转发（is:retweet）的搜索与时间线查询均返回空，差额可能来自转发、已删除帖或接口不可见的更早内容，不编造未拉到的帖。2026-01-12 至 2026-11-18 期间按月分页已翻到没有 next_token；用户时间线交叉核对补上了少量搜索遗漏。X Article 均已回填标题、preview 与 article id。2026-11-19 起按例行监控追加新帖。",
+  "coverage_note": "覆盖公开接口可见的 @Khazix0918 非转发帖，时间范围 2026-01-12 13:24 至 2026-12-01 16:04（Asia/Shanghai）。共入库 893 条（已合并 78 条同一帖的编辑快照；原始抓取 911 条，此后按例行监控新增 56 条）。账号公开 tweet_count 约 979；对 2026-01-12 之前、以及转发（is:retweet）的搜索与时间线查询均返回空，差额可能来自转发、已删除帖或接口不可见的更早内容，不编造未拉到的帖。2026-01-12 至 2026-11-18 期间按月分页已翻到没有 next_token；用户时间线交叉核对补上了少量搜索遗漏。X Article 均已回填标题、preview 与 article id。2026-11-19 起按例行监控追加新帖。",
   "taxonomy": {
     "forms": [
       {
@@ -69,12 +69,12 @@
   "counts": {
     "by_form": {
       "article": 191,
-      "reply": 448,
+      "reply": 449,
       "main": 237,
       "note": 16
     },
     "by_topic": {
-      "tools": 156,
+      "tools": 157,
       "workflow": 67,
       "misc": 438,
       "model-review": 106,
@@ -92,8 +92,8 @@
         "hiring": 2
       },
       "reply": {
+        "tools": 28,
         "workflow": 15,
-        "tools": 27,
         "misc": 375,
         "model-review": 21,
         "industry": 5,
@@ -112,12 +112,24 @@
         "misc": 16
       }
     },
-    "total": 892,
+    "total": 893,
     "articles": 191,
     "raw_fetched": 911,
     "edit_snapshots_collapsed": 78
   },
   "items": [
+    {
+      "id": "2127675246287421674",
+      "created_at_shanghai": "2026-12-01 16:04",
+      "form": "reply",
+      "topic": "tools",
+      "topic_secondary": "model-review",
+      "title": "@Yuziyyaa 产品很棒，模型很烂，不用",
+      "summary": "有人问他怎么看待 Grok Bot、为什么觉得很蠢，以及该怎么调教这些 Agent。他回应：产品很棒，模型很烂，不用。",
+      "url": "https://x.com/Khazix0918/status/2127675246287421674",
+      "article_url": null,
+      "likes": 1
+    },
     {
       "id": "2127636586569588762",
       "created_at_shanghai": "2026-12-01 13:31",
@@ -128,7 +140,7 @@
       "summary": "引用自己刚发的「神经病式 Prompt」展示优化结果：应用包体积降了 50% 到 8M，安装包从 6M 缩小 50% 到 2.6M，还找到一个启动相关 BUG，速度提升 93 倍、只需 22 毫秒。他接着补上自己最爱用的那句：「举一反三，继续从本质出发，遍历项目里可以极限优化和节省的地方」。配了一张界面截图。同一主帖另有两次编辑快照（先写「从本质出来」，终稿改为「从本质出发」），只保留终稿。",
       "url": "https://x.com/Khazix0918/status/2127636586569588762",
       "article_url": null,
-      "likes": 25
+      "likes": 81
     },
     {
       "id": "2127632683371295132",
@@ -140,7 +152,7 @@
       "summary": "昨天字节正式上线全模态音频模型 Seed Audio 1.5。他称之为音频领域的 Seedance：可同时输入视频、音频、图片和文字，一次生成对白、音效与配乐，支持原生分轨和音色情绪模仿，最长 6 分钟。文中演示视频翻译、参考视频或文本配音，以及最多 6 轨的音频分离，并与 UVR5 对比：效果接近、出得更快，但对提示词要求更高。",
       "url": "https://x.com/Khazix0918/status/2127632683371295132",
       "article_url": "https://x.com/i/article/2127630032197799936",
-      "likes": 33
+      "likes": 49
     },
     {
       "id": "2127601349508636933",
@@ -164,7 +176,7 @@
       "summary": "有人觉得拟人化调度虽对人友好，但仍是工程时代的分工，AI 时代不必设这么多角色。他回应：这些拟人化角色不是给 AI 看的，是给人类看的、方便自己理解，背后其实就是统一的 Agent。",
       "url": "https://x.com/Khazix0918/status/2127600548853731398",
       "article_url": null,
-      "likes": 2
+      "likes": 3
     },
     {
       "id": "2127599413153730643",
@@ -176,7 +188,7 @@
       "summary": "分享一条很好用的「神经病式 Prompt」，并说就像土豆姐讲的，要有想象力。配了一张截图。",
       "url": "https://x.com/Khazix0918/status/2127599413153730643",
       "article_url": null,
-      "likes": 158
+      "likes": 225
     },
     {
       "id": "2127598556647485497",
@@ -188,7 +200,7 @@
       "summary": "有人问这是哪个桌面端，他说是自己手搓的。",
       "url": "https://x.com/Khazix0918/status/2127598556647485497",
       "article_url": null,
-      "likes": 6
+      "likes": 7
     },
     {
       "id": "2127583175929123025",
@@ -200,7 +212,7 @@
       "summary": "调研主流 Agent 调度产品后，他认为预设好职位再直接 @，最符合普通人直觉，Agent 互相调度也更简单，人类回看也更容易理解。自己用了两三个代表，已经基本不再打开那几家桌面端 APP。配了两张界面截图。",
       "url": "https://x.com/Khazix0918/status/2127583175929123025",
       "article_url": null,
-      "likes": 74
+      "likes": 476
     },
     {
       "id": "2127582478533824917",
@@ -308,7 +320,7 @@
       "summary": "ChatGPT 上线四周年（2022年11月30日）之际，他去了北京海淀原点大厦的星巴克，随机采访这四年里普通人的生活变化。",
       "url": "https://x.com/Khazix0918/status/2127239354338971897",
       "article_url": "https://x.com/i/article/2127238464328658944",
-      "likes": 212
+      "likes": 228
     },
     {
       "id": "2126330602836349432",
@@ -320,7 +332,7 @@
       "summary": "@harsonlooooo 其实GPT的额度用不完了，还剩了重置卡，直接开了个goal烧额度用的= =只是复制到Antigravity做的截图演示，但是真要跑的话，肯定是得Carbon了",
       "url": "https://x.com/Khazix0918/status/2126330602836349432",
       "article_url": null,
-      "likes": 7
+      "likes": 15
     },
     {
       "id": "2126324185626734795",
@@ -332,7 +344,7 @@
       "summary": "核心思想：假设今天是这个产品诞生的第一天，但我们已经知道了当前所有真实需求、业务约束和产品形态。思考这个代码库在理想情况下应该是什么样子，然后通过安全、渐进、可验证的重构向该状态收敛。",
       "url": "https://x.com/Khazix0918/status/2126324185626734795",
       "article_url": null,
-      "likes": 3691
+      "likes": 5681
     },
     {
       "id": "2126301138291232796",
@@ -344,7 +356,7 @@
       "summary": "@MRCheng64817280 我直接用的我的CLAUDE.md，几乎没啥区别",
       "url": "https://x.com/Khazix0918/status/2126301138291232796",
       "article_url": null,
-      "likes": 3
+      "likes": 10
     },
     {
       "id": "2126294658431201385",
@@ -356,7 +368,7 @@
       "summary": "分享个Antigravity的小技巧。就是很多人不喜欢Antigravity的交互方式，就是模型一直闷头思考或者干活，一干就是2、3个小时一点信息不输出，然后突然给你个结论。。。但其实，你只需要在GEMINI.md里加一句话就可以了。",
       "url": "https://x.com/Khazix0918/status/2126294658431201385",
       "article_url": null,
-      "likes": 992
+      "likes": 1513
     },
     {
       "id": "2126163343023263893",
