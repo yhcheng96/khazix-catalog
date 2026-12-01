@@ -1,10 +1,10 @@
 {
   "source": "@Khazix0918",
   "timezone": "Asia/Shanghai",
-  "checked_at": "2026-12-01 10:44",
-  "newest_post_id": "2127583175929123025",
+  "checked_at": "2026-12-01 14:36",
+  "newest_post_id": "2127636586569588762",
   "oldest_post_id": "2010583610324140081",
-  "coverage_note": "覆盖公开接口可见的 @Khazix0918 非转发帖，时间范围 2026-01-12 13:24 至 2026-12-01 09:58（Asia/Shanghai）。共入库 886 条（已合并 76 条同一帖的编辑快照；原始抓取 911 条，此后按例行监控新增 49 条）。账号公开 tweet_count 约 970；对 2026-01-12 之前、以及转发（is:retweet）的搜索与时间线查询均返回空，差额可能来自转发、已删除帖或接口不可见的更早内容，不编造未拉到的帖。2026-01-12 至 2026-11-18 期间按月分页已翻到没有 next_token；用户时间线交叉核对补上了少量搜索遗漏。X Article 均已回填标题、preview 与 article id。2026-11-19 起按例行监控追加新帖。",
+  "coverage_note": "覆盖公开接口可见的 @Khazix0918 非转发帖，时间范围 2026-01-12 13:24 至 2026-12-01 13:31（Asia/Shanghai）。共入库 892 条（已合并 78 条同一帖的编辑快照；原始抓取 911 条，此后按例行监控新增 55 条）。账号公开 tweet_count 约 978；对 2026-01-12 之前、以及转发（is:retweet）的搜索与时间线查询均返回空，差额可能来自转发、已删除帖或接口不可见的更早内容，不编造未拉到的帖。2026-01-12 至 2026-11-18 期间按月分页已翻到没有 next_token；用户时间线交叉核对补上了少量搜索遗漏。X Article 均已回填标题、preview 与 article id。2026-11-19 起按例行监控追加新帖。",
   "taxonomy": {
     "forms": [
       {
@@ -68,56 +68,128 @@
   },
   "counts": {
     "by_form": {
-      "article": 190,
-      "reply": 445,
-      "main": 235,
+      "article": 191,
+      "reply": 448,
+      "main": 237,
       "note": 16
     },
     "by_topic": {
-      "tools": 153,
-      "workflow": 65,
+      "tools": 156,
+      "workflow": 67,
       "misc": 438,
-      "model-review": 105,
+      "model-review": 106,
       "hiring": 11,
       "industry": 91,
       "creation": 23
     },
     "by_form_topic": {
       "article": {
+        "model-review": 26,
         "industry": 56,
         "tools": 63,
         "workflow": 35,
-        "model-review": 25,
         "creation": 9,
         "hiring": 2
       },
+      "reply": {
+        "workflow": 15,
+        "tools": 27,
+        "misc": 375,
+        "model-review": 21,
+        "industry": 5,
+        "creation": 5
+      },
       "main": {
-        "tools": 65,
-        "workflow": 16,
+        "tools": 66,
+        "workflow": 17,
         "hiring": 9,
         "model-review": 59,
         "industry": 30,
         "creation": 9,
         "misc": 47
       },
-      "reply": {
-        "tools": 25,
-        "workflow": 14,
-        "misc": 375,
-        "model-review": 21,
-        "industry": 5,
-        "creation": 5
-      },
       "note": {
         "misc": 16
       }
     },
-    "total": 886,
-    "articles": 190,
+    "total": 892,
+    "articles": 191,
     "raw_fetched": 911,
-    "edit_snapshots_collapsed": 76
+    "edit_snapshots_collapsed": 78
   },
   "items": [
+    {
+      "id": "2127636586569588762",
+      "created_at_shanghai": "2026-12-01 13:31",
+      "form": "main",
+      "topic": "tools",
+      "topic_secondary": "workflow",
+      "title": "讲道理，这种还是有说法的...应用包体积降了50%到了8M，安装包从6M缩小了50%到了2.6M，启动速度找到了一个了BUG快了93倍只需要22毫秒了...然后再继续一句我最爱用的大杀器：“举一反三，继续从本质出发，遍历项目里可以极限优化和节省的地方”",
+      "summary": "引用自己刚发的「神经病式 Prompt」展示优化结果：应用包体积降了 50% 到 8M，安装包从 6M 缩小 50% 到 2.6M，还找到一个启动相关 BUG，速度提升 93 倍、只需 22 毫秒。他接着补上自己最爱用的那句：「举一反三，继续从本质出发，遍历项目里可以极限优化和节省的地方」。配了一张界面截图。同一主帖另有两次编辑快照（先写「从本质出来」，终稿改为「从本质出发」），只保留终稿。",
+      "url": "https://x.com/Khazix0918/status/2127636586569588762",
+      "article_url": null,
+      "likes": 25
+    },
+    {
+      "id": "2127632683371295132",
+      "created_at_shanghai": "2026-12-01 13:15",
+      "form": "article",
+      "topic": "model-review",
+      "topic_secondary": "creation",
+      "title": "字节上线全模态音频模型Seed Audio 1.5，音频创作也终于迎来了它的Seedance。",
+      "summary": "昨天字节正式上线全模态音频模型 Seed Audio 1.5。他称之为音频领域的 Seedance：可同时输入视频、音频、图片和文字，一次生成对白、音效与配乐，支持原生分轨和音色情绪模仿，最长 6 分钟。文中演示视频翻译、参考视频或文本配音，以及最多 6 轨的音频分离，并与 UVR5 对比：效果接近、出得更快，但对提示词要求更高。",
+      "url": "https://x.com/Khazix0918/status/2127632683371295132",
+      "article_url": "https://x.com/i/article/2127630032197799936",
+      "likes": 33
+    },
+    {
+      "id": "2127601349508636933",
+      "created_at_shanghai": "2026-12-01 11:11",
+      "form": "reply",
+      "topic": "workflow",
+      "topic_secondary": null,
+      "title": "@ChloeGalaxyKD Gemini：臣妾来试试",
+      "summary": "有人在「神经病式 Prompt」帖下说 Grok「臣妾做不到」。他回复让 Gemini 来试试。",
+      "url": "https://x.com/Khazix0918/status/2127601349508636933",
+      "article_url": null,
+      "likes": 1
+    },
+    {
+      "id": "2127600548853731398",
+      "created_at_shanghai": "2026-12-01 11:07",
+      "form": "reply",
+      "topic": "tools",
+      "topic_secondary": "workflow",
+      "title": "@donwood5 这些拟人化角色，不是给AI看的，是给人类看的，方便我理解，背后其实就是统一的Agent",
+      "summary": "有人觉得拟人化调度虽对人友好，但仍是工程时代的分工，AI 时代不必设这么多角色。他回应：这些拟人化角色不是给 AI 看的，是给人类看的、方便自己理解，背后其实就是统一的 Agent。",
+      "url": "https://x.com/Khazix0918/status/2127600548853731398",
+      "article_url": null,
+      "likes": 2
+    },
+    {
+      "id": "2127599413153730643",
+      "created_at_shanghai": "2026-12-01 11:03",
+      "form": "main",
+      "topic": "workflow",
+      "topic_secondary": null,
+      "title": "很好用的“神经病式Prompt”...就像土豆姐说的，要有想象力...🤣🤣🤣",
+      "summary": "分享一条很好用的「神经病式 Prompt」，并说就像土豆姐讲的，要有想象力。配了一张截图。",
+      "url": "https://x.com/Khazix0918/status/2127599413153730643",
+      "article_url": null,
+      "likes": 158
+    },
+    {
+      "id": "2127598556647485497",
+      "created_at_shanghai": "2026-12-01 10:59",
+      "form": "reply",
+      "topic": "tools",
+      "topic_secondary": null,
+      "title": "@fanjinglian 我自己手搓的..",
+      "summary": "有人问这是哪个桌面端，他说是自己手搓的。",
+      "url": "https://x.com/Khazix0918/status/2127598556647485497",
+      "article_url": null,
+      "likes": 6
+    },
     {
       "id": "2127583175929123025",
       "created_at_shanghai": "2026-12-01 09:58",
