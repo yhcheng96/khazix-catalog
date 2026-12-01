@@ -1,10 +1,10 @@
 {
   "source": "@Khazix0918",
   "timezone": "Asia/Shanghai",
-  "checked_at": "2026-11-30 16:32",
-  "newest_post_id": "2127239354338971897",
+  "checked_at": "2026-12-01 10:44",
+  "newest_post_id": "2127583175929123025",
   "oldest_post_id": "2010583610324140081",
-  "coverage_note": "覆盖公开接口可见的 @Khazix0918 非转发帖，时间范围 2026-01-12 13:24 至 2026-11-30 11:12（Asia/Shanghai）。共入库 877 条（已合并 74 条同一帖的编辑快照；原始抓取 911 条，此后按例行监控新增 40 条）。账号公开 tweet_count 约 958；对 2026-01-12 之前、以及转发（is:retweet）的搜索与时间线查询均返回空，差额可能来自转发、已删除帖或接口不可见的更早内容，不编造未拉到的帖。2026-01-12 至 2026-11-18 期间按月分页已翻到没有 next_token；用户时间线交叉核对补上了少量搜索遗漏。X Article 均已回填标题、preview 与 article id。2026-11-19 起按例行监控追加新帖。",
+  "coverage_note": "覆盖公开接口可见的 @Khazix0918 非转发帖，时间范围 2026-01-12 13:24 至 2026-12-01 09:58（Asia/Shanghai）。共入库 886 条（已合并 76 条同一帖的编辑快照；原始抓取 911 条，此后按例行监控新增 49 条）。账号公开 tweet_count 约 970；对 2026-01-12 之前、以及转发（is:retweet）的搜索与时间线查询均返回空，差额可能来自转发、已删除帖或接口不可见的更早内容，不编造未拉到的帖。2026-01-12 至 2026-11-18 期间按月分页已翻到没有 next_token；用户时间线交叉核对补上了少量搜索遗漏。X Article 均已回填标题、preview 与 article id。2026-11-19 起按例行监控追加新帖。",
   "taxonomy": {
     "forms": [
       {
@@ -69,13 +69,13 @@
   "counts": {
     "by_form": {
       "article": 190,
-      "reply": 437,
-      "main": 234,
+      "reply": 445,
+      "main": 235,
       "note": 16
     },
     "by_topic": {
-      "tools": 146,
-      "workflow": 63,
+      "tools": 153,
+      "workflow": 65,
       "misc": 438,
       "model-review": 105,
       "hiring": 11,
@@ -84,16 +84,16 @@
     },
     "by_form_topic": {
       "article": {
+        "industry": 56,
         "tools": 63,
         "workflow": 35,
         "model-review": 25,
-        "industry": 56,
         "creation": 9,
         "hiring": 2
       },
       "main": {
+        "tools": 65,
         "workflow": 16,
-        "tools": 64,
         "hiring": 9,
         "model-review": 59,
         "industry": 30,
@@ -101,8 +101,8 @@
         "misc": 47
       },
       "reply": {
-        "tools": 19,
-        "workflow": 12,
+        "tools": 25,
+        "workflow": 14,
         "misc": 375,
         "model-review": 21,
         "industry": 5,
@@ -112,12 +112,120 @@
         "misc": 16
       }
     },
-    "total": 877,
+    "total": 886,
     "articles": 190,
     "raw_fetched": 911,
-    "edit_snapshots_collapsed": 74
+    "edit_snapshots_collapsed": 76
   },
   "items": [
+    {
+      "id": "2127583175929123025",
+      "created_at_shanghai": "2026-12-01 09:58",
+      "form": "main",
+      "topic": "tools",
+      "topic_secondary": "workflow",
+      "title": "琢磨Agent调度层的交互很久，世面上的主流产品都调研了一圈，最后还是觉得，预设好职位，然后这种直接@的方式，是最符合普通人使用的直觉的，而且Agent互相调度起来也很简单，人类回看也很易于理解...",
+      "summary": "调研主流 Agent 调度产品后，他认为预设好职位再直接 @，最符合普通人直觉，Agent 互相调度也更简单，人类回看也更容易理解。自己用了两三个代表，已经基本不再打开那几家桌面端 APP。配了两张界面截图。",
+      "url": "https://x.com/Khazix0918/status/2127583175929123025",
+      "article_url": null,
+      "likes": 74
+    },
+    {
+      "id": "2127582478533824917",
+      "created_at_shanghai": "2026-12-01 09:56",
+      "form": "reply",
+      "topic": "tools",
+      "topic_secondary": "workflow",
+      "title": "@kucaojx 其实再在上面包一层就可以了",
+      "summary": "有人觉得还是需要编排调度、懒得自己 @。他回应其实再在上面包一层就可以了。",
+      "url": "https://x.com/Khazix0918/status/2127582478533824917",
+      "article_url": null,
+      "likes": 0
+    },
+    {
+      "id": "2127581773316198816",
+      "created_at_shanghai": "2026-12-01 09:53",
+      "form": "reply",
+      "topic": "tools",
+      "topic_secondary": null,
+      "title": "@malfoy54899364 我喜欢自己搓...解压...😂",
+      "summary": "有人问为什么不用开源的 cindy。他说喜欢自己搓，解压。",
+      "url": "https://x.com/Khazix0918/status/2127581773316198816",
+      "article_url": null,
+      "likes": 2
+    },
+    {
+      "id": "2127581643959570712",
+      "created_at_shanghai": "2026-12-01 09:52",
+      "form": "reply",
+      "topic": "tools",
+      "topic_secondary": null,
+      "title": "@harris_ave12817 就是感觉太复杂了，交互不舒服，不好用，我才决定自己搓的= =",
+      "summary": "有人说从 herdr、t3、orca 折腾一圈都不怎么好用。他回应正是因为那些产品太复杂、交互不舒服、不好用，才决定自己搓。",
+      "url": "https://x.com/Khazix0918/status/2127581643959570712",
+      "article_url": null,
+      "likes": 2
+    },
+    {
+      "id": "2127581493824487507",
+      "created_at_shanghai": "2026-12-01 09:52",
+      "form": "reply",
+      "topic": "tools",
+      "topic_secondary": null,
+      "title": "@sfengqu 做的我自己满意了，大家有需要的话，到时候也可以开源",
+      "summary": "有人问这个客户端会不会发布。他说做的自己满意了，大家有需要的话到时候也可以开源。",
+      "url": "https://x.com/Khazix0918/status/2127581493824487507",
+      "article_url": null,
+      "likes": 3
+    },
+    {
+      "id": "2127576447670010229",
+      "created_at_shanghai": "2026-12-01 09:32",
+      "form": "reply",
+      "topic": "workflow",
+      "topic_secondary": "tools",
+      "title": "@deck_deco 不会，最基础的子Agent思路啊...",
+      "summary": "有人担心这样用会上下文丢失、用量倍增。他说不会，这就是最基础的子 Agent 思路。",
+      "url": "https://x.com/Khazix0918/status/2127576447670010229",
+      "article_url": null,
+      "likes": 0
+    },
+    {
+      "id": "2127575693223731285",
+      "created_at_shanghai": "2026-12-01 09:29",
+      "form": "reply",
+      "topic": "workflow",
+      "topic_secondary": "tools",
+      "title": "@toney_wu 在有些时候，纯自动化其实是反而麻烦的容易资源浪费的，比如说，让另一个模型一起独立出个方案，和请当顾问，和请帮忙审查，三者的逻辑是不一样的，出来的结果也完全不同",
+      "summary": "回应有人觉得完全自动化（如 Muse）更好、@ 的方式太工程思维：有些时候纯自动化反而麻烦、容易浪费资源；让另一个模型独立出方案、当顾问、帮忙审查，三者逻辑不同，结果也完全不同。",
+      "url": "https://x.com/Khazix0918/status/2127575693223731285",
+      "article_url": null,
+      "likes": 1
+    },
+    {
+      "id": "2127575314008244549",
+      "created_at_shanghai": "2026-12-01 09:27",
+      "form": "reply",
+      "topic": "tools",
+      "topic_secondary": null,
+      "title": "@blueskylh1 我自己手搓的...",
+      "summary": "有人问这是什么客户端，他说是自己手搓的。",
+      "url": "https://x.com/Khazix0918/status/2127575314008244549",
+      "article_url": null,
+      "likes": 0
+    },
+    {
+      "id": "2127575126535459262",
+      "created_at_shanghai": "2026-12-01 09:26",
+      "form": "reply",
+      "topic": "tools",
+      "topic_secondary": null,
+      "title": "@k1ng_049 不...反而用的最多，2天怼了3张重置卡...",
+      "summary": "有人问他这套自研 Agent 调度里是不是 GPT 最用不到。他否认，说反而用得最多，两天怼了 3 张重置卡。",
+      "url": "https://x.com/Khazix0918/status/2127575126535459262",
+      "article_url": null,
+      "likes": 0
+    },
     {
       "id": "2127239354338971897",
       "created_at_shanghai": "2026-11-30 11:12",
@@ -128,7 +236,7 @@
       "summary": "ChatGPT 上线四周年（2022年11月30日）之际，他去了北京海淀原点大厦的星巴克，随机采访这四年里普通人的生活变化。",
       "url": "https://x.com/Khazix0918/status/2127239354338971897",
       "article_url": "https://x.com/i/article/2127238464328658944",
-      "likes": 132
+      "likes": 212
     },
     {
       "id": "2126330602836349432",
