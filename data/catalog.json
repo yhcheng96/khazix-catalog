@@ -1,10 +1,10 @@
 {
   "source": "@Khazix0918",
   "timezone": "Asia/Shanghai",
-  "checked_at": "2026-12-02 10:39",
-  "newest_post_id": "2127685988885708866",
+  "checked_at": "2026-12-02 14:37",
+  "newest_post_id": "2127977232861974939",
   "oldest_post_id": "2010583610324140081",
-  "coverage_note": "覆盖公开接口可见的 @Khazix0918 非转发帖，时间范围 2026-01-12 13:24 至 2026-12-01 16:47（Asia/Shanghai）。共入库 894 条（已合并 78 条同一帖的编辑快照；原始抓取 911 条，此后按例行监控新增 57 条）。账号公开 tweet_count 约 980；对 2026-01-12 之前、以及转发（is:retweet）的搜索与时间线查询均返回空，差额可能来自转发、已删除帖或接口不可见的更早内容，不编造未拉到的帖。2026-01-12 至 2026-11-18 期间按月分页已翻到没有 next_token；用户时间线交叉核对补上了少量搜索遗漏。X Article 均已回填标题、preview 与 article id。2026-11-19 起按例行监控追加新帖。",
+  "coverage_note": "覆盖公开接口可见的 @Khazix0918 非转发帖，时间范围 2026-01-12 13:24 至 2026-12-02 12:04（Asia/Shanghai）。共入库 895 条（已合并 78 条同一帖的编辑快照；原始抓取 911 条，此后按例行监控新增 58 条）。账号公开 tweet_count 约 981；对 2026-01-12 之前、以及转发（is:retweet）的搜索与时间线查询均返回空，差额可能来自转发、已删除帖或接口不可见的更早内容，不编造未拉到的帖。2026-01-12 至 2026-11-18 期间按月分页已翻到没有 next_token；用户时间线交叉核对补上了少量搜索遗漏。X Article 均已回填标题、preview 与 article id。2026-11-19 起按例行监控追加新帖。",
   "taxonomy": {
     "forms": [
       {
@@ -68,14 +68,14 @@
   },
   "counts": {
     "by_form": {
-      "article": 191,
+      "article": 192,
       "reply": 450,
       "main": 237,
       "note": 16
     },
     "by_topic": {
       "tools": 158,
-      "workflow": 67,
+      "workflow": 68,
       "misc": 438,
       "model-review": 106,
       "hiring": 11,
@@ -84,10 +84,10 @@
     },
     "by_form_topic": {
       "article": {
+        "workflow": 36,
         "model-review": 26,
         "industry": 56,
         "tools": 63,
-        "workflow": 35,
         "creation": 9,
         "hiring": 2
       },
@@ -112,12 +112,24 @@
         "misc": 16
       }
     },
-    "total": 894,
-    "articles": 191,
+    "total": 895,
+    "articles": 192,
     "raw_fetched": 911,
     "edit_snapshots_collapsed": 78
   },
   "items": [
+    {
+      "id": "2127977232861974939",
+      "created_at_shanghai": "2026-12-02 12:04",
+      "form": "article",
+      "topic": "workflow",
+      "topic_secondary": null,
+      "title": "Prompt和Skill之后，我们可能都得学一点「AI管理学」。",
+      "summary": "接续几天前多模型协同长文里随口提出的「AI管理学」，他认为能力已可被即时调用，但人类驾驭能力增长极慢；若同时拥有 3000 个 Agent，验收与决策会把人压垮，错误也会被瞬间放大。他提出用「智能组织能力」衡量一个人能让多少智能持续、正确地创造价值，并展开六个维度：问题定义、系统抽象、真值构建、资源配置、制度设计与价值治理。结尾写到，人类仍需学习与实践，因为接下来要重新学习如何组织智能。",
+      "url": "https://x.com/Khazix0918/status/2127977232861974939",
+      "article_url": "https://x.com/i/article/2127976614151798785",
+      "likes": 323
+    },
     {
       "id": "2127685988885708866",
       "created_at_shanghai": "2026-12-01 16:47",
