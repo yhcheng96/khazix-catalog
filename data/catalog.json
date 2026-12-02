@@ -1,10 +1,10 @@
 {
   "source": "@Khazix0918",
   "timezone": "Asia/Shanghai",
-  "checked_at": "2026-12-01 16:42",
-  "newest_post_id": "2127675246287421674",
+  "checked_at": "2026-12-02 10:39",
+  "newest_post_id": "2127685988885708866",
   "oldest_post_id": "2010583610324140081",
-  "coverage_note": "覆盖公开接口可见的 @Khazix0918 非转发帖，时间范围 2026-01-12 13:24 至 2026-12-01 16:04（Asia/Shanghai）。共入库 893 条（已合并 78 条同一帖的编辑快照；原始抓取 911 条，此后按例行监控新增 56 条）。账号公开 tweet_count 约 979；对 2026-01-12 之前、以及转发（is:retweet）的搜索与时间线查询均返回空，差额可能来自转发、已删除帖或接口不可见的更早内容，不编造未拉到的帖。2026-01-12 至 2026-11-18 期间按月分页已翻到没有 next_token；用户时间线交叉核对补上了少量搜索遗漏。X Article 均已回填标题、preview 与 article id。2026-11-19 起按例行监控追加新帖。",
+  "coverage_note": "覆盖公开接口可见的 @Khazix0918 非转发帖，时间范围 2026-01-12 13:24 至 2026-12-01 16:47（Asia/Shanghai）。共入库 894 条（已合并 78 条同一帖的编辑快照；原始抓取 911 条，此后按例行监控新增 57 条）。账号公开 tweet_count 约 980；对 2026-01-12 之前、以及转发（is:retweet）的搜索与时间线查询均返回空，差额可能来自转发、已删除帖或接口不可见的更早内容，不编造未拉到的帖。2026-01-12 至 2026-11-18 期间按月分页已翻到没有 next_token；用户时间线交叉核对补上了少量搜索遗漏。X Article 均已回填标题、preview 与 article id。2026-11-19 起按例行监控追加新帖。",
   "taxonomy": {
     "forms": [
       {
@@ -69,12 +69,12 @@
   "counts": {
     "by_form": {
       "article": 191,
-      "reply": 449,
+      "reply": 450,
       "main": 237,
       "note": 16
     },
     "by_topic": {
-      "tools": 157,
+      "tools": 158,
       "workflow": 67,
       "misc": 438,
       "model-review": 106,
@@ -92,7 +92,7 @@
         "hiring": 2
       },
       "reply": {
-        "tools": 28,
+        "tools": 29,
         "workflow": 15,
         "misc": 375,
         "model-review": 21,
@@ -112,12 +112,24 @@
         "misc": 16
       }
     },
-    "total": 893,
+    "total": 894,
     "articles": 191,
     "raw_fetched": 911,
     "edit_snapshots_collapsed": 78
   },
   "items": [
+    {
+      "id": "2127685988885708866",
+      "created_at_shanghai": "2026-12-01 16:47",
+      "form": "reply",
+      "topic": "tools",
+      "topic_secondary": null,
+      "title": "@william_astra 是的，手搓自己用的",
+      "summary": "在上午那条 Agent 调度主帖下，有人问这个调度外壳是不是他自己做的。他回应：是的，手搓自己用的。",
+      "url": "https://x.com/Khazix0918/status/2127685988885708866",
+      "article_url": null,
+      "likes": 3
+    },
     {
       "id": "2127675246287421674",
       "created_at_shanghai": "2026-12-01 16:04",
