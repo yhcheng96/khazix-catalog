@@ -1,10 +1,10 @@
 {
   "source": "@Khazix0918",
   "timezone": "Asia/Shanghai",
-  "checked_at": "2026-12-02 14:37",
-  "newest_post_id": "2127977232861974939",
+  "checked_at": "2026-12-03 14:43",
+  "newest_post_id": "2128337495473766754",
   "oldest_post_id": "2010583610324140081",
-  "coverage_note": "覆盖公开接口可见的 @Khazix0918 非转发帖，时间范围 2026-01-12 13:24 至 2026-12-02 12:04（Asia/Shanghai）。共入库 895 条（已合并 78 条同一帖的编辑快照；原始抓取 911 条，此后按例行监控新增 58 条）。账号公开 tweet_count 约 981；对 2026-01-12 之前、以及转发（is:retweet）的搜索与时间线查询均返回空，差额可能来自转发、已删除帖或接口不可见的更早内容，不编造未拉到的帖。2026-01-12 至 2026-11-18 期间按月分页已翻到没有 next_token；用户时间线交叉核对补上了少量搜索遗漏。X Article 均已回填标题、preview 与 article id。2026-11-19 起按例行监控追加新帖。",
+  "coverage_note": "覆盖公开接口可见的 @Khazix0918 非转发帖，时间范围 2026-01-12 13:24 至 2026-12-03 11:56（Asia/Shanghai）。共入库 896 条（已合并 78 条同一帖的编辑快照；原始抓取 911 条，此后按例行监控新增 59 条）。账号公开 tweet_count 约 981；对 2026-01-12 之前、以及转发（is:retweet）的搜索与时间线查询均返回空，差额可能来自转发、已删除帖或接口不可见的更早内容，不编造未拉到的帖。2026-01-12 至 2026-11-18 期间按月分页已翻到没有 next_token；用户时间线交叉核对补上了少量搜索遗漏。X Article 均已回填标题、preview 与 article id。2026-11-19 起按例行监控追加新帖。",
   "taxonomy": {
     "forms": [
       {
@@ -68,7 +68,7 @@
   },
   "counts": {
     "by_form": {
-      "article": 192,
+      "article": 193,
       "reply": 450,
       "main": 237,
       "note": 16
@@ -79,14 +79,14 @@
       "misc": 438,
       "model-review": 106,
       "hiring": 11,
-      "industry": 91,
+      "industry": 92,
       "creation": 23
     },
     "by_form_topic": {
       "article": {
         "workflow": 36,
         "model-review": 26,
-        "industry": 56,
+        "industry": 57,
         "tools": 63,
         "creation": 9,
         "hiring": 2
@@ -112,12 +112,24 @@
         "misc": 16
       }
     },
-    "total": 895,
-    "articles": 192,
+    "total": 896,
+    "articles": 193,
     "raw_fetched": 911,
     "edit_snapshots_collapsed": 78
   },
   "items": [
+    {
+      "id": "2128337495473766754",
+      "created_at_shanghai": "2026-12-03 11:56",
+      "form": "article",
+      "topic": "industry",
+      "topic_secondary": "creation",
+      "title": "AI让VR再次伟大。",
+      "summary": "他是有 11 年经历的 VR 爱好者（手机盒、PICO 4、Quest 3、PICO 4 Ultra），提前拿到新发布的分体式 PICO Space Pro：头显 264g（约前代一半），双眼 4K Micro-OLED、中心 PPD 超 45，自研 Luna 芯片将透视延迟做到 10 毫秒以内并支持眼动对焦透视，PICO OS 6 可投 8K Mac 屏、连 PS5/Switch、看杜比并集成豆包。他真正想写的是 PICO World（互动 MR「抖音」，每条内容都是可走进去的 3D 世界）和已成熟的 PICO CLI，让 Agent 能生成 3D 资产、构建世界并真机调试。他认为过去十年 VR 陷入内容生产力跟不上消费力的死循环，硬件进步无法打破，而今 Fable 5.2、GPT-6.2 Astra 等 Agent 的 3D 能力已足够强。他用 Claude 装上 CLI，随口提出在霍格沃茨城堡内部做过山车（Unity、Codex、Tripo MCP、5080），眯了一会儿，凌晨 6 点半看到了第一稿，并把这种用自然语言、审美和想象力创造世界的方式称为 Vibe Worlding。16G+256G 售价 13499 元，并非走量产品，但是能实现幻想的产品。结尾写到：AI Will Make VR Great Again.",
+      "url": "https://x.com/Khazix0918/status/2128337495473766754",
+      "article_url": "https://x.com/i/article/2128335164401188864",
+      "likes": 57
+    },
     {
       "id": "2127977232861974939",
       "created_at_shanghai": "2026-12-02 12:04",
