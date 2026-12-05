@@ -400,7 +400,8 @@
           const payload = line.startsWith('data:') ? line.slice(5).trim() : line;
           if (!payload || payload === '[DONE]') continue;
           const message = JSON.parse(payload);
-          if (message.code && message.code !== 0) throw new Error(`豆包语音返回：${message.message || `错误码 ${message.code}`}`);
+          const code = Number(message.code ?? 0);
+          if (code !== 0) throw new Error(`豆包语音返回：${message.message || `错误码 ${message.code}`}`);
           if (typeof message.data === 'string' && message.data) {
             const binary = atob(message.data);
             const bytes = new Uint8Array(binary.length);
