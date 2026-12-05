@@ -798,3 +798,12 @@ body:has(.ai-dialog[open]) { overflow:hidden; }
   .ai-settings input,.ai-settings textarea { font-size:16px; }
   .links { gap:12px;flex-wrap:wrap;align-items:center; }
 }
+.header-actions { display:flex;align-items:center;gap:20px; }
+.ai-config-bar { display:flex;align-items:center;justify-content:space-between;gap:12px;font-size:12px;color:var(--muted); }
+#ai-settings-status { font-size:13px;color:var(--muted); }
+.ai-config-dialog { width:min(560px,calc(100% - 32px)); }
+@media(max-width:600px) {
+  .header-actions { gap:8px; }
+  .header-actions .source-link { display:none; }
+  #ai-global-settings { font-size:12px; }
+}

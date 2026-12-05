@@ -6,13 +6,13 @@
   <meta name="theme-color" content="#6642b8">
   <meta name="description" content="按主题与体裁，探索卡兹克的 AI 测评、工具分享与工作方法。">
   <title>卡兹克 · 内容目录</title>
-  <link rel="stylesheet" href="css/app.css?v=20261205-ai1">
+  <link rel="stylesheet" href="css/app.css?v=20261205-ai2">
 </head>
 <body>
   <a class="skip" href="#results">跳到内容</a>
   <header class="masthead wrap">
     <a class="brand" href="./" aria-label="卡兹克内容目录首页"><span class="brand-mark" aria-hidden="true">K</span><span>卡兹克<span class="brand-sub">内容目录</span></span></a>
-    <a class="source-link" href="https://x.com/Khazix0918" target="_blank" rel="noopener noreferrer">在 X 上关注 @Khazix0918 <span aria-hidden="true">↗</span></a>
+    <div class="header-actions"><button type="button" id="ai-global-settings" class="ai-trigger" disabled>AI 设置<span id="ai-config-state"> · 未配置</span></button><a class="source-link" href="https://x.com/Khazix0918" target="_blank" rel="noopener noreferrer">在 X 上关注 @Khazix0918 <span aria-hidden="true">↗</span></a></div>
   </header>
   <section class="hero wrap" aria-labelledby="intro-title">
     <div><p class="intro-label">一个关于 AI 的持续探索</p><h1 id="intro-title">好内容，值得再找到。</h1><p class="intro-copy">从模型测评到创作实践，按你关心的主题，重新发现卡兹克的公开分享。</p></div>
@@ -47,14 +47,7 @@
     <div class="ai-dialog-header"><div><p class="intro-label">OpenAI 阅读助手</p><h2 id="ai-heading">AI 总结</h2></div><button type="button" id="ai-close" class="ai-close" aria-label="关闭 AI 总结">×</button></div>
     <h3 id="ai-article-title"></h3>
     <p class="ai-hint" id="ai-source-note">基于目录摘要生成，未读取链接中的完整原文。</p>
-    <details id="ai-settings" class="ai-settings">
-      <summary>API 设置 <span id="ai-key-state">未配置</span></summary>
-      <label for="ai-key">OpenAI API Key</label>
-      <div class="ai-key-row"><input id="ai-key" type="password" autocomplete="off" spellcheck="false" placeholder="输入你自己的 API Key"><button type="button" id="ai-forget">清除密钥</button></div>
-      <p class="ai-hint">只保留在当前页面内存，刷新后清除。请求直接发送至 OpenAI，费用由该密钥所属账户承担。</p>
-      <label for="ai-model">模型</label><input id="ai-model" type="text" value="gpt-4.1-mini" autocomplete="off" spellcheck="false" aria-describedby="ai-model-help">
-      <p class="ai-hint" id="ai-model-help">可填写账户可用且支持 Responses API 和结构化输出的模型 ID。</p>
-    </details>
+    <div class="ai-config-bar"><span id="ai-active-model">尚未配置 API</span><button type="button" id="ai-edit-settings" class="ai-trigger">全局 API 设置</button></div>
     <details class="ai-settings" id="ai-source-settings"><summary>查看或补充总结素材</summary>
       <p id="ai-original-summary" class="ai-original-summary"></p>
       <label for="ai-fulltext">补充原文（可选）</label><textarea id="ai-fulltext" rows="5" maxlength="60000" placeholder="粘贴文章原文后，点击生成总结；留空则使用目录摘要。"></textarea>
@@ -64,7 +57,20 @@
     <p id="ai-status" role="status" aria-live="polite"></p>
     <div id="ai-output" class="ai-output" aria-busy="false"></div>
   </dialog>
+  <dialog class="ai-dialog ai-config-dialog" id="ai-settings-dialog" aria-labelledby="ai-settings-heading">
+    <div class="ai-dialog-header"><div><p class="intro-label">所有文章共用</p><h2 id="ai-settings-heading">全局 AI 设置</h2></div><button type="button" id="ai-settings-close" class="ai-close" aria-label="关闭 AI 设置">×</button></div>
+    <form id="ai-settings-form">
+      <div class="ai-settings">
+        <label for="ai-key">OpenAI API Key</label><input id="ai-key" type="password" autocomplete="off" spellcheck="false" placeholder="输入你自己的 API Key" required>
+        <label for="ai-model">模型</label><input id="ai-model" type="text" value="gpt-4.1-mini" autocomplete="off" spellcheck="false" required aria-describedby="ai-model-help">
+        <p class="ai-hint" id="ai-model-help">使用支持 Responses API 和结构化输出的模型 ID。</p>
+      </div>
+      <p class="ai-hint">保存后在当前浏览器中供所有文章共用，刷新或重新打开仍有效。密钥保存在本机浏览器，请在个人设备使用；可随时清除。请求直接发送至 OpenAI，费用由该密钥所属账户承担。</p>
+      <div class="ai-actions"><button type="submit" class="ai-primary" id="ai-save-settings">保存设置</button><button type="button" id="ai-forget">清除配置</button></div>
+      <p id="ai-settings-status" role="status" aria-live="polite"></p>
+    </form>
+  </dialog>
   <noscript><p class="error">请启用 JavaScript 以加载和筛选目录。</p></noscript>
-  <script src="js/app.js?v=20261205-ai1"></script>
+  <script src="js/app.js?v=20261205-ai2"></script>
 </body>
 </html>

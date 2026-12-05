@@ -23,7 +23,60 @@
     const dialog = $('ai-dialog');
     const byId = new Map(items.map((item) => [item.id,item]));
     const cache = new Map(), drafts = new Map();
-    let selected, pending = null;
+    let selected, pending = null, resumeAfterSettings = false;
+    const settingsDialog = $('ai-settings-dialog');
+    const storageKey = 'khazix-catalog.openai-settings.v1';
+    let config = {key:'',model:'gpt-4.1-mini'};
+    try {
+      const saved = JSON.parse(localStorage.getItem(storageKey));
+      if (saved && typeof saved.key === 'string' && typeof saved.model === 'string') config = {key:saved.key.trim(),model:saved.model.trim() || 'gpt-4.1-mini'};
+    } catch { /* Storage may be unavailable; settings can still be used in memory. */ }
+    function updateConfigState() {
+      $('ai-config-state').textContent = config.key ? ' · 已配置' : ' · 未配置';
+      $('ai-active-model').textContent = config.key ? `共用模型：${config.model}` : '尚未配置 API';
+    }
+    function openSettings(resume = false) {
+      resumeAfterSettings = resume;
+      $('ai-key').value = config.key;
+      $('ai-model').value = config.model;
+      $('ai-settings-status').textContent = '';
+      settingsDialog.showModal();
+      $(!config.key ? 'ai-key' : 'ai-model').focus();
+    }
+    $('ai-global-settings').disabled = false;
+    $('ai-global-settings').addEventListener('click',() => openSettings());
+    $('ai-edit-settings').addEventListener('click',() => openSettings(true));
+    $('ai-settings-close').addEventListener('click',() => settingsDialog.close());
+    settingsDialog.addEventListener('close',() => {$('ai-key').value = '';});
+    $('ai-settings-form').addEventListener('submit',(event) => {
+      event.preventDefault();
+      const key = $('ai-key').value.trim(), model = $('ai-model').value.trim();
+      if (!key || !model) {$('ai-settings-status').textContent = '请填写 API Key 和模型 ID。';return;}
+      const modelChanged = config.model !== model;
+      config = {key,model};
+      let persisted = true;
+      try {localStorage.setItem(storageKey,JSON.stringify(config));} catch {persisted = false;}
+      updateConfigState();
+      settingsDialog.close();
+      if (!persisted) {
+        status('浏览器未允许保存配置，本次页面内仍可供所有文章使用。');
+        if (!dialog.open) {settingsDialog.showModal();$('ai-settings-status').textContent = '浏览器未允许保存配置，本次页面内仍可供所有文章使用。';}
+      }
+      if (modelChanged) {$('ai-output').replaceChildren();$('ai-generate').textContent = '生成总结';}
+      if (resumeAfterSettings && dialog.open) generate();
+    });
+    $('ai-forget').addEventListener('click',() => {
+      cancel('已停止生成。');
+      config = {key:'',model:'gpt-4.1-mini'};
+      let removed = true;
+      try {localStorage.removeItem(storageKey);} catch {removed = false;}
+      $('ai-key').value = '';
+      $('ai-model').value = config.model;
+      cache.clear();
+      updateConfigState();
+      $('ai-settings-status').textContent = removed ? '已清除本浏览器保存的配置，所有文章均已停止使用该密钥。' : '已清除本页配置；浏览器存储不可用，请通过浏览器设置清除本站数据。';
+    });
+    updateConfigState();
     const fields = ['topics','key_points','details','actions','limitations'];
     const schema = {
       type:'object', additionalProperties:false,
@@ -35,7 +88,7 @@
       $('ai-status').dataset.error = String(error);
     }
     function busy(value) {
-      for (const id of ['ai-generate','ai-key','ai-model','ai-fulltext','ai-forget']) $(id).disabled = value;
+      for (const id of ['ai-generate','ai-fulltext','ai-edit-settings']) $(id).disabled = value;
       $('ai-cancel').hidden = !value;
       $('ai-output').setAttribute('aria-busy',String(value));
     }
@@ -60,9 +113,9 @@
     }
     async function generate() {
       if (!selected || pending) return;
-      const key = $('ai-key').value.trim(), model = $('ai-model').value.trim();
+      const {key,model} = config;
       if (!key || !model) {
-        $('ai-settings').open = true;
+        openSettings(true);
         status(!key ? '请先填写自己的 OpenAI API Key。' : '请填写模型 ID。',true);
         $(!key ? 'ai-key' : 'ai-model').focus();
         return;
@@ -75,7 +128,6 @@
       pending = request;
       const timeout = setTimeout(() => {request.timedOut = true;request.controller.abort();},90000);
       busy(true);
-      $('ai-settings').open = false;
       $('ai-source-settings').open = false;
       $('ai-output').replaceChildren();
       status('正在生成摘要与主题解读…');
@@ -120,18 +172,12 @@
     $('ai-close').addEventListener('click',() => dialog.close());
     dialog.addEventListener('close',() => cancel('已停止生成。'));
     dialog.addEventListener('cancel',() => cancel('已停止生成。'));
-    $('ai-forget').addEventListener('click',() => {
-      $('ai-key').value = '';
-      $('ai-key-state').textContent = '未配置';
-      status('密钥已从当前页面清除。');
-    });
-    $('ai-key').addEventListener('input',() => {$('ai-key-state').textContent = $('ai-key').value.trim() ? '仅本页使用' : '未配置';});
-    for (const id of ['ai-fulltext','ai-model']) $(id).addEventListener('input',() => {
+    $('ai-fulltext').addEventListener('input',() => {
       if (selected) drafts.set(selected.id,$('ai-fulltext').value);
       sourceNote();
       $('ai-output').replaceChildren();
       $('ai-generate').textContent = '生成总结';
-      status('配置或素材已修改，点击“生成总结”更新结果。');
+      status('素材已修改，点击“生成总结”更新结果。');
     });
     return (id) => {
       const item = byId.get(id);
@@ -146,13 +192,12 @@
       $('ai-output').replaceChildren();
       $('ai-generate').textContent = '生成总结';
       sourceNote();
-      const material = source(), model = $('ai-model').value.trim();
+      const material = source(), model = config.model;
       const saved = cache.get(JSON.stringify([id,material.text,model]));
-      $('ai-settings').open = !$('ai-key').value.trim();
       dialog.showModal();
       if (saved) {showResult(saved.result,saved.model,saved.label);status('已显示本页内生成的结果，未重新调用 API。');}
-      else if ($('ai-key').value.trim()) generate();
-      else {status('首次使用请配置 API Key，然后点击“生成总结”。');$('ai-key').focus();}
+      else if (config.key) generate();
+      else {status('请先完成全局 API 设置，保存后即可生成所有文章的总结。');openSettings(true);}
     };
   }
   function boot(data) {
@@ -282,7 +327,7 @@
     });
     window.addEventListener('popstate',() => {clearTimeout(timer);readState();render();});
     document.addEventListener('keydown',(event) => {
-      if (!$('ai-dialog').open && event.key === '/' && !event.metaKey && !event.ctrlKey && !event.altKey && !event.isComposing && !event.target.closest('input,textarea,select,[contenteditable]')) {event.preventDefault();q.focus();}
+      if (!$('ai-dialog').open && !$('ai-settings-dialog').open && event.key === '/' && !event.metaKey && !event.ctrlKey && !event.altKey && !event.isComposing && !event.target.closest('input,textarea,select,[contenteditable]')) {event.preventDefault();q.focus();}
     });
     const mobile = matchMedia('(max-width: 800px)');
     const adaptTopics = () => {$('topic-panel').open = !mobile.matches;};
