@@ -6,6 +6,7 @@
   const safeUrl = (value) => {
     try { const url = new URL(value); return /^https?:$/.test(url.protocol) ? url.href : '#'; } catch { return '#'; }
   };
+  const icon = (name) => `<svg class="ic" aria-hidden="true"><use href="#${name}"/></svg>`;
   function applyFilters(items, query, form, topic, scope = 'title') {
     const words = query.trim().toLowerCase().split(/\s+/).filter(Boolean);
     return items.filter((it) => (form === 'all' || it.form === form) &&
@@ -138,6 +139,8 @@
     } catch { /* Storage may be unavailable; settings can still be used in memory. */ }
     function updateConfigState() {
       $('ai-config-state').textContent = config.key ? ' · 已配置' : ' · 未配置';
+      $('ai-global-settings').classList.toggle('is-configured',Boolean(config.key));
+      $('ai-global-settings').setAttribute('aria-label',config.key ? 'AI 设置（已配置）' : 'AI 设置（未配置）');
       $('ai-active-model').textContent = config.key ? config.model : '尚未配置 API';
     }
     function updateCustomModel() {
@@ -338,16 +341,16 @@
     const counts = data.counts || {};
     const total = counts.total ?? items.length;
     const articleCount = counts.articles ?? counts.by_form?.article ?? items.filter((it) => it.form === 'article').length;
-    $('stats').innerHTML = `<div class="stat"><b>${escapeHtml(total)}</b>条公开分享</div><div class="stat"><b>${escapeHtml(articleCount)}</b>篇长文 / 文章</div>`;
+    $('stats').innerHTML = `<div class="stat"><b>${escapeHtml(total)}</b>条公开分享</div><div class="stat"><b>${escapeHtml(articleCount)}</b>篇深度长文</div>`;
     $('stats-detail').textContent = forms.map((f) => `${f.name} ${counts.by_form?.[f.id] ?? 0}`).join(' ｜ ');
     $('subtitle').textContent = `来源 ${data.source || '@Khazix0918'}；时间均为 ${data.timezone || 'Asia/Shanghai'}。${data.checked_at ? '数据校对于 ' + data.checked_at + '。' : ''}`;
     $('coverage').textContent = data.coverage_note || '';
     $('footer').textContent = `已收录 ${total} 条公开分享。原文在新窗口打开。`;
     const definition = (x) => `<div class="def"><strong>${escapeHtml(x.name)}</strong><p>${escapeHtml(x.definition)}</p></div>`;
     $('defs').innerHTML = `<div><h3>体裁</h3>${forms.map(definition).join('')}</div><div><h3>主题</h3>${topics.map(definition).join('')}</div>`;
-    const chip = (value,label) => `<button type="button" class="chip" data-value="${escapeHtml(value)}" aria-pressed="false"><span>${escapeHtml(label)}</span><span class="n"></span></button>`;
-    $('forms').innerHTML = chip('all','全部体裁') + forms.map((f) => chip(f.id,f.name)).join('');
-    $('topics').innerHTML = chip('all','全部主题') + topics.map((t) => chip(t.id,t.name)).join('');
+    const chip = (value,label,group) => `<button type="button" class="chip" data-value="${escapeHtml(value)}" aria-pressed="false">${icon(`${group}-${value}`)}<span>${escapeHtml(label)}</span><span class="n"></span></button>`;
+    $('forms').innerHTML = chip('all','全部','f') + forms.map((f) => chip(f.id,f.name,'f')).join('');
+    $('topics').innerHTML = chip('all','全部主题','t') + topics.map((t) => chip(t.id,t.name,'t')).join('');
     const q = $('q'), sort = $('sort'), scopeEl = $('search-scope');
     q.disabled = false; sort.disabled = false; scopeEl.disabled = false;
     let state, timer, composing = false;
@@ -387,16 +390,16 @@
       const after = summary.slice(index+word.length,index+word.length+48);
       return `<p class="search-match">摘要匹配：${index > 26 ? '…' : ''}${escapeHtml(before)}<mark>${escapeHtml(summary.slice(index,index+word.length))}</mark>${escapeHtml(after)}${index+word.length+48 < summary.length ? '…' : ''}</p>`;
     }
-    function card(it) {
+    function card(it,index) {
       const external = 'target="_blank" rel="noopener noreferrer"';
       const mainUrl = safeUrl(it.article_url || it.url);
-      return `<article class="card" data-form="${escapeHtml(it.form)}" data-id="${escapeHtml(it.id)}">
-        <div class="card-top"><span class="form-label">${escapeHtml(formName[it.form] || it.form)}</span><time class="date">${escapeHtml(it.created_at_shanghai)}</time><span class="likes">${escapeHtml(it.likes ?? 0)} 赞</span></div>
+      return `<article class="card card-enter" style="--i:${index}" data-form="${escapeHtml(it.form)}" data-id="${escapeHtml(it.id)}">
+        <div class="card-top"><span class="form-label">${icon(`f-${it.form}`)}${escapeHtml(formName[it.form] || it.form)}</span><time class="date">${icon('i-clock')}${escapeHtml(it.created_at_shanghai)}</time><span class="likes" aria-label="${escapeHtml(it.likes ?? 0)} 个赞">${icon('i-heart')}${escapeHtml(it.likes ?? 0)}</span></div>
         <h3><a href="${escapeHtml(mainUrl)}" ${external}>${escapeHtml(it.title)}</a></h3>
-        ${it.summary && it.summary !== it.title ? `<p class="sum" id="summary-${escapeHtml(it.id)}">${escapeHtml(it.summary)}</p><button type="button" class="summary-toggle" aria-expanded="false" aria-controls="summary-${escapeHtml(it.id)}" hidden>展开摘要</button>` : ''}
+        ${it.summary && it.summary !== it.title ? `<p class="sum" id="summary-${escapeHtml(it.id)}">${escapeHtml(it.summary)}</p><button type="button" class="summary-toggle" aria-expanded="false" aria-controls="summary-${escapeHtml(it.id)}" hidden><span>展开摘要</span>${icon('i-chev-down')}</button>` : ''}
         ${summaryMatch(it)}
-        <div class="card-bottom"><div class="tags"><span class="tag">${escapeHtml(topicName[it.topic] || it.topic)}</span>${it.topic_secondary ? `<span class="tag">次要：${escapeHtml(topicName[it.topic_secondary] || it.topic_secondary)}</span>` : ''}</div>
-        <div class="links"><button type="button" class="ai-trigger" data-ai-id="${escapeHtml(it.id)}">AI 总结</button><a href="${escapeHtml(mainUrl)}" ${external}>阅读原文 <span aria-hidden="true">↗</span></a></div></div></article>`;
+        <div class="card-bottom"><div class="tags"><span class="tag">${icon(`t-${it.topic}`)}${escapeHtml(topicName[it.topic] || it.topic)}</span>${it.topic_secondary ? `<span class="tag secondary">${icon(`t-${it.topic_secondary}`)}${escapeHtml(topicName[it.topic_secondary] || it.topic_secondary)}</span>` : ''}</div>
+        <div class="links"><button type="button" class="icon-btn ai-trigger" data-ai-id="${escapeHtml(it.id)}" data-tip="AI 总结" aria-label="AI 总结：${escapeHtml(it.title)}">${icon('i-sparkles')}</button><a class="icon-btn" href="${escapeHtml(mainUrl)}" ${external} data-tip="阅读原文" aria-label="阅读原文：${escapeHtml(it.title)}">${icon('i-arrow-out')}</a></div></div></article>`;
     }
     function updateSummaryToggles() {
       $('list').querySelectorAll('.sum').forEach((summary) => {
@@ -421,15 +424,16 @@
       const active = Boolean(state.q.trim() || state.form !== 'all' || state.topic !== 'all');
       $('result-title').textContent = state.topic === 'all' ? (state.form === 'all' ? '全部内容' : formName[state.form]) : topicName[state.topic];
       $('mobile-topic').textContent = topicName[state.topic] || '全部主题';
-      $('result-count').textContent = `共 ${filtered.length} 条${filtered.length ? `，本页 ${start+1}–${Math.min(start+PAGE_SIZE,filtered.length)} 条` : ''} · 时间均为 ${data.timezone || 'Asia/Shanghai'}`;
+      $('result-count').textContent = `共 ${filtered.length} 条${filtered.length ? ` · 本页 ${start+1}–${Math.min(start+PAGE_SIZE,filtered.length)}` : ''}`;
       $('active-filters').hidden = !active;
-      $('filter-description').textContent = [state.q.trim() ? `搜索“${state.q.trim()}”（${state.scope === 'all' ? '标题、摘要及链接' : '仅标题'}）` : '',formName[state.form],topicName[state.topic]].filter(Boolean).join(' / ');
-      $('list').innerHTML = filtered.length ? filtered.slice(start,start+PAGE_SIZE).map(card).join('') : '<div class="empty"><h3>暂时没有找到相关内容</h3><p>试试更短的关键词，或清空筛选重新探索。</p><button type="button" data-reset>查看全部内容</button></div>';
+      const tokens = [state.q.trim() ? `${icon('i-search')}“${escapeHtml(state.q.trim())}” · ${state.scope === 'all' ? '全文' : '标题'}` : '',formName[state.form] ? `${icon(`f-${state.form}`)}${escapeHtml(formName[state.form])}` : '',topicName[state.topic] ? `${icon(`t-${state.topic}`)}${escapeHtml(topicName[state.topic])}` : ''].filter(Boolean);
+      $('filter-description').innerHTML = tokens.map((token) => `<span class="filter-token">${token}</span>`).join('');
+      $('list').innerHTML = filtered.length ? filtered.slice(start,start+PAGE_SIZE).map(card).join('') : `<div class="empty">${icon('i-empty')}<h3>没有找到相关内容</h3><p>试试更短的关键词，或清空筛选重新探索。</p><button type="button" data-reset>查看全部内容</button></div>`;
       scheduleSummaryUpdate();
       $('list').setAttribute('aria-busy','false');
       $('pagination').hidden = pages <= 1;
       $('prev').disabled = state.page === 1; $('next').disabled = state.page === pages;
-      $('page-info').textContent = `第 ${state.page} / ${pages} 页`;
+      $('page-info').textContent = `${state.page} / ${pages}`;
       writeState(mode);
     }
     function change(patch, mode = 'push') {
@@ -460,7 +464,7 @@
       const expanded = button.getAttribute('aria-expanded') !== 'true';
       $(button.getAttribute('aria-controls')).classList.toggle('is-expanded',expanded);
       button.setAttribute('aria-expanded',String(expanded));
-      button.textContent = expanded ? '收起摘要' : '展开摘要';
+      button.querySelector('span').textContent = expanded ? '收起摘要' : '展开摘要';
       if (!expanded && button.getBoundingClientRect().top < 0) button.scrollIntoView({block:'nearest'});
     });
     for (const [id,delta] of [['prev',-1],['next',1]]) $(id).addEventListener('click',() => {
@@ -481,6 +485,13 @@
       const button = event.target.closest('[data-ai-id]');
       if (button) openAiSummary(button.dataset.aiId);
     });
+    $('list').addEventListener('pointermove',(event) => {
+      const cardEl = event.target.closest('.card');
+      if (!cardEl) return;
+      const rect = cardEl.getBoundingClientRect();
+      cardEl.style.setProperty('--mx',`${event.clientX-rect.left}px`);
+      cardEl.style.setProperty('--my',`${event.clientY-rect.top}px`);
+    });
     readState(); render();
     window.__catalogFilter = {applyFilters,sortItems,items,formName,topicName};
   }
@@ -488,9 +499,40 @@
     $('list').setAttribute('aria-busy','false');
     $('result-count').textContent = '目录未加载';
     $('subtitle').textContent = '数据来源暂时无法读取。';
-    $('list').innerHTML = `<div class="error" role="alert"><p>${escapeHtml(message)}</p><button type="button" id="retry">重新加载</button></div>`;
+    $('list').innerHTML = `<div class="error" role="alert">${icon('i-alert')}<p>${escapeHtml(message)}</p><button type="button" id="retry">重新加载</button></div>`;
     $('retry').addEventListener('click',() => location.reload());
   }
+  function setupAppearance() {
+    const toggle = $('theme-toggle');
+    const systemDark = matchMedia('(prefers-color-scheme: dark)');
+    const label = () => {
+      const dark = document.documentElement.dataset.theme === 'dark' || (!document.documentElement.dataset.theme && systemDark.matches);
+      toggle.setAttribute('aria-label',dark ? '切换到浅色外观' : '切换到深色外观');
+    };
+    toggle.addEventListener('click',() => {
+      const dark = document.documentElement.dataset.theme === 'dark' || (!document.documentElement.dataset.theme && systemDark.matches);
+      const theme = dark ? 'light' : 'dark';
+      document.documentElement.dataset.theme = theme;
+      try {localStorage.setItem('khazix-catalog.theme',theme);} catch { /* The selection still applies to this page. */ }
+      label();
+    });
+    systemDark.addEventListener('change',label);
+    label();
+    const topbar = $('topbar'), toTop = $('to-top');
+    let frame = 0;
+    const onScroll = () => {
+      if (frame) return;
+      frame = requestAnimationFrame(() => {
+        topbar.classList.toggle('is-scrolled',scrollY > 12);
+        toTop.classList.toggle('is-visible',scrollY > 600);
+        frame = 0;
+      });
+    };
+    addEventListener('scroll',onScroll,{passive:true});
+    onScroll();
+    toTop.addEventListener('click',() => scrollTo({top:0,behavior:'smooth'}));
+  }
+  setupAppearance();
   if (location.protocol === 'file:') {fail('请在仓库根目录运行 python3 -m http.server 4173，再访问 http://127.0.0.1:4173/。');return;}
   fetch('data/catalog.json').then((response) => {if (!response.ok) throw new Error(`HTTP ${response.status}`);return response.json();}).then(boot).catch((error) => {console.error(error);fail('目录加载失败，请检查网络后重新加载。');});
 })();

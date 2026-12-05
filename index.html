@@ -2,63 +2,196 @@
 <html lang="zh-CN">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#6642b8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#fbfbfd" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#09090b" media="(prefers-color-scheme: dark)">
   <meta name="description" content="按主题与体裁，探索卡兹克的 AI 测评、工具分享与工作方法。">
   <title>卡兹克 · 内容目录</title>
-  <link rel="stylesheet" href="css/app.css?v=20261205-links1">
+  <script>try{var t=localStorage.getItem('khazix-catalog.theme');if(t==='dark'||t==='light')document.documentElement.dataset.theme=t;}catch(e){}</script>
+  <link rel="stylesheet" href="css/app.css?v=20261205-redesign1">
 </head>
 <body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <linearGradient id="g-brand" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8b5cf6"/><stop offset="1" stop-color="#3b82f6"/></linearGradient>
+    </defs>
+    <symbol id="i-brand" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M12 2c.72 5.8 4.2 9.28 10 10-5.8.72-9.28 4.2-10 10-.72-5.8-4.2-9.28-10-10 5.8-.72 9.28-4.2 10-10Z"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></symbol>
+    <symbol id="i-sparkles" viewBox="0 0 24 24"><path d="M12 3l1.8 4.9L18.7 9.7l-4.9 1.8L12 16.4l-1.8-4.9L5.3 9.7l4.9-1.8z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M4 4l16 16M20 4 4 20"/></symbol>
+    <symbol id="i-xlogo" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M17.75 3h3.07l-6.7 7.66L22 21h-6.17l-4.83-6.32L5.47 21H2.4l7.17-8.2L2 3h6.33l4.37 5.77L17.75 3zm-1.08 16.18h1.7L7.4 4.73H5.58l11.09 14.45z"/></symbol>
+    <symbol id="i-arrow-out" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></symbol>
+    <symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="M12 19V5M5 12l7-7 7 7"/></symbol>
+    <symbol id="i-chev-left" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></symbol>
+    <symbol id="i-chev-right" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol>
+    <symbol id="i-chev-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20.5s-7.5-4.6-9.2-9.4C1.6 7.6 4 4.5 7.3 4.5c2 0 3.6 1.1 4.7 2.7 1.1-1.6 2.7-2.7 4.7-2.7 3.3 0 5.7 3.1 4.5 6.6-1.7 4.8-9.2 9.4-9.2 9.4z"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="i-sort" viewBox="0 0 24 24"><path d="M7 4v16M3 16l4 4 4-4M17 20V4M13 8l4-4 4 4"/></symbol>
+    <symbol id="i-scope" viewBox="0 0 24 24"><path d="M4 6h16M4 12h10M4 18h6"/></symbol>
+    <symbol id="i-gear" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.6 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.6-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></symbol>
+    <symbol id="i-stop" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2.5"/></symbol>
+    <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M3 12a9 9 0 0 1 15.5-6.3L21 8M21 3v5h-5M21 12a9 9 0 0 1-15.5 6.3L3 16M3 21v-5h5"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 19.5V5a2 2 0 0 1 2-2h14v15H6.5A2.5 2.5 0 0 0 4 20.5 2.5 2.5 0 0 0 6.5 23H20"/></symbol>
+    <symbol id="i-key" viewBox="0 0 24 24"><circle cx="7.5" cy="15.5" r="4.5"/><path d="m10.7 12.3 9.3-9.3M16 7l3 3M18 5l2 2"/></symbol>
+    <symbol id="i-cpu" viewBox="0 0 24 24"><rect x="5" y="5" width="14" height="14" rx="2"/><rect x="9" y="9" width="6" height="6" rx="1"/><path d="M9 2v3M15 2v3M9 19v3M15 19v3M2 9h3M2 15h3M19 9h3M19 15h3"/></symbol>
+    <symbol id="i-trash" viewBox="0 0 24 24"><path d="M3 6h18M8 6V4h8v2M6 6l1 14h10l1-14"/></symbol>
+    <symbol id="i-empty" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5M8.5 11h5"/></symbol>
+    <symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 3 2 20h20L12 3z"/><path d="M12 10v4M12 17h.01"/></symbol>
+    <!-- forms -->
+    <symbol id="f-all" viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5 9-5z"/><path d="m3 13 9 5 9-5"/></symbol>
+    <symbol id="f-article" viewBox="0 0 24 24"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></symbol>
+    <symbol id="f-main" viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20.5l1.4-5A8 8 0 1 1 21 12z"/></symbol>
+    <symbol id="f-reply" viewBox="0 0 24 24"><path d="M9 14 4 9l5-5"/><path d="M4 9h10.5A5.5 5.5 0 0 1 20 14.5 5.5 5.5 0 0 1 14.5 20H11"/></symbol>
+    <symbol id="f-note" viewBox="0 0 24 24"><path d="M20.2 3.8a3.5 3.5 0 0 0-5 0L5 14v5h5L20.2 8.8a3.5 3.5 0 0 0 0-5zM16 8 2 22M17.5 15H9"/></symbol>
+    <!-- topics -->
+    <symbol id="t-all" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></symbol>
+    <symbol id="t-model-review" viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="M7 15v2M11 11v6M15 7v10M19 12v5"/></symbol>
+    <symbol id="t-workflow" viewBox="0 0 24 24"><circle cx="6" cy="6" r="2.5"/><circle cx="18" cy="18" r="2.5"/><circle cx="18" cy="6" r="2.5"/><path d="M8.5 6h7M6 8.5V13a5 5 0 0 0 5 5h4.5"/></symbol>
+    <symbol id="t-industry" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></symbol>
+    <symbol id="t-creation" viewBox="0 0 24 24"><path d="M12 22a10 10 0 1 1 10-10c0 2.8-2.2 3.5-4 3.5h-1.5a1.5 1.5 0 0 0-1 2.6c.6.6.5 1.6-.2 2.1-.9.6-2 1.8-3.3 1.8z"/><circle cx="7.5" cy="11" r="1.2"/><circle cx="11" cy="7" r="1.2"/><circle cx="16" cy="8.5" r="1.2"/></symbol>
+    <symbol id="t-tools" viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 0 0 5 5l-9.4 9.4a2.1 2.1 0 0 1-3-3z"/><path d="M14.7 6.3 17 4l3 3-2.3 2.3"/></symbol>
+    <symbol id="t-hiring" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M16 4.5a3.5 3.5 0 0 1 0 7M18 14.5a6.5 6.5 0 0 1 3.5 5.5"/></symbol>
+    <symbol id="t-misc" viewBox="0 0 24 24"><circle cx="7" cy="7" r="3.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><path d="m7 13.5 4 7H3z"/><circle cx="17" cy="17" r="3.5"/></symbol>
+  </svg>
+
   <a class="skip" href="#results">跳到内容</a>
-  <header class="masthead wrap">
-    <a class="brand" href="./" aria-label="卡兹克内容目录首页"><span class="brand-mark" aria-hidden="true">K</span><span>卡兹克<span class="brand-sub">内容目录</span></span></a>
-    <div class="header-actions"><button type="button" id="ai-global-settings" class="ai-trigger" disabled>AI 设置<span id="ai-config-state"> · 未配置</span></button><a class="source-link" href="https://x.com/Khazix0918" target="_blank" rel="noopener noreferrer">在 X 上关注 @Khazix0918 <span aria-hidden="true">↗</span></a></div>
+  <div class="aurora" aria-hidden="true"><span></span><span></span><span></span></div>
+
+  <header class="topbar" id="topbar">
+    <div class="topbar-inner wrap">
+      <a class="brand" href="./" aria-label="卡兹克内容目录首页">
+        <span class="brand-mark" aria-hidden="true"><svg class="brand-glyph"><use href="#i-brand"/></svg></span>
+        <span class="brand-name">卡兹克<span class="brand-sub">Catalog</span></span>
+      </a>
+      <div class="header-actions">
+        <button type="button" id="ai-global-settings" class="icon-btn has-dot" data-tip="AI 设置" aria-label="AI 设置" disabled>
+          <svg class="ic"><use href="#i-sparkles"/></svg><span id="ai-config-state" class="sr-only"> · 未配置</span>
+        </button>
+        <button type="button" id="theme-toggle" class="icon-btn theme-btn" data-tip="切换外观" aria-label="切换浅色 / 深色外观">
+          <svg class="ic sun"><use href="#i-sun"/></svg><svg class="ic moon"><use href="#i-moon"/></svg>
+        </button>
+        <a class="icon-btn" href="https://x.com/Khazix0918" target="_blank" rel="noopener noreferrer" data-tip="@Khazix0918" aria-label="在 X 上关注 @Khazix0918"><svg class="ic"><use href="#i-xlogo"/></svg></a>
+      </div>
+    </div>
   </header>
+
   <section class="hero wrap" aria-labelledby="intro-title">
-    <div><p class="intro-label">一个关于 AI 的持续探索</p><h1 id="intro-title">好内容，值得再找到。</h1><p class="intro-copy">从模型测评到创作实践，按你关心的主题，重新发现卡兹克的公开分享。</p></div>
+    <p class="eyebrow"><span class="pulse" aria-hidden="true"></span>持续收录 · AI 探索档案</p>
+    <h1 id="intro-title">好内容，<span class="grad">值得再找到。</span></h1>
+    <p class="intro-copy">从模型测评到创作实践，按你关心的主题，重新发现卡兹克的公开分享。</p>
     <div class="stats" id="stats" aria-label="目录统计"></div>
   </section>
+
   <div class="workspace wrap">
     <aside class="sidebar" aria-label="主题筛选">
-      <details class="topic-panel" id="topic-panel" open>
-        <summary>探索主题 <span id="mobile-topic">全部主题</span></summary>
+      <div class="topic-panel" id="topic-panel">
+        <p class="panel-title">主题<span id="mobile-topic" class="sr-only">全部主题</span></p>
         <div class="chips topic-chips" id="topics"></div>
-        <p class="side-note">同时检索主主题与次要主题。<br>数量为当前关键词与体裁下的匹配数。</p>
-      </details>
-      <div class="sidebar-note"><span class="little-star" aria-hidden="true">✳</span><p>在信息流之外，<br>留一份可回查的目录。</p><a href="#about">关于这份目录</a></div>
-    </aside>
-    <main id="results" tabindex="-1">
-      <div class="search-box" role="search">
-        <label class="sr-only" for="q">搜索目录</label>
-        <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>
-        <input id="q" type="search" placeholder="搜索文章标题" autocomplete="off" disabled>
-        <label class="sr-only" for="search-scope">搜索范围</label><select id="search-scope" disabled><option value="title">仅标题</option><option value="all">标题、摘要及链接</option></select>
-        <span class="search-key" aria-hidden="true">/</span>
       </div>
-      <div class="forms-row"><span class="sr-only">体裁筛选</span><div class="chips form-chips" id="forms" aria-label="体裁筛选"></div></div>
-      <div class="results-heading"><div><h2 id="result-title">全部内容</h2><p id="result-count" role="status" aria-live="polite">正在加载目录…</p></div><label class="sort-label" for="sort">排序 <select id="sort" disabled><option value="date-desc">最新发布</option><option value="date-asc">最早发布</option><option value="likes-desc">赞数最多</option></select></label></div>
-      <div class="active-filters" id="active-filters" hidden><span id="filter-description"></span><button id="reset" type="button">清空筛选</button></div>
-      <div id="list" aria-busy="true"><div class="loading">正在整理阅读列表…</div></div>
-      <nav class="pagination" id="pagination" aria-label="内容分页" hidden><button id="prev" type="button">上一页</button><span id="page-info"></span><button id="next" type="button">下一页</button></nav>
+      <a class="side-about" href="#about"><svg class="ic"><use href="#i-info"/></svg><span>关于这份目录</span></a>
+    </aside>
+
+    <main id="results" tabindex="-1">
+      <div class="toolbar">
+        <div class="search-box" role="search">
+          <label class="sr-only" for="q">搜索目录</label>
+          <svg class="ic search-ic" aria-hidden="true"><use href="#i-search"/></svg>
+          <input id="q" type="search" placeholder="搜索文章标题" autocomplete="off" disabled>
+          <kbd class="search-key" aria-hidden="true">/</kbd>
+          <label class="pill-select" data-tip="搜索范围">
+            <span class="sr-only">搜索范围</span>
+            <svg class="ic" aria-hidden="true"><use href="#i-scope"/></svg>
+            <select id="search-scope" disabled><option value="title">仅标题</option><option value="all">全文</option></select>
+          </label>
+        </div>
+        <div class="forms-row">
+          <span class="sr-only">体裁筛选</span>
+          <div class="chips form-chips" id="forms" aria-label="体裁筛选"></div>
+        </div>
+      </div>
+
+      <div class="results-heading">
+        <div class="results-title">
+          <h2 id="result-title">全部内容</h2>
+          <p id="result-count" role="status" aria-live="polite">正在加载目录…</p>
+        </div>
+        <label class="pill-select sort-select" data-tip="排序">
+          <span class="sr-only">排序</span>
+          <svg class="ic" aria-hidden="true"><use href="#i-sort"/></svg>
+          <select id="sort" disabled><option value="date-desc">最新</option><option value="date-asc">最早</option><option value="likes-desc">最热</option></select>
+        </label>
+      </div>
+
+      <div class="active-filters" id="active-filters" hidden>
+        <div id="filter-description" class="filter-tokens"></div>
+        <button id="reset" type="button" class="icon-btn sm" data-tip="清空筛选" aria-label="清空筛选"><svg class="ic"><use href="#i-refresh"/></svg></button>
+      </div>
+
+      <div id="list" aria-busy="true">
+        <div class="loading" aria-label="正在加载"><div class="skeleton"></div><div class="skeleton"></div><div class="skeleton"></div></div>
+      </div>
+
+      <nav class="pagination" id="pagination" aria-label="内容分页" hidden>
+        <button id="prev" type="button" class="icon-btn" aria-label="上一页"><svg class="ic"><use href="#i-chev-left"/></svg></button>
+        <span id="page-info"></span>
+        <button id="next" type="button" class="icon-btn" aria-label="下一页"><svg class="ic"><use href="#i-chev-right"/></svg></button>
+      </nav>
     </main>
   </div>
-  <section class="about wrap" id="about"><details><summary>关于目录与收录范围</summary><p id="subtitle">正在加载数据来源…</p><p id="coverage"></p><div id="stats-detail"></div></details><details id="taxonomy"><summary>体裁与主题如何划分？</summary><div class="defs" id="defs"></div></details></section>
-  <footer class="wrap"><span>卡兹克内容目录</span><span id="footer">公开分享，按主题归档。</span><a href="#">回到顶部 ↑</a></footer>
+
+  <section class="about wrap" id="about">
+    <details>
+      <summary><svg class="ic"><use href="#i-info"/></svg><span>关于目录与收录范围</span><svg class="ic chev"><use href="#i-chev-down"/></svg></summary>
+      <div class="about-body"><p id="subtitle">正在加载数据来源…</p><p id="coverage"></p><div id="stats-detail"></div></div>
+    </details>
+    <details id="taxonomy">
+      <summary><svg class="ic"><use href="#i-book"/></svg><span>体裁与主题如何划分？</span><svg class="ic chev"><use href="#i-chev-down"/></svg></summary>
+      <div class="about-body"><div class="defs" id="defs"></div></div>
+    </details>
+  </section>
+
+  <footer class="wrap">
+    <span class="brand-mini"><span class="brand-mark sm" aria-hidden="true"><svg class="brand-glyph"><use href="#i-brand"/></svg></span>卡兹克内容目录</span>
+    <span id="footer">公开分享，按主题归档。</span>
+  </footer>
+
+  <button type="button" class="to-top icon-btn" id="to-top" aria-label="回到顶部"><svg class="ic"><use href="#i-arrow-up"/></svg></button>
+
   <dialog class="ai-dialog" id="ai-dialog" aria-labelledby="ai-heading">
-    <div class="ai-dialog-header"><h2 id="ai-heading">AI 总结</h2><button type="button" id="ai-close" class="ai-close" aria-label="关闭 AI 总结">×</button></div>
+    <div class="ai-dialog-header">
+      <h2 id="ai-heading"><span class="ai-badge"><svg class="ic"><use href="#i-sparkles"/></svg></span>AI 总结</h2>
+      <button type="button" id="ai-close" class="icon-btn ai-close" aria-label="关闭 AI 总结"><svg class="ic"><use href="#i-x"/></svg></button>
+    </div>
     <h3 id="ai-article-title"></h3>
-    <div class="ai-reading-meta"><span id="ai-source-note">将读取已抓取的原文</span><a id="ai-original-link" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+    <div class="ai-reading-meta">
+      <span class="meta-with-icon"><svg class="ic"><use href="#i-book"/></svg><span id="ai-source-note">将读取已抓取的原文</span></span>
+      <a id="ai-original-link" target="_blank" rel="noopener noreferrer">阅读原文<svg class="ic"><use href="#i-arrow-out"/></svg></a>
+    </div>
     <p id="ai-status" role="status" aria-live="polite"></p>
     <p id="ai-timing" class="ai-hint"></p>
     <div id="ai-output" class="ai-output" aria-busy="false"></div>
-    <div class="ai-actions ai-reading-actions"><button type="button" id="ai-generate">生成总结</button><button type="button" id="ai-cancel" hidden>停止生成</button><span id="ai-active-model">尚未配置 API</span><button type="button" id="ai-edit-settings">设置</button></div>
+    <div class="ai-actions ai-reading-actions">
+      <button type="button" id="ai-generate" class="btn-primary with-sparkle">生成总结</button>
+      <button type="button" id="ai-cancel" class="btn-ghost with-stop" hidden>停止生成</button>
+      <span id="ai-active-model">尚未配置 API</span>
+      <button type="button" id="ai-edit-settings" class="icon-btn" data-tip="设置" aria-label="AI 设置"><svg class="ic"><use href="#i-gear"/></svg></button>
+    </div>
   </dialog>
+
   <dialog class="ai-dialog ai-config-dialog" id="ai-settings-dialog" aria-labelledby="ai-settings-heading">
-    <div class="ai-dialog-header"><div><p class="intro-label">所有文章共用</p><h2 id="ai-settings-heading">全局 AI 设置</h2></div><button type="button" id="ai-settings-close" class="ai-close" aria-label="关闭 AI 设置">×</button></div>
+    <div class="ai-dialog-header">
+      <div><p class="eyebrow small">所有文章共用</p><h2 id="ai-settings-heading">全局 AI 设置</h2></div>
+      <button type="button" id="ai-settings-close" class="icon-btn ai-close" aria-label="关闭 AI 设置"><svg class="ic"><use href="#i-x"/></svg></button>
+    </div>
     <form id="ai-settings-form">
       <div class="ai-settings">
-        <label for="ai-key">OpenAI API Key</label><input id="ai-key" type="password" autocomplete="off" spellcheck="false" placeholder="输入你自己的 API Key" required>
-        <label for="ai-model">模型</label>
+        <label for="ai-key"><svg class="ic"><use href="#i-key"/></svg>OpenAI API Key</label>
+        <input id="ai-key" type="password" autocomplete="off" spellcheck="false" placeholder="sk-…" required>
+        <label for="ai-model"><svg class="ic"><use href="#i-cpu"/></svg>模型</label>
         <select id="ai-model" required aria-describedby="ai-model-help">
           <optgroup label="当前主流 GPT 模型">
             <option value="gpt-6.2-sol">GPT-6.2 Sol · 日常通用</option>
@@ -74,12 +207,15 @@
         <div id="ai-custom-model-field" hidden><label for="ai-custom-model">自定义模型 ID</label><input id="ai-custom-model" type="text" autocomplete="off" spellcheck="false" placeholder="填写账户可用的模型 ID"></div>
         <p class="ai-hint" id="ai-model-help">所有文章共用所选模型。读取 Grok bot 已同步的完整正文后生成总结，无需模型联网搜索；GPT-6 Luna 适合优先考虑速度。</p>
       </div>
-      <p class="ai-hint">保存后在当前浏览器中供所有文章共用，刷新或重新打开仍有效。密钥保存在本机浏览器，请在个人设备使用；可随时清除。请求直接发送至 OpenAI，费用由该密钥所属账户承担。</p>
-      <div class="ai-actions"><button type="submit" class="ai-primary" id="ai-save-settings">保存设置</button><button type="button" id="ai-forget">清除配置</button></div>
+      <p class="ai-hint privacy"><svg class="ic"><use href="#i-info"/></svg><span>密钥仅保存在本机浏览器，供所有文章共用，可随时清除。请求直接发送至 OpenAI，费用由该密钥所属账户承担。请在个人设备使用。</span></p>
+      <div class="ai-actions">
+        <button type="button" id="ai-forget" class="btn-ghost danger"><svg class="ic"><use href="#i-trash"/></svg>清除配置</button>
+        <button type="submit" class="btn-primary ai-primary" id="ai-save-settings">保存设置</button>
+      </div>
       <p id="ai-settings-status" role="status" aria-live="polite"></p>
     </form>
   </dialog>
   <noscript><p class="error">请启用 JavaScript 以加载和筛选目录。</p></noscript>
-  <script src="js/app.js?v=20261205-links1"></script>
+  <script src="js/app.js?v=20261205-redesign1"></script>
 </body>
 </html>
