@@ -6,7 +6,7 @@
   <meta name="theme-color" content="#6642b8">
   <meta name="description" content="按主题与体裁，探索卡兹克的 AI 测评、工具分享与工作方法。">
   <title>卡兹克 · 内容目录</title>
-  <link rel="stylesheet" href="css/app.css?v=20261205-ai3">
+  <link rel="stylesheet" href="css/app.css?v=20261205-ai4">
 </head>
 <body>
   <a class="skip" href="#results">跳到内容</a>
@@ -44,18 +44,16 @@
   <section class="about wrap" id="about"><details><summary>关于目录与收录范围</summary><p id="subtitle">正在加载数据来源…</p><p id="coverage"></p><div id="stats-detail"></div></details><details id="taxonomy"><summary>体裁与主题如何划分？</summary><div class="defs" id="defs"></div></details></section>
   <footer class="wrap"><span>卡兹克内容目录</span><span id="footer">公开分享，按主题归档。</span><a href="#">回到顶部 ↑</a></footer>
   <dialog class="ai-dialog" id="ai-dialog" aria-labelledby="ai-heading">
-    <div class="ai-dialog-header"><div><p class="intro-label">OpenAI 阅读助手</p><h2 id="ai-heading">AI 总结</h2></div><button type="button" id="ai-close" class="ai-close" aria-label="关闭 AI 总结">×</button></div>
+    <div class="ai-dialog-header"><h2 id="ai-heading">AI 总结</h2><button type="button" id="ai-close" class="ai-close" aria-label="关闭 AI 总结">×</button></div>
     <h3 id="ai-article-title"></h3>
-    <p class="ai-hint" id="ai-source-note">基于目录摘要生成，未读取链接中的完整原文。</p>
-    <div class="ai-config-bar"><span id="ai-active-model">尚未配置 API</span><button type="button" id="ai-edit-settings" class="ai-trigger">全局 API 设置</button></div>
-    <details class="ai-settings" id="ai-source-settings"><summary>查看或补充总结素材</summary>
-      <p id="ai-original-summary" class="ai-original-summary"></p>
-      <label for="ai-fulltext">补充原文（可选）</label><textarea id="ai-fulltext" rows="5" maxlength="60000" placeholder="粘贴文章原文后，点击生成总结；留空则使用目录摘要。"></textarea>
-      <p class="ai-hint">最多 60,000 字符；补充内容仅在当前页面使用，生成时发送给 OpenAI。</p>
-    </details>
-    <div class="ai-actions"><button type="button" id="ai-generate" class="ai-primary">生成总结</button><button type="button" id="ai-cancel" hidden>停止生成</button><a id="ai-original-link" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+    <div class="ai-reading-meta"><span id="ai-source-note">基于目录摘要 · 未读取完整原文</span><a id="ai-original-link" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
     <p id="ai-status" role="status" aria-live="polite"></p>
     <div id="ai-output" class="ai-output" aria-busy="false"></div>
+    <div class="ai-actions ai-reading-actions"><button type="button" id="ai-generate">生成总结</button><button type="button" id="ai-cancel" hidden>停止生成</button><span id="ai-active-model">尚未配置 API</span><button type="button" id="ai-edit-settings">设置</button></div>
+    <details class="ai-settings" id="ai-source-settings"><summary>补充原文</summary>
+      <p id="ai-original-summary" class="ai-original-summary" hidden></p>
+      <label class="sr-only" for="ai-fulltext">补充原文</label><textarea id="ai-fulltext" rows="5" maxlength="60000" placeholder="粘贴原文后重新生成；留空则使用目录摘要。最多 60,000 字符。"></textarea>
+    </details>
   </dialog>
   <dialog class="ai-dialog ai-config-dialog" id="ai-settings-dialog" aria-labelledby="ai-settings-heading">
     <div class="ai-dialog-header"><div><p class="intro-label">所有文章共用</p><h2 id="ai-settings-heading">全局 AI 设置</h2></div><button type="button" id="ai-settings-close" class="ai-close" aria-label="关闭 AI 设置">×</button></div>
@@ -76,7 +74,7 @@
           </optgroup>
         </select>
         <div id="ai-custom-model-field" hidden><label for="ai-custom-model">自定义模型 ID</label><input id="ai-custom-model" type="text" autocomplete="off" spellcheck="false" placeholder="填写账户可用的模型 ID"></div>
-        <p class="ai-hint" id="ai-model-help">所有文章共用所选模型。实际可用性取决于 API 账户权限；自定义模型需支持 Responses API 和结构化输出。</p>
+        <p class="ai-hint" id="ai-model-help">所有文章共用所选模型。实际可用性取决于 API 账户权限；自定义模型需支持 Responses API 和流式输出。</p>
       </div>
       <p class="ai-hint">保存后在当前浏览器中供所有文章共用，刷新或重新打开仍有效。密钥保存在本机浏览器，请在个人设备使用；可随时清除。请求直接发送至 OpenAI，费用由该密钥所属账户承担。</p>
       <div class="ai-actions"><button type="submit" class="ai-primary" id="ai-save-settings">保存设置</button><button type="button" id="ai-forget">清除配置</button></div>
@@ -84,6 +82,6 @@
     </form>
   </dialog>
   <noscript><p class="error">请启用 JavaScript 以加载和筛选目录。</p></noscript>
-  <script src="js/app.js?v=20261205-ai3"></script>
+  <script src="js/app.js?v=20261205-ai4"></script>
 </body>
 </html>

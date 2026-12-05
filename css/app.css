@@ -809,3 +809,20 @@ body:has(.ai-dialog[open]) { overflow:hidden; }
 }
 
 .ai-settings select { max-width:none;min-height:44px; }
+
+/* Keep the reading view focused on content while text arrives. */
+#ai-dialog { width:min(640px,calc(100% - 32px)); }
+#ai-dialog h2 { font-size:20px; }
+#ai-dialog h3 { margin:12px 0 8px;font-size:19px; }
+.ai-reading-meta { display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px 16px;font-size:12px;color:var(--muted); }
+.ai-reading-meta a { color:var(--accent);white-space:nowrap; }
+#ai-output { white-space:pre-wrap;line-height:1.9;font-size:15px; }
+#ai-output:not(:empty) { margin:20px 0; }
+#ai-status:empty { display:none; }
+#ai-status { margin:16px 0 8px; }
+.ai-reading-actions { border-top:1px solid var(--line);padding-top:12px;gap:8px;margin-top:20px; }
+.ai-reading-actions button { border:0;background:transparent;color:var(--accent);padding:8px; }
+#ai-active-model { margin-left:auto;font-size:11px;color:var(--muted);overflow-wrap:anywhere; }
+#ai-dialog #ai-source-settings { border:0;padding:0;margin-top:8px; }
+#ai-source-settings summary { color:var(--muted);font-size:12px;min-height:44px;padding:10px 0; }
+@media(max-width:480px) { #ai-dialog { width:calc(100% - 20px); } }
