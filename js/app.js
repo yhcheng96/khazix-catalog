@@ -342,7 +342,7 @@
     $('stats-detail').textContent = forms.map((f) => `${f.name} ${counts.by_form?.[f.id] ?? 0}`).join(' ｜ ');
     $('subtitle').textContent = `来源 ${data.source || '@Khazix0918'}；时间均为 ${data.timezone || 'Asia/Shanghai'}。${data.checked_at ? '数据校对于 ' + data.checked_at + '。' : ''}`;
     $('coverage').textContent = data.coverage_note || '';
-    $('footer').textContent = `已收录 ${total} 条公开分享。原帖与文章在新窗口打开。`;
+    $('footer').textContent = `已收录 ${total} 条公开分享。原文在新窗口打开。`;
     const definition = (x) => `<div class="def"><strong>${escapeHtml(x.name)}</strong><p>${escapeHtml(x.definition)}</p></div>`;
     $('defs').innerHTML = `<div><h3>体裁</h3>${forms.map(definition).join('')}</div><div><h3>主题</h3>${topics.map(definition).join('')}</div>`;
     const chip = (value,label) => `<button type="button" class="chip" data-value="${escapeHtml(value)}" aria-pressed="false"><span>${escapeHtml(label)}</span><span class="n"></span></button>`;
@@ -396,7 +396,7 @@
         ${it.summary && it.summary !== it.title ? `<p class="sum" id="summary-${escapeHtml(it.id)}">${escapeHtml(it.summary)}</p><button type="button" class="summary-toggle" aria-expanded="false" aria-controls="summary-${escapeHtml(it.id)}" hidden>展开摘要</button>` : ''}
         ${summaryMatch(it)}
         <div class="card-bottom"><div class="tags"><span class="tag">${escapeHtml(topicName[it.topic] || it.topic)}</span>${it.topic_secondary ? `<span class="tag">次要：${escapeHtml(topicName[it.topic_secondary] || it.topic_secondary)}</span>` : ''}</div>
-        <div class="links"><button type="button" class="ai-trigger" data-ai-id="${escapeHtml(it.id)}">AI 总结</button><a href="${escapeHtml(safeUrl(it.url))}" ${external}>查看原帖 <span aria-hidden="true">↗</span></a>${it.article_url ? `<a href="${escapeHtml(safeUrl(it.article_url))}" ${external}>阅读文章 <span aria-hidden="true">↗</span></a>` : ''}</div></div></article>`;
+        <div class="links"><button type="button" class="ai-trigger" data-ai-id="${escapeHtml(it.id)}">AI 总结</button><a href="${escapeHtml(mainUrl)}" ${external}>阅读原文 <span aria-hidden="true">↗</span></a></div></div></article>`;
     }
     function updateSummaryToggles() {
       $('list').querySelectorAll('.sum').forEach((summary) => {
