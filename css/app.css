@@ -773,7 +773,7 @@ body:has(.ai-dialog[open]) { overflow:hidden; }
 .ai-settings summary { font-size:13px;min-height:28px; }
 #ai-key-state { color:var(--muted);font-size:12px;margin-left:8px; }
 .ai-settings label { display:block;font-size:13px;margin:12px 0 6px; }
-.ai-settings input,.ai-settings textarea { width:100%;min-width:0;padding:10px 12px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);font:inherit;font-size:14px; }
+.ai-settings input,.ai-settings textarea,.ai-settings select { width:100%;min-width:0;padding:10px 12px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);font:inherit;font-size:14px; }
 .ai-settings textarea { resize:vertical; }
 .ai-key-row { display:flex;gap:8px; }
 .ai-key-row button { flex-shrink:0; }
@@ -795,7 +795,7 @@ body:has(.ai-dialog[open]) { overflow:hidden; }
 @media(max-width:480px) {
   .ai-dialog { padding:20px;width:calc(100% - 20px);max-height:calc(100dvh - 24px); }
   .ai-settings { padding:12px; }
-  .ai-settings input,.ai-settings textarea { font-size:16px; }
+  .ai-settings input,.ai-settings textarea,.ai-settings select { font-size:16px; }
   .links { gap:12px;flex-wrap:wrap;align-items:center; }
 }
 .header-actions { display:flex;align-items:center;gap:20px; }
@@ -807,3 +807,5 @@ body:has(.ai-dialog[open]) { overflow:hidden; }
   .header-actions .source-link { display:none; }
   #ai-global-settings { font-size:12px; }
 }
+
+.ai-settings select { max-width:none;min-height:44px; }

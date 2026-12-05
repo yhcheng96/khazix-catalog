@@ -6,7 +6,7 @@
   <meta name="theme-color" content="#6642b8">
   <meta name="description" content="按主题与体裁，探索卡兹克的 AI 测评、工具分享与工作方法。">
   <title>卡兹克 · 内容目录</title>
-  <link rel="stylesheet" href="css/app.css?v=20261205-ai2">
+  <link rel="stylesheet" href="css/app.css?v=20261205-ai3">
 </head>
 <body>
   <a class="skip" href="#results">跳到内容</a>
@@ -62,8 +62,21 @@
     <form id="ai-settings-form">
       <div class="ai-settings">
         <label for="ai-key">OpenAI API Key</label><input id="ai-key" type="password" autocomplete="off" spellcheck="false" placeholder="输入你自己的 API Key" required>
-        <label for="ai-model">模型</label><input id="ai-model" type="text" value="gpt-4.1-mini" autocomplete="off" spellcheck="false" required aria-describedby="ai-model-help">
-        <p class="ai-hint" id="ai-model-help">使用支持 Responses API 和结构化输出的模型 ID。</p>
+        <label for="ai-model">模型</label>
+        <select id="ai-model" required aria-describedby="ai-model-help">
+          <optgroup label="当前主流 GPT 模型">
+            <option value="gpt-6.2-sol">GPT-6.2 Sol · 日常通用</option>
+            <option value="gpt-6.2-astra">GPT-6.2 Astra · 复杂推理</option>
+            <option value="gpt-6.1-terra">GPT-6.1 Terra · 快速阅读与写作</option>
+            <option value="gpt-6-luna">GPT-6 Luna · 轻量高效</option>
+          </optgroup>
+          <optgroup label="兼容与自定义">
+            <option value="gpt-4.1-mini">GPT-4.1 mini</option>
+            <option value="custom">自定义模型 ID</option>
+          </optgroup>
+        </select>
+        <div id="ai-custom-model-field" hidden><label for="ai-custom-model">自定义模型 ID</label><input id="ai-custom-model" type="text" autocomplete="off" spellcheck="false" placeholder="填写账户可用的模型 ID"></div>
+        <p class="ai-hint" id="ai-model-help">所有文章共用所选模型。实际可用性取决于 API 账户权限；自定义模型需支持 Responses API 和结构化输出。</p>
       </div>
       <p class="ai-hint">保存后在当前浏览器中供所有文章共用，刷新或重新打开仍有效。密钥保存在本机浏览器，请在个人设备使用；可随时清除。请求直接发送至 OpenAI，费用由该密钥所属账户承担。</p>
       <div class="ai-actions"><button type="submit" class="ai-primary" id="ai-save-settings">保存设置</button><button type="button" id="ai-forget">清除配置</button></div>
@@ -71,6 +84,6 @@
     </form>
   </dialog>
   <noscript><p class="error">请启用 JavaScript 以加载和筛选目录。</p></noscript>
-  <script src="js/app.js?v=20261205-ai2"></script>
+  <script src="js/app.js?v=20261205-ai3"></script>
 </body>
 </html>
