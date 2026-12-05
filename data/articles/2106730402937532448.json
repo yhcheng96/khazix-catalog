@@ -1,0 +1,9 @@
+{
+  "post_id": "2106730402937532448",
+  "source_url": "https://x.com/Khazix0918/status/2106730402937532448",
+  "title": "@CryptoBirdie_1 我喜欢用桌面端，CLI不符合大多数普通人的用户体验",
+  "content_text": "@CryptoBirdie_1 我喜欢用桌面端，CLI不符合大多数普通人的用户体验",
+  "fetched_at": "2026-12-05 15:53:36 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=41; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

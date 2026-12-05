@@ -1,0 +1,9 @@
+{
+  "post_id": "2083102260993933730",
+  "source_url": "https://x.com/Khazix0918/status/2083102260993933730",
+  "title": "@nemoisme 我写作肯定不用它呀，这么小的模型能写个啥？",
+  "content_text": "@nemoisme 我写作肯定不用它呀，这么小的模型能写个啥？我现在都是GPT 5.6 Sol+我自己的Skill，上限极高",
+  "fetched_at": "2026-12-05 15:54:12 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=62; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

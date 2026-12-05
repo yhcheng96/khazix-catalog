@@ -1,0 +1,9 @@
+{
+  "post_id": "2013639680349053076",
+  "source_url": "https://x.com/Khazix0918/status/2013639680349053076",
+  "title": "@VigoCreativeAI 哈哈哈哈等我们后面做开放日，现在已经挤到爆炸了，巨乱无比",
+  "content_text": "@VigoCreativeAI 哈哈哈哈等我们后面做开放日，现在已经挤到爆炸了，巨乱无比",
+  "fetched_at": "2026-12-05 15:55:17 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=44; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

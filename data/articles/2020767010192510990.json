@@ -1,0 +1,9 @@
+{
+  "post_id": "2020767010192510990",
+  "source_url": "https://x.com/Khazix0918/status/2020767010192510990",
+  "title": "@MANISH1027512 hhh好用",
+  "content_text": "@MANISH1027512 hhh好用",
+  "fetched_at": "2026-12-05 15:54:26 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=20; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

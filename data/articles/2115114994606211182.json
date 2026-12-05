@@ -1,0 +1,9 @@
+{
+  "post_id": "2115114994606211182",
+  "source_url": "https://x.com/Khazix0918/status/2115114994606211182",
+  "title": "@yolohair 我现在Claude指挥他，进行浏览器&amp;电脑操控+3D建模+代码审查，…",
+  "content_text": "@yolohair 我现在Claude指挥他，进行浏览器&amp;电脑操控+3D建模+代码审查，这几块还行。其实GPT做科研是非常牛逼的，只不过我这种菜鸡用不上...",
+  "fetched_at": "2026-12-05 15:53:36 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=83; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

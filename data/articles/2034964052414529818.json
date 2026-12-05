@@ -1,0 +1,9 @@
+{
+  "post_id": "2034964052414529818",
+  "source_url": "https://x.com/Khazix0918/status/2034964052414529818",
+  "title": "@alittlebear 是哇，，更新是真的快",
+  "content_text": "@alittlebear 是哇，，更新是真的快",
+  "fetched_at": "2026-12-05 15:54:26 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=23; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

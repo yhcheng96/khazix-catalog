@@ -1,0 +1,9 @@
+{
+  "post_id": "2072564008700502362",
+  "source_url": "https://x.com/Khazix0918/status/2072564008700502362",
+  "title": "@wsiwsii fable 5强在规划和思辨，强在能做出来我想不出来的方案，出来了方案就行了，…",
+  "content_text": "@wsiwsii fable 5强在规划和思辨，强在能做出来我想不出来的方案，出来了方案就行了，代码这块的部分执行我都扔给Codex，所以我自己体感还好。。。",
+  "fetched_at": "2026-12-05 15:54:12 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=79; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

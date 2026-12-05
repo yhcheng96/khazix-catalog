@@ -1,0 +1,9 @@
+{
+  "post_id": "2097138611842085108",
+  "source_url": "https://x.com/Khazix0918/status/2097138611842085108",
+  "title": "@sama @thsottiaux 完全用不了！",
+  "content_text": "@sama @thsottiaux 完全用不了！！！完全用不了！！！随便一个对话就是显示模型已满！两天了！！我连一个最基本的任务都处理不了！！！！\n神经病吧！！！ https://t.co/SoRGITfRx5",
+  "fetched_at": "2026-12-05 15:54:12 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=105; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

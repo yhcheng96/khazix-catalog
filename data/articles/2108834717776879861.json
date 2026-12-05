@@ -1,0 +1,9 @@
+{
+  "post_id": "2108834717776879861",
+  "source_url": "https://x.com/Khazix0918/status/2108834717776879861",
+  "title": "@Suchen_ai 在我浅薄的理解里，技术是为业务所服务的，即使强如当年的皮克斯，艾德开发出来…",
+  "content_text": "在我浅薄的理解里，技术是为业务所服务的，即使强如当年的皮克斯，艾德开发出来的引擎也还是需要约翰变成一部电影变成大家所能看得懂以及喜欢的东西，于是这才有了《玩具总动员》。\n在我之前的理解里，技术或coding，或设计，或建模等等，都将成为当年的文档、Excel、打字这样的一种基础的技能。它应该是人人皆要具备的。不应有一个职位来去承载它。\n职位所承载的应是业务。\n大厂跟我们还是不太一样，因为大厂的基础建设需要非常的庞大。就像我们的中台，可能我一个人把底层架构开发完，就可以交给大家自由生长。但是大厂是不可能的，所以在底层的维护里面，技术是需要参与进去的，那他们本质上也变成了业务。\n对于并没有那么先进，无法走在科技前沿上的像我渺小如我们这样的公司来说，那我觉得它的未来，就是业务驱动一切。所以这也是我两年前在构建组织架构时的选择。",
+  "fetched_at": "2026-12-05 15:53:36 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=note_tweet.text. Evidence: note_tweet.keys=['text']. Referenced/quoted posts not concatenated into content_text."
+}

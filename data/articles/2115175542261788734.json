@@ -1,0 +1,9 @@
+{
+  "post_id": "2115175542261788734",
+  "source_url": "https://x.com/Khazix0918/status/2115175542261788734",
+  "title": "@alan97414 当然有，而且意义很大。",
+  "content_text": "@alan97414 当然有，而且意义很大。。。",
+  "fetched_at": "2026-12-05 15:53:36 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=24; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

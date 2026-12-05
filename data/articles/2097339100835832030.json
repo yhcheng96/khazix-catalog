@@ -1,0 +1,9 @@
+{
+  "post_id": "2097339100835832030",
+  "source_url": "https://x.com/Khazix0918/status/2097339100835832030",
+  "title": "@likangwang60927 不知道为啥被苹果莫名其妙的标记了，Google那边完全没有问题…",
+  "content_text": "@likangwang60927 不知道为啥被苹果莫名其妙的标记了，Google那边完全没有问题，我已经申诉了。可能是这个域名太小众了。 https://t.co/xGBPGHm3RC",
+  "fetched_at": "2026-12-05 15:54:12 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=92; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

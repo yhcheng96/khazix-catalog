@@ -1,0 +1,9 @@
+{
+  "post_id": "2111718692631495110",
+  "source_url": "https://x.com/Khazix0918/status/2111718692631495110",
+  "title": "@fankaishuoai 我所有的东西都是本地自建的，我的CI都是自建的本地CI，我不可能上云…",
+  "content_text": "@fankaishuoai 我所有的东西都是本地自建的，我的CI都是自建的本地CI，我不可能上云端啊。。。而且这跟场景使用错误有什么关系，明显是模型路由问题和本地权限问题，做的不够好，那是他们的问题，怎么就成我场景使用错误了？？",
+  "fetched_at": "2026-12-05 15:53:36 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=114; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

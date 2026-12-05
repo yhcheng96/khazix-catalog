@@ -1,0 +1,9 @@
+{
+  "post_id": "2112854461517603121",
+  "source_url": "https://x.com/Khazix0918/status/2112854461517603121",
+  "title": "@tu01020 我有两台MacMini，一台M5 Mac就是我的主要工作机，Claude和Co…",
+  "content_text": "@tu01020 我有两台MacMini，一台M5 Mac就是我的主要工作机，Claude和Codex跑在这上面，M4是我的CI机和测机机，上面只有Codex。日常工作机是Claude或者Codex通过局域网和SSH去操控M4的MacMini，比如要做端到端测试，Agent就直接在M4上跑了，这样不影响我正常使用M5 MacMini",
+  "fetched_at": "2026-12-05 15:53:36 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=167; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

@@ -1,0 +1,9 @@
+{
+  "post_id": "2076967226163527914",
+  "source_url": "https://x.com/Khazix0918/status/2076967226163527914",
+  "title": "@keane42443 4.8现在幻觉的没法用，我宁愿用Sonnet 5也不用Opus 4.8，…",
+  "content_text": "@keane42443 4.8现在幻觉的没法用，我宁愿用Sonnet 5也不用Opus 4.8，我优化个测试SOP流程，写着写着他妈的要开始给我做网站了。。。。。",
+  "fetched_at": "2026-12-05 15:54:12 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=81; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

@@ -1,0 +1,9 @@
+{
+  "post_id": "2115348978674151622",
+  "source_url": "https://x.com/Khazix0918/status/2115348978674151622",
+  "title": "@LNX0326 这样就可以放飞自我了，验证码都能自己过...要不然有的时候总来找我，就很烦",
+  "content_text": "@LNX0326 这样就可以放飞自我了，验证码都能自己过...要不然有的时候总来找我，就很烦",
+  "fetched_at": "2026-12-05 15:53:36 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=46; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

@@ -1,0 +1,9 @@
+{
+  "post_id": "2022765828358443074",
+  "source_url": "https://x.com/Khazix0918/status/2022765828358443074",
+  "title": "@CHARLIETHEWIND 我是mac上用codex应用。",
+  "content_text": "@CHARLIETHEWIND 我是mac上用codex应用。国内通用用豆包seed 2.0，开发用GLM-5吧",
+  "fetched_at": "2026-12-05 15:54:26 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=56; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

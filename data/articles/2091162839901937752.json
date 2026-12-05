@@ -1,0 +1,9 @@
+{
+  "post_id": "2091162839901937752",
+  "source_url": "https://x.com/Khazix0918/status/2091162839901937752",
+  "title": "@glenn_feigood 只能我自己干呀，这玩意都是我自己一个认业余时间开发的",
+  "content_text": "@glenn_feigood 只能我自己干呀，这玩意都是我自己一个认业余时间开发的",
+  "fetched_at": "2026-12-05 15:54:12 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=41; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

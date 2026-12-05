@@ -1,0 +1,9 @@
+{
+  "post_id": "2122694125330010159",
+  "source_url": "https://x.com/Khazix0918/status/2122694125330010159",
+  "title": "@supipibbp 问题太多了，大型的方案规划我会让Claude和Gemini 同时出，但是最…",
+  "content_text": "@supipibbp 问题太多了，大型的方案规划我会让Claude和Gemini 同时出，但是最终把关还是Claude，Gemini的幻觉问题还是不可忽视的...经常编数或者说一些自以为的话。能当角度补充，但是不能主控",
+  "fetched_at": "2026-12-05 15:53:17 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=109; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

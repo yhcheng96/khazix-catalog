@@ -1,0 +1,9 @@
+{
+  "post_id": "2013626162942222396",
+  "source_url": "https://x.com/Khazix0918/status/2013626162942222396",
+  "title": "@Tsubame_99 一晃眼，真的...2年过去了，我都已经加入流浪地球整整1年多了，时间过得…",
+  "content_text": "@Tsubame_99 一晃眼，真的...2年过去了，我都已经加入流浪地球整整1年多了，时间过得真的好快",
+  "fetched_at": "2026-12-05 15:55:17 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=52; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

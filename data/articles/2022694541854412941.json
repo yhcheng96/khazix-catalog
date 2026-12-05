@@ -1,0 +1,9 @@
+{
+  "post_id": "2022694541854412941",
+  "source_url": "https://x.com/Khazix0918/status/2022694541854412941",
+  "title": "@akun_9527 本身也说了主模型代码能力一般啊，就跟GPT5.2一样，强项是多模态啊",
+  "content_text": "@akun_9527 本身也说了主模型代码能力一般啊，就跟GPT5.2一样，强项是多模态啊",
+  "fetched_at": "2026-12-05 15:54:26 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=45; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

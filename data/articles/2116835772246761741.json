@@ -1,0 +1,9 @@
+{
+  "post_id": "2116835772246761741",
+  "source_url": "https://x.com/Khazix0918/status/2116835772246761741",
+  "title": "@JackAIClub 样本评估实在是太少了，而且很难量化，且极其主观，很难做",
+  "content_text": "@JackAIClub 样本评估实在是太少了，而且很难量化，且极其主观，很难做",
+  "fetched_at": "2026-12-05 15:52:54 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=39; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

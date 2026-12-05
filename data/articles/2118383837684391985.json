@@ -1,0 +1,9 @@
+{
+  "post_id": "2118383837684391985",
+  "source_url": "https://x.com/Khazix0918/status/2118383837684391985",
+  "title": "@RowanHFinch 哇！",
+  "content_text": "哇！超级棒了哈哈哈哈，就是模型质量感觉还有不少优化空间，这块可以先让Claude指挥GPT-6 Astra去先定模型规范，然后定好规范确定好性能以后，直接开工，Claude指挥让GPT-6 astra去blender里面按规范雕，然后Claude用最高标准去审核，不断的打回去修改打回去修改，我当然全自动跑了一天半吧，大概就能看了，然后我自己再让Claude指挥GPT优化了5.6轮，质量就差不多了。面数也不能太多，要不然web渲染太卡了",
+  "fetched_at": "2026-12-05 15:52:54 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=note_tweet.text. Evidence: note_tweet.keys=['text']. Referenced/quoted posts not concatenated into content_text."
+}

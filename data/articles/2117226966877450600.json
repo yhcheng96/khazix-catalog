@@ -1,0 +1,9 @@
+{
+  "post_id": "2117226966877450600",
+  "source_url": "https://x.com/Khazix0918/status/2117226966877450600",
+  "title": "@howardl70735386 是的，深有同感，确实以前对底层没有那么多的了解，特别是很多基建…",
+  "content_text": "@howardl70735386 是的，深有同感，确实以前对底层没有那么多的了解，特别是很多基建层面的，包括我这个架构也非常个人向，比较小打小闹，很难撑起大团队大项目的协同和调度，后面还是会不断学习不断优化的！",
+  "fetched_at": "2026-12-05 15:52:54 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=105; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

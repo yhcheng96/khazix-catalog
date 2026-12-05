@@ -1,0 +1,9 @@
+{
+  "post_id": "2051572958200824094",
+  "source_url": "https://x.com/Khazix0918/status/2051572958200824094",
+  "title": "@xingbugengming 是啊，放个假在家没咋刷X，刚刚朋友问我怎么去搞币了，我都懵了，然…",
+  "content_text": "@xingbugengming 是啊，放个假在家没咋刷X，刚刚朋友问我怎么去搞币了，我都懵了，然后我才看到这个，火速改密码。。。",
+  "fetched_at": "2026-12-05 15:54:26 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=64; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

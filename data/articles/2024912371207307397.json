@@ -1,0 +1,9 @@
+{
+  "post_id": "2024912371207307397",
+  "source_url": "https://x.com/Khazix0918/status/2024912371207307397",
+  "title": "@qichuanzz 感觉是最后一个有情商可以聊天的模型了...",
+  "content_text": "@qichuanzz 感觉是最后一个有情商可以聊天的模型了...",
+  "fetched_at": "2026-12-05 15:54:26 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=32; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

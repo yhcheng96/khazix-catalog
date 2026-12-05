@@ -1,0 +1,9 @@
+{
+  "post_id": "2105193294724804733",
+  "source_url": "https://x.com/Khazix0918/status/2105193294724804733",
+  "title": "@jaxbby Mac mini是放在家里，我可以7×24小时开着不关机的。",
+  "content_text": "Mac mini是放在家里，我可以7×24小时开着不关机的。我直接把它当做一个类似于在任何地方都可以操作的云电脑去使用的，它就是我的Agent中心。本质上它就是一个无头服务器。MacBook不能这么干，因为它的屏幕啊什么的都有，而且盖了盖就很麻烦。所以很多时候我出去出差都是通过MacBook远程遥控Mac mini干活，这样不管在飞机上、在地铁上、在任何地方，它都可以不间断的干。",
+  "fetched_at": "2026-12-05 15:54:12 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=note_tweet.text. Evidence: note_tweet.keys=['text']. Referenced/quoted posts not concatenated into content_text."
+}

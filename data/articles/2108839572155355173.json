@@ -1,0 +1,9 @@
+{
+  "post_id": "2108839572155355173",
+  "source_url": "https://x.com/Khazix0918/status/2108839572155355173",
+  "title": "@Suchen_ai 未来肯定不是我自己去推啊，我只是做好了底层架构。",
+  "content_text": "未来肯定不是我自己去推啊，我只是做好了底层架构。然后架构其实已经搭好了，可扩展性、可迭代性都是按照非常高的标准去进行优化的。安全性是完全靠着飞书的权限去管理，其实跟我没有关系，这就是挂在飞书上的好处，性能优化，我有个专门的Agent会每一周跑一次，来去收敛一整周的迭代，以及去寻找整体的性能优化和清理屎山。这个在AIHOT上面已经跑得非常成熟了，不需要人。\n那至于后续的整体的中台的迭代，以及跟公司其他目标挂齐，收集大家的反馈和需求进行迭代，这就是我助理的工作了，后续我肯定不会花大精力在这个地方，但是第一波的推动，还有底层的搭建，这个肯定还是需要我亲自做的，做完以后就好了。其实你可以理解为，我花精力进去建了一个system，所有的规则我都已经搭建好了，那后面就交给它自由生长迭代吧，这其实是一个模拟经营的思路。",
+  "fetched_at": "2026-12-05 15:53:36 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=note_tweet.text. Evidence: note_tweet.keys=['text']. Referenced/quoted posts not concatenated into content_text."
+}

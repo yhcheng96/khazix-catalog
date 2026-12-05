@@ -1,0 +1,9 @@
+{
+  "post_id": "2126330602836349432",
+  "source_url": "https://x.com/Khazix0918/status/2126330602836349432",
+  "title": "@harsonlooooo 其实GPT的额度用不完了，还剩了重置卡，直接开了个goal烧额度用的= =只是复制到Antigravity做的截图演示，但是真要跑的话，肯定是得Carbon了",
+  "content_text": "@harsonlooooo 其实GPT的额度用不完了，还剩了重置卡，直接开了个goal烧额度用的= =只是复制到Antigravity做的截图演示，但是真要跑的话，肯定是得Carbon了",
+  "fetched_at": "2026-12-05 15:53:17 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=93; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

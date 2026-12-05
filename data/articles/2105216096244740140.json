@@ -1,0 +1,9 @@
+{
+  "post_id": "2105216096244740140",
+  "source_url": "https://x.com/Khazix0918/status/2105216096244740140",
+  "title": "@maxsuncn 这个后台我自己是有的。",
+  "content_text": "@maxsuncn 这个后台我自己是有的。但是其实更偏向于GEO和SEO、还有用户数据统计和各种数据分析之类的。如果是配置界面的话。我自己的习惯是直接进行控制了。但如果你需要的话，我其实也更加建议的是，你直接自己让Agent来去帮你开发一个，这样的话会更加的个性化，更加的实用。",
+  "fetched_at": "2026-12-05 15:54:12 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=139; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

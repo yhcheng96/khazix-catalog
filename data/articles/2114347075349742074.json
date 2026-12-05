@@ -1,0 +1,9 @@
+{
+  "post_id": "2114347075349742074",
+  "source_url": "https://x.com/Khazix0918/status/2114347075349742074",
+  "title": "@BasisilSonro 感觉这个东西偏个人化。",
+  "content_text": "@BasisilSonro 感觉这个东西偏个人化。如果大家要得多的话，可以给大家开源，但是里面的代码确实有点屎山，如果要开源的话，我觉得还得跟 AIHOT一样，重新做一下整个的净室设计",
+  "fetched_at": "2026-12-05 15:53:36 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=92; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

@@ -1,0 +1,9 @@
+{
+  "post_id": "2036285473178656773",
+  "source_url": "https://x.com/Khazix0918/status/2036285473178656773",
+  "title": "@johnAGI168 AI越发达，我越想有一个现实的锚点，人与人之间的线下交流、见面反而越变得…",
+  "content_text": "@johnAGI168 AI越发达，我越想有一个现实的锚点，人与人之间的线下交流、见面反而越变得，弥足珍贵。",
+  "fetched_at": "2026-12-05 15:54:26 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=54; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

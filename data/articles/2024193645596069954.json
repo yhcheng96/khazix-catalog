@@ -1,0 +1,9 @@
+{
+  "post_id": "2024193645596069954",
+  "source_url": "https://x.com/Khazix0918/status/2024193645596069954",
+  "title": "@eDust2014 逻辑能力和改代码能力太强了，除了不说人话，写的天书真的看不懂，前端一坨屎，…",
+  "content_text": "@eDust2014 逻辑能力和改代码能力太强了，除了不说人话，写的天书真的看不懂，前端一坨屎，其他真的都很好。。。",
+  "fetched_at": "2026-12-05 15:54:26 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=58; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

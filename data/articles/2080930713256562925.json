@@ -1,0 +1,9 @@
+{
+  "post_id": "2080930713256562925",
+  "source_url": "https://x.com/Khazix0918/status/2080930713256562925",
+  "title": "@HePeisong45135 感觉应该会好很多，主要上下文更精准和集中了，现在天天的没事做着做…",
+  "content_text": "@HePeisong45135 感觉应该会好很多，主要上下文更精准和集中了，现在天天的没事做着做着就推翻自己，就是因为过去各种乱文档的问题。",
+  "fetched_at": "2026-12-05 15:54:12 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=70; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

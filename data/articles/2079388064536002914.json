@@ -1,0 +1,9 @@
+{
+  "post_id": "2079388064536002914",
+  "source_url": "https://x.com/Khazix0918/status/2079388064536002914",
+  "title": "@Vincentinoma 我不会犯这种低级错误= =Superpower两个月前就卸了，现在只…",
+  "content_text": "@Vincentinoma 我不会犯这种低级错误= =Superpower两个月前就卸了，现在只有几个我自己自制的skill，还有官方内置的",
+  "fetched_at": "2026-12-05 15:54:12 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=70; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

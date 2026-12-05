@@ -1,0 +1,9 @@
+{
+  "post_id": "2091134962624057358",
+  "source_url": "https://x.com/Khazix0918/status/2091134962624057358",
+  "title": "@wawalu_w 必然的啊，数据是最最最最基础的",
+  "content_text": "@wawalu_w 必然的啊，数据是最最最最基础的",
+  "fetched_at": "2026-12-05 15:54:12 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=25; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

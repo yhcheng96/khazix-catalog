@@ -1,0 +1,9 @@
+{
+  "post_id": "2079384552519401727",
+  "source_url": "https://x.com/Khazix0918/status/2079384552519401727",
+  "title": "@thomaszhou_ 没有啊...但是给我开了无数的子Agent",
+  "content_text": "@thomaszhou_ 没有啊...但是给我开了无数的子Agent",
+  "fetched_at": "2026-12-05 15:54:12 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=34; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

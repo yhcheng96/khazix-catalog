@@ -1,0 +1,9 @@
+{
+  "post_id": "2102411521158725792",
+  "source_url": "https://x.com/Khazix0918/status/2102411521158725792",
+  "title": "@NobodyOrc 我就是单纯为了本地干活和Coding用，这点配置部署个啥啊，不可能本地部署…",
+  "content_text": "@NobodyOrc 我就是单纯为了本地干活和Coding用，这点配置部署个啥啊，不可能本地部署啊= =",
+  "fetched_at": "2026-12-05 15:54:12 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=52; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

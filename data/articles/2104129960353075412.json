@@ -1,0 +1,9 @@
+{
+  "post_id": "2104129960353075412",
+  "source_url": "https://x.com/Khazix0918/status/2104129960353075412",
+  "title": "@DDdxx666 有效，整体搞得差不多了，深夜准备推上线了，无缝切换",
+  "content_text": "@DDdxx666 有效，整体搞得差不多了，深夜准备推上线了，无缝切换",
+  "fetched_at": "2026-12-05 15:54:12 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=35; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

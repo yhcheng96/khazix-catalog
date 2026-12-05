@@ -1,0 +1,9 @@
+{
+  "post_id": "2099874776693219336",
+  "source_url": "https://x.com/Khazix0918/status/2099874776693219336",
+  "title": "@9ine_tec 我这个方法没有桥接，就是正常的通过MCP的数据量大一点的回测分析，不可能收邮…",
+  "content_text": "@9ine_tec 我这个方法没有桥接，就是正常的通过MCP的数据量大一点的回测分析，不可能收邮件的。。。这已经正规的不能再正规了。",
+  "fetched_at": "2026-12-05 15:54:12 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=66; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

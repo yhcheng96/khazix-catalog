@@ -1,0 +1,9 @@
+{
+  "post_id": "2024194240163807433",
+  "source_url": "https://x.com/Khazix0918/status/2024194240163807433",
+  "title": "@Offliner2025 Codex的上下文压缩不知道啥情况，经常压着压着就废了。",
+  "content_text": "@Offliner2025 Codex的上下文压缩不知道啥情况，经常压着压着就废了。。。我现在基本都是前期搭好极其详细的渐进式文档规范和架构，部分直接skills化，然后常年开新窗口了，要不然上下文真的没法用",
+  "fetched_at": "2026-12-05 15:54:26 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=104; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

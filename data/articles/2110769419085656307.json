@@ -1,0 +1,9 @@
+{
+  "post_id": "2110769419085656307",
+  "source_url": "https://x.com/Khazix0918/status/2110769419085656307",
+  "title": "@i_sunpm 没啥说法，就处理一些普通的本地任务，这就是一个苦力模型。",
+  "content_text": "@i_sunpm 没啥说法，就处理一些普通的本地任务，这就是一个苦力模型。",
+  "fetched_at": "2026-12-05 15:53:36 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=37; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

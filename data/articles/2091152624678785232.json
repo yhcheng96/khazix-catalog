@@ -1,0 +1,9 @@
+{
+  "post_id": "2091152624678785232",
+  "source_url": "https://x.com/Khazix0918/status/2091152624678785232",
+  "title": "@JTKZDLS 最近扩大了信源，感觉质量有点下降了，但是想更进一步时调策略个 Prompt 都…",
+  "content_text": "@JTKZDLS 最近扩大了信源，感觉质量有点下降了，但是想更进一步时调策略个 Prompt 都没用的了，只能自己打标了，然后多模型多策略回测",
+  "fetched_at": "2026-12-05 15:54:12 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=71; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

@@ -1,0 +1,9 @@
+{
+  "post_id": "2112779917100499294",
+  "source_url": "https://x.com/Khazix0918/status/2112779917100499294",
+  "title": "@JustKeepGoing01 @AndyL5cc 根本没有什么提示词一说，那个GrokBot…",
+  "content_text": "根本没有什么提示词一说，那个GrokBot我已经用了两天了，Bot的描述和规则都是现成的，早就已经写好的了，这就是我的AIHOT的运维经理，Skill都是做好的，定时任务都有，这时候，我让它给自己改个活泼的名字，完全没看我的任何描述、规则，不看其他各种跑了两天的设定，直接对着名字重写了，这就像一个大模型根本不看代码全局一样，这样的问题，明明就是模型自己本身为了图快不思考的问题，都2026年10月了，我真不知道这跟提示词专不专业有啥关系？就这种任务，根本不涉及到什么所谓的“提示词”",
+  "fetched_at": "2026-12-05 15:53:36 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=note_tweet.text. Evidence: note_tweet.keys=['text']. Referenced/quoted posts not concatenated into content_text."
+}

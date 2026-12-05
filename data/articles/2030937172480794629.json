@@ -1,0 +1,9 @@
+{
+  "post_id": "2030937172480794629",
+  "source_url": "https://x.com/Khazix0918/status/2030937172480794629",
+  "title": "@0xEngineer0 就挺搞笑的，希望他们能理解什么叫观点，什么叫事实性的常识，你说国旗是红…",
+  "content_text": "@0xEngineer0 就挺搞笑的，希望他们能理解什么叫观点，什么叫事实性的常识，你说国旗是红的，我也说国旗是红的，这叫抄袭洗稿？我真呵呵。\n从m2年代llama年代这就是常识了。\n抄我多少次选题了，我是实在懒得回。",
+  "fetched_at": "2026-12-05 15:54:26 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=109; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

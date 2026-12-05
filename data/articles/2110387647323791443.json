@@ -1,0 +1,9 @@
+{
+  "post_id": "2110387647323791443",
+  "source_url": "https://x.com/Khazix0918/status/2110387647323791443",
+  "title": "@JarvixGaby 100刀的我觉得还是值得的，主要ChatGPT太水桶了，什么都有，100…",
+  "content_text": "@JarvixGaby 100刀的我觉得还是值得的，主要ChatGPT太水桶了，什么都有，100刀可以用dots，还有Pro模型，现在dots的所有token还免费",
+  "fetched_at": "2026-12-05 15:53:36 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=82; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

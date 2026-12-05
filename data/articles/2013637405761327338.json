@@ -1,0 +1,9 @@
+{
+  "post_id": "2013637405761327338",
+  "source_url": "https://x.com/Khazix0918/status/2013637405761327338",
+  "title": "@VigoCreativeAI 哈哈哈哈哈最近有点锁HC了，因为最近扩的有点快，团队需要磨合，内…",
+  "content_text": "@VigoCreativeAI 哈哈哈哈哈最近有点锁HC了，因为最近扩的有点快，团队需要磨合，内容之外的业务现在铺的蛮多我管理精力也不够，等我们开放HC的时候，如果你还有兴趣，我来联系你！",
+  "fetched_at": "2026-12-05 15:55:17 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=94; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

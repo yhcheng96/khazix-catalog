@@ -1,0 +1,9 @@
+{
+  "post_id": "2112910557833756986",
+  "source_url": "https://x.com/Khazix0918/status/2112910557833756986",
+  "title": "@TYzzt_AI 不是同一时间呀，有的任务是一周一次，比如我的两个清理任务，都是周日凌晨6点。",
+  "content_text": "@TYzzt_AI 不是同一时间呀，有的任务是一周一次，比如我的两个清理任务，都是周日凌晨6点。比如我的AIHOT开源了以后，每天都会有需要评估的PR合并，这个就是每天下午6点扫一次，那还有一些服务器的告警信息，就是webhook直接即时唤醒，所以其实对设备根本没啥压力的",
+  "fetched_at": "2026-12-05 15:53:36 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=136; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

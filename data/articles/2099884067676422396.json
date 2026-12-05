@@ -1,0 +1,9 @@
+{
+  "post_id": "2099884067676422396",
+  "source_url": "https://x.com/Khazix0918/status/2099884067676422396",
+  "title": "@SpellInEnglish @iecbearli 我重新开了一个号，把额度用完了，再回去用老…",
+  "content_text": "@SpellInEnglish @iecbearli 我重新开了一个号，把额度用完了，再回去用老号，就都好了。。。",
+  "fetched_at": "2026-12-05 15:54:12 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=57; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

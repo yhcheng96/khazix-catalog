@@ -1,0 +1,9 @@
+{
+  "post_id": "2016731260736196756",
+  "source_url": "https://x.com/Khazix0918/status/2016731260736196756",
+  "title": "@LynnBrain97 把截图丢给AI问一下，AI给你解决思路",
+  "content_text": "@LynnBrain97 把截图丢给AI问一下，AI给你解决思路",
+  "fetched_at": "2026-12-05 15:55:17 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=32; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

@@ -1,0 +1,9 @@
+{
+  "post_id": "2039964075044872646",
+  "source_url": "https://x.com/Khazix0918/status/2039964075044872646",
+  "title": "@ChrisHamous World搜这个作者分享的模型文件就好啦！",
+  "content_text": "@ChrisHamous https://t.co/zASXkCCOE8到拓竹的Maker World搜这个作者分享的模型文件就好啦！ https://t.co/bFswiqJOyB",
+  "fetched_at": "2026-12-05 15:54:26 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=91; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

@@ -1,0 +1,9 @@
+{
+  "post_id": "2103696745326928153",
+  "source_url": "https://x.com/Khazix0918/status/2103696745326928153",
+  "title": "@LNX0326 1. 用Google账号登录 2. 自建静态IP家宽（我是搭的日本的，没用美国…",
+  "content_text": "@LNX0326 1. 用Google账号登录\n2. 自建静态IP家宽（我是搭的日本的，没用美国的）\n3. 设备时区改台湾（不要新加坡）\n4. 一台新机器（我是正好买的新的MacMini到了，旧设备可以直接清除一些痕迹啥的，X里搜Claude防封指南有很多）\n5. 使用APP Store或者Google Play支付。",
+  "fetched_at": "2026-12-05 15:54:12 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=160; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

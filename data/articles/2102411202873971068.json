@@ -1,0 +1,9 @@
+{
+  "post_id": "2102411202873971068",
+  "source_url": "https://x.com/Khazix0918/status/2102411202873971068",
+  "title": "@xiaohu 32G+1T感觉够用了，再往上我感觉我有点接盘侠了。",
+  "content_text": "@xiaohu 32G+1T感觉够用了，再往上我感觉我有点接盘侠了。。。买不起买不起，太贵了",
+  "fetched_at": "2026-12-05 15:54:12 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=46; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

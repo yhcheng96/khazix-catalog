@@ -1,0 +1,9 @@
+{
+  "post_id": "2104563941322174935",
+  "source_url": "https://x.com/Khazix0918/status/2104563941322174935",
+  "title": "@11eace 下午切换以后，有一些缓存这块的的bug，最快速度修好了= =",
+  "content_text": "@11eace 下午切换以后，有一些缓存这块的的bug，最快速度修好了= =",
+  "fetched_at": "2026-12-05 15:54:12 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=38; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

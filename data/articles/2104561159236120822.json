@@ -1,0 +1,9 @@
+{
+  "post_id": "2104561159236120822",
+  "source_url": "https://x.com/Khazix0918/status/2104561159236120822",
+  "title": "@520520Mars 实测，1个200刀的Codex+1个100刀的Claude足以覆盖，还绰…",
+  "content_text": "@520520Mars 实测，1个200刀的Codex+1个100刀的Claude足以覆盖，还绰绰有余。",
+  "fetched_at": "2026-12-05 15:54:12 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=52; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

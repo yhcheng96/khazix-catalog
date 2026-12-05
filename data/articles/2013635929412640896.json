@@ -1,0 +1,9 @@
+{
+  "post_id": "2013635929412640896",
+  "source_url": "https://x.com/Khazix0918/status/2013635929412640896",
+  "title": "@VigoCreativeAI 点进去看了你的好多作品...好猛，关注了，你这样的热情，好想挖到…",
+  "content_text": "@VigoCreativeAI 点进去看了你的好多作品...好猛，关注了，你这样的热情，好想挖到我们公司来哈哈哈哈哈哈哈",
+  "fetched_at": "2026-12-05 15:55:17 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=60; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

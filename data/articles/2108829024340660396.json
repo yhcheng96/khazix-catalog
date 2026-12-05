@@ -1,0 +1,9 @@
+{
+  "post_id": "2108829024340660396",
+  "source_url": "https://x.com/Khazix0918/status/2108829024340660396",
+  "title": "@Suchen_ai 1. 因为我刻意没有招任何技术人员，所有人皆是业务。",
+  "content_text": "@Suchen_ai 1. 因为我刻意没有招任何技术人员，所有人皆是业务。\n2. 这种级别的东西，从创始人角度来推进是最迅速的。我推只需要3天，让别人牵头去搞，要1个月",
+  "fetched_at": "2026-12-05 15:53:36 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=84; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

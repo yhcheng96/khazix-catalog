@@ -1,0 +1,9 @@
+{
+  "post_id": "2119850895076909108",
+  "source_url": "https://x.com/Khazix0918/status/2119850895076909108",
+  "title": "@PrismChemAI 这个模型在浏览器&amp;电脑操控上面非常的棒的，性能强、价格低、速度…",
+  "content_text": "@PrismChemAI 这个模型在浏览器&amp;电脑操控上面非常的棒的，性能强、价格低、速度快，我现在很多这类型的图形化界面操控任务都是它去做的，不过它只适合做某个Agent的子代理，由另一个Agent直接指挥，不太适合我们直接与它进行交互",
+  "fetched_at": "2026-12-05 15:52:54 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=122; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

@@ -1,0 +1,9 @@
+{
+  "post_id": "2026407690113888533",
+  "source_url": "https://x.com/Khazix0918/status/2026407690113888533",
+  "title": "@ljhspurs 非常不靠谱，也不是啥合伙人，就是商务，还是我自己用人不淑。",
+  "content_text": "@ljhspurs 非常不靠谱，也不是啥合伙人，就是商务，还是我自己用人不淑。",
+  "fetched_at": "2026-12-05 15:54:26 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=39; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

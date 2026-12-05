@@ -1,0 +1,9 @@
+{
+  "post_id": "2112857377225801947",
+  "source_url": "https://x.com/Khazix0918/status/2112857377225801947",
+  "title": "@Zenmswo 加了一点点自己的任务，主要还在调性能优化和整体的框架，等稳定了，就把我的所有自…",
+  "content_text": "@Zenmswo 加了一点点自己的任务，主要还在调性能优化和整体的框架，等稳定了，就把我的所有自动化任务全铺上去了",
+  "fetched_at": "2026-12-05 15:53:36 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=57; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

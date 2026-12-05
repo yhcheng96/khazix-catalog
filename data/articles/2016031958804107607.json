@@ -1,0 +1,9 @@
+{
+  "post_id": "2016031958804107607",
+  "source_url": "https://x.com/Khazix0918/status/2016031958804107607",
+  "title": "@Timai9017 谢谢支持哈哈哈，对大家有帮助就好，大玩具造小玩具。",
+  "content_text": "@Timai9017 谢谢支持哈哈哈，对大家有帮助就好，大玩具造小玩具。😎",
+  "fetched_at": "2026-12-05 15:55:17 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=37; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

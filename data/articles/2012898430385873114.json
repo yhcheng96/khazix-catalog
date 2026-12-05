@@ -1,0 +1,9 @@
+{
+  "post_id": "2012898430385873114",
+  "source_url": "https://x.com/Khazix0918/status/2012898430385873114",
+  "title": "@cacard 好像也没有什么特定的过程...就是几天的时间吧，就是感觉好像应该是这样，然后去验…",
+  "content_text": "@cacard 好像也没有什么特定的过程...就是几天的时间吧，就是感觉好像应该是这样，然后去验证了一下，坚定了自己的想法",
+  "fetched_at": "2026-12-05 15:55:17 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=61; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

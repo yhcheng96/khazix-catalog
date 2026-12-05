@@ -1,0 +1,9 @@
+{
+  "post_id": "2076428124057923696",
+  "source_url": "https://x.com/Khazix0918/status/2076428124057923696",
+  "title": "从今天起，Tibo就是我的义父了。",
+  "content_text": "从今天起，Tibo就是我的义父了。 https://t.co/w8dD1t6w0h",
+  "fetched_at": "2026-12-05 15:52:54 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=41; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

@@ -1,0 +1,9 @@
+{
+  "post_id": "2112586411111297454",
+  "source_url": "https://x.com/Khazix0918/status/2112586411111297454",
+  "title": "@00skynet 看你自己，自用肯定没问题，但如果是要长期对外提供服务，我还是更建议租个服务器…",
+  "content_text": "@00skynet 看你自己，自用肯定没问题，但如果是要长期对外提供服务，我还是更建议租个服务器，因为后续配套的运维才是最麻烦的。",
+  "fetched_at": "2026-12-05 15:53:36 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=65; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

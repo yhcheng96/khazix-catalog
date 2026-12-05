@@ -1,0 +1,9 @@
+{
+  "post_id": "2096857885011828867",
+  "source_url": "https://x.com/Khazix0918/status/2096857885011828867",
+  "title": "@thsottiaux 义父，帮忙看看啊...用不了Codex我的生活现在黯淡无光啊，直接原地陨…",
+  "content_text": "@thsottiaux 义父，帮忙看看啊...用不了Codex我的生活现在黯淡无光啊，直接原地陨落啊",
+  "fetched_at": "2026-12-05 15:52:54 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=50; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}
