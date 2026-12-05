@@ -6,7 +6,7 @@
   <meta name="theme-color" content="#6642b8">
   <meta name="description" content="按主题与体裁，探索卡兹克的 AI 测评、工具分享与工作方法。">
   <title>卡兹克 · 内容目录</title>
-  <link rel="stylesheet" href="css/app.css?v=20261205">
+  <link rel="stylesheet" href="css/app.css?v=20261205-ai1">
 </head>
 <body>
   <a class="skip" href="#results">跳到内容</a>
@@ -43,7 +43,28 @@
   </div>
   <section class="about wrap" id="about"><details><summary>关于目录与收录范围</summary><p id="subtitle">正在加载数据来源…</p><p id="coverage"></p><div id="stats-detail"></div></details><details id="taxonomy"><summary>体裁与主题如何划分？</summary><div class="defs" id="defs"></div></details></section>
   <footer class="wrap"><span>卡兹克内容目录</span><span id="footer">公开分享，按主题归档。</span><a href="#">回到顶部 ↑</a></footer>
+  <dialog class="ai-dialog" id="ai-dialog" aria-labelledby="ai-heading">
+    <div class="ai-dialog-header"><div><p class="intro-label">OpenAI 阅读助手</p><h2 id="ai-heading">AI 总结</h2></div><button type="button" id="ai-close" class="ai-close" aria-label="关闭 AI 总结">×</button></div>
+    <h3 id="ai-article-title"></h3>
+    <p class="ai-hint" id="ai-source-note">基于目录摘要生成，未读取链接中的完整原文。</p>
+    <details id="ai-settings" class="ai-settings">
+      <summary>API 设置 <span id="ai-key-state">未配置</span></summary>
+      <label for="ai-key">OpenAI API Key</label>
+      <div class="ai-key-row"><input id="ai-key" type="password" autocomplete="off" spellcheck="false" placeholder="输入你自己的 API Key"><button type="button" id="ai-forget">清除密钥</button></div>
+      <p class="ai-hint">只保留在当前页面内存，刷新后清除。请求直接发送至 OpenAI，费用由该密钥所属账户承担。</p>
+      <label for="ai-model">模型</label><input id="ai-model" type="text" value="gpt-4.1-mini" autocomplete="off" spellcheck="false" aria-describedby="ai-model-help">
+      <p class="ai-hint" id="ai-model-help">可填写账户可用且支持 Responses API 和结构化输出的模型 ID。</p>
+    </details>
+    <details class="ai-settings" id="ai-source-settings"><summary>查看或补充总结素材</summary>
+      <p id="ai-original-summary" class="ai-original-summary"></p>
+      <label for="ai-fulltext">补充原文（可选）</label><textarea id="ai-fulltext" rows="5" maxlength="60000" placeholder="粘贴文章原文后，点击生成总结；留空则使用目录摘要。"></textarea>
+      <p class="ai-hint">最多 60,000 字符；补充内容仅在当前页面使用，生成时发送给 OpenAI。</p>
+    </details>
+    <div class="ai-actions"><button type="button" id="ai-generate" class="ai-primary">生成总结</button><button type="button" id="ai-cancel" hidden>停止生成</button><a id="ai-original-link" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+    <p id="ai-status" role="status" aria-live="polite"></p>
+    <div id="ai-output" class="ai-output" aria-busy="false"></div>
+  </dialog>
   <noscript><p class="error">请启用 JavaScript 以加载和筛选目录。</p></noscript>
-  <script src="js/app.js?v=20261205"></script>
+  <script src="js/app.js?v=20261205-ai1"></script>
 </body>
 </html>
