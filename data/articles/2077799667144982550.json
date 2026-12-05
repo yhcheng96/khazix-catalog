@@ -1,0 +1,9 @@
+{
+  "post_id": "2077799667144982550",
+  "source_url": "https://x.com/Khazix0918/status/2077799667144982550",
+  "title": "兄弟们听我的，最重要的事，先去Kimi上买个Coding Plan，然后用上K3，这可能是目前国…",
+  "content_text": "兄弟们听我的，最重要的事，先去Kimi上买个Coding Plan，然后用上K3，这可能是目前国内现在最好的模型。。。\n不过我对国内算力都比较担忧，感觉再过两天，这玩意也会跟GLM一样直接买不到了。\n先氪了再说。。。 https://t.co/ukDRxLocDD",
+  "fetched_at": "2026-12-05 15:51:17 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=132; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

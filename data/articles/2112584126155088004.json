@@ -1,0 +1,9 @@
+{
+  "post_id": "2112584126155088004",
+  "source_url": "https://x.com/Khazix0918/status/2112584126155088004",
+  "title": "老的本来准备卖掉的M4的Mac mini最爽的用法： 拿来当自建CI机，以及给Agent跑各种自…",
+  "content_text": "老的本来准备卖掉的M4的Mac mini最爽的用法：\n拿来当自建CI机，以及给Agent跑各种自动化端到端测试，以前一直用Github跑CI，但是Agent太喜欢提PR了，即使开了会员，有时候每个月还是能多花二三十刀。。。\n现在速度快，并行还爽...\n24小时待命，闲的时候，还顺道给自己的Agent当专用机，所有的Chrome啥的都给他登录好，飞书CLI也弄好，扔给Agent自己全自动随便去玩，直接焕发第二春了。",
+  "fetched_at": "2026-12-05 15:50:41 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=note_tweet.text. Evidence: note_tweet.keys=['text']. Referenced/quoted posts not concatenated into content_text."
+}

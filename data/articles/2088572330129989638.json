@@ -1,0 +1,9 @@
+{
+  "post_id": "2088572330129989638",
+  "source_url": "https://x.com/Khazix0918/status/2088572330129989638",
+  "title": "可能最近看到的最好的 DeepSeek Harness 项目。",
+  "content_text": "可能最近看到的最好的 DeepSeek Harness 项目。。。\n2 天 4K 星。\n充分说明了，大家虽然喜欢当极客，但是真的没人喜欢吃苦。。。\n就跟几年前的 Stable Diffusion 生态一样。\n这个 DeepSeek Harness 客户端估计过几天就能上万星了。。。 https://t.co/0yWyY3h5ij",
+  "fetched_at": "2026-12-05 15:51:17 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=165; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

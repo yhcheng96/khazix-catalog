@@ -1,0 +1,9 @@
+{
+  "post_id": "2103907235604955321",
+  "source_url": "https://x.com/Khazix0918/status/2103907235604955321",
+  "title": "这个完全的重写级别的大型任务，已经跑了6个多小时的了，全程围观看完了所有的思考摘要，无数次的感慨…",
+  "content_text": "这个完全的重写级别的大型任务，已经跑了6个多小时的了，全程围观看完了所有的思考摘要，无数次的感慨，Cluade Opus 5.5实在是太稳太强了...\n\n再怎么不喜欢Anthropic这家傻逼公司，还是必须要客观的说一句，除了科研和还有极致的性能优化这块，Cluade Opus 5.5在沟通交流、理解力、审美、开发、长程Agent等等任务上，真的是当之无愧的水桶级的T0啊。\n\n哎，这么好的模型，为什么是Anthropic这种公司开发出来的...\n\nOpenAI求求你加把劲吧。。。",
+  "fetched_at": "2026-12-05 15:51:17 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=note_tweet.text. Evidence: note_tweet.keys=['text']. Referenced/quoted posts not concatenated into content_text."
+}

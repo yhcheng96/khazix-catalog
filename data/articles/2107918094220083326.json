@@ -1,0 +1,9 @@
+{
+  "post_id": "2107918094220083326",
+  "source_url": "https://x.com/Khazix0918/status/2107918094220083326",
+  "title": "除了发布Haiku 5.5之外，最最重磅的是： 只要你是订阅的Max会员，你每月都可以领取对应的…",
+  "content_text": "除了发布Haiku 5.5之外，最最重磅的是：\n\n只要你是订阅的Max会员，你每月都可以领取对应的Claude的开放平台的免费 API 额度，可以用于claude的任何模型，这些额度也都可以在你自己的应用和所有的其他Agent里面使用。 \n- 100刀的Max：每月可领$100 \n- 200刀的Max：每月 $200\n\n这太离谱了。\n在Claude 5.5系列能力如此之强的情况下，以及把模型矩阵做得如此之完备的情形下，还免费每个月发API额度。\n这要让其他大模型公司该如何跟他们竞争啊？",
+  "fetched_at": "2026-12-05 15:50:41 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=note_tweet.text. Evidence: note_tweet.keys=['text']. Referenced/quoted posts not concatenated into content_text."
+}

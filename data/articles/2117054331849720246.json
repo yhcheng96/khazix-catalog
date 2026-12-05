@@ -1,0 +1,9 @@
+{
+  "post_id": "2117054331849720246",
+  "source_url": "https://x.com/Khazix0918/status/2117054331849720246",
+  "title": "花了一天写完了，也算是给自己的阶段性成果一个交代。",
+  "content_text": "花了一天写完了，也算是给自己的阶段性成果一个交代。\n想一想这一年，还真的有一些魔幻。\n\n一年前，我是一个完全不懂开发的设计师。\n一年后的今天，我搭了我自己的Agent自动化系统，做出了百万月活的公益产品，还开源了，拿到了9000 star的好成绩，也看到无数的反馈，说帮到了他们。\n也在用Agent的方式，去迭代整个公司。 每一天，我都在开发中、在创作中学习。\n\n一年前，我连CI是什么都不知道，半年前，我甚至连CDN是什么都不知道，但是不妨碍我，现在都知道了。\n这可能，就是学习的快乐吧。\n\n希望今天这篇内容，能对大家有用。\n也愿我们，永远对世界，保持好奇。",
+  "fetched_at": "2026-12-05 15:50:41 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=note_tweet.text. Evidence: note_tweet.keys=['text']. Referenced/quoted posts not concatenated into content_text."
+}

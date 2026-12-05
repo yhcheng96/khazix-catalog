@@ -1,0 +1,9 @@
+{
+  "post_id": "2040659540908417219",
+  "source_url": "https://x.com/Khazix0918/status/2040659540908417219",
+  "title": "AIFUT大会｜倒计时冲刺3天！！！ 今天，我们公司的小伙伴，已经全部搬到亦庄那边办公了，只为了…",
+  "content_text": "AIFUT大会｜倒计时冲刺3天！！！\n\n今天，我们公司的小伙伴，已经全部搬到亦庄那边办公了，只为了大家齐心协力把每一个细节都尽力搞好！！🫡\n\n儿时遥不可及的梦，也即将变成现实！\n\n说真的，这种感觉真的太激动，太忐忑，也太幸福了😭。\n\n最近也一直在准备大会上的演讲，想了想，还是想跟大家聊聊AI过去的这些变化，也更想和大家一起探讨AI和未来。\n\nPS: 这两天风很大，外地过来的朋友记得提前看天气，别着凉了，咱们4.8 、4.9不见不散喽！🥳🥳",
+  "fetched_at": "2026-12-05 15:51:43 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=note_tweet.text. Evidence: note_tweet.keys=['text']. Referenced/quoted posts not concatenated into content_text."
+}

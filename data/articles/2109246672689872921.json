@@ -1,0 +1,9 @@
+{
+  "post_id": "2109246672689872921",
+  "source_url": "https://x.com/Khazix0918/status/2109246672689872921",
+  "title": "看到我自己一段话的Prompt + 我们自己的品牌PPT Skill + 品牌动效Skill，然…",
+  "content_text": "看到我自己一段话的Prompt + 我们自己的品牌PPT Skill + 品牌动效Skill，然后20分钟用Claude Opus 5.5生成出来的明天要演讲的几十页的完整的PPT。\n第一次让我觉得，这个PPT改无可改。。。 \n太精准了，太符合我的要求了。。。\n哎，我忽然觉得真的人类如此渺小，自己过去10年的设计生涯，在AI面前，一无是处。",
+  "fetched_at": "2026-12-05 15:50:41 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=note_tweet.text. Evidence: note_tweet.keys=['text']. Referenced/quoted posts not concatenated into content_text."
+}

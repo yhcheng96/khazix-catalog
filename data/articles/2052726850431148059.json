@@ -1,0 +1,9 @@
+{
+  "post_id": "2052726850431148059",
+  "source_url": "https://x.com/Khazix0918/status/2052726850431148059",
+  "title": "就在昨天，我把之前给公司内部用的，花了将近一个月时间开发的 AI 热点监控网站，AIHOT，免费…",
+  "content_text": "就在昨天，我把之前给公司内部用的，花了将近一个月时间开发的 AI 热点监控网站，AIHOT，免费开放给所有人了。\n同时除了网站之外，我们还把Skill、RSS和API 也给大家免费全量开放了，希望对大家能有帮助。\n\n而且，它解决的问题也特别简单，就是用AI 精选的方式，来帮助我们在海量的信息洪流里，去监控那些真正值得被我们关注的信息。\n\n到现在，我们监控了168个精选的数据源，然后会用我们一整套AI 计算的流水线来进行打分，最终把一些值得看的信息挑选出来推送给我们。而且，这个信源我们未来还会不断加入新的内容，不断精选。\n哦对了，这里面还有个小小的东西，就是我们也做了一个 AI 日报，帮大家用最短的时间，了解AI相关资讯。\n\n希望能对大家有点帮助，网址在这：https://t.co/SJ9H4IraFH\n所有人都可以免费使用，大家可以去体验一下～",
+  "fetched_at": "2026-12-05 15:51:43 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=note_tweet.text. Evidence: note_tweet.keys=['entities', 'text']. Referenced/quoted posts not concatenated into content_text."
+}

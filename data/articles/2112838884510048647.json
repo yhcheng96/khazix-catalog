@@ -1,0 +1,9 @@
+{
+  "post_id": "2112838884510048647",
+  "source_url": "https://x.com/Khazix0918/status/2112838884510048647",
+  "title": "把我的Agent自动化任务，花了2天时间，做了一个好玩的流水线可视化。",
+  "content_text": "把我的Agent自动化任务，花了2天时间，做了一个好玩的流水线可视化。\n\n起因是我的日常中，有几十个自动化任务在自动化跑，有在Claude和Codex里面的定时任务，也有自建的webhook中台触发的Agent，然后我已经不知道自己到底有多少的自动化任务了。\n\n本来只想做一个简单的网页，用列表形式呈现，但是作为一个模拟经营和戴森球计划的狂热玩家，在做的过程中，突然想到了流水线，如果，把这些自动化任务，都变成可视化的流水线，变成一个游戏场景，那一定很好玩吧。\n\n于是，直接开干了，在探索了很多种美术风格比如苏联重工业、八方旅人那种像素风、塞尔达那种三选二等等的之后，还是选了这种小清新的俯瞰的微缩场景风格，特别喜欢！于是...就做出来了。\n\n现在还是初版，接了一点点自动化任务做演示，。\n- 左边每个项目是一座厂区，一条长期任务就是一条产线、一台机器。\n- 中间玻璃圆顶的分拣大厅就是Webhook中台，调度任务和分发状态用，跟我飞书打通，转盘一直在转。\n- 右边是两个 Agent：Claude Code 是 Clawd 那只像素小螃蟹，头顶飘着 Claude 的火花；Codex 是那朵蓝紫色的云\n- 每个真实任务都是一个包裹，顺着传送带送到它们面前。接到活就跳起来开干，做完原地转一圈，箱子码上托盘。\n\n甚至我还跟现实时间和天气打通了，现实世界是晚上下雨，那场景里，就是晚上下雨。\n\n看着这个自动化，真的舒适啊...\n\n后面把我的所有得流水线全部铺上去，幸好回非常壮观。。。\n种田流玩家狂喜。。。",
+  "fetched_at": "2026-12-05 15:50:41 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=note_tweet.text. Evidence: note_tweet.keys=['text']. Referenced/quoted posts not concatenated into content_text."
+}

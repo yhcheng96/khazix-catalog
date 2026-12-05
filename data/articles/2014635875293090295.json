@@ -1,0 +1,9 @@
+{
+  "post_id": "2014635875293090295",
+  "source_url": "https://x.com/Khazix0918/status/2014635875293090295",
+  "title": "第一篇100万成就达成！ 1.21~1.23，纪念一下！ 谢谢X，也谢谢大家的支持~",
+  "content_text": "第一篇100万成就达成！\n1.21~1.23，纪念一下！\n谢谢X，也谢谢大家的支持~ https://t.co/MYkvbIgAX0",
+  "fetched_at": "2026-12-05 15:51:54 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=66; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

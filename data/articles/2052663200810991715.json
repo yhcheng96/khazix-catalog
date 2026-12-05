@@ -1,0 +1,9 @@
+{
+  "post_id": "2052663200810991715",
+  "source_url": "https://x.com/Khazix0918/status/2052663200810991715",
+  "title": "AIHOT今天又更新了一堆东西，于是，又上了一个更新日志页。",
+  "content_text": "AIHOT今天又更新了一堆东西，于是，又上了一个更新日志页。。。可以清楚的看到更新了啥= =\n欢迎大家体验：https://t.co/P7Ruz2yYh3\n今天抽空再把移动端适配给做了 https://t.co/TNqjvcgXGV https://t.co/DNq0OakRbb",
+  "fetched_at": "2026-12-05 15:51:43 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=140; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

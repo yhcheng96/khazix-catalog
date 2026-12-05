@@ -1,0 +1,9 @@
+{
+  "post_id": "2124402284541194348",
+  "source_url": "https://x.com/Khazix0918/status/2124402284541194348",
+  "title": "烦了Claude、Codex、Antigravity几家桌面端来回切换了，然后体验了二十多个各种…",
+  "content_text": "烦了Claude、Codex、Antigravity几家桌面端来回切换了，然后体验了二十多个各种Agent调度的产品以后，又觉得他们的用户体验好像实在太极客太繁琐了，界面上信息也巨多，用起来认知成本太大...有些我想要的调度的偏体验的功能也没有。\n在纠结了一段时间后...\n前天终于决定给自己开个巨坑，还是自己基于各家的CLI，手搓一个Agent调度层的产品吧....\n\n这两天非常快乐，雕琢用户体验实在太有趣了，好像终于又回到了，前些年做产品和做用户体验的时光。\n比如，在自己的小破东西里，仅用几行代码，就把Antigravity基于ACP协议，调成了类似Claude和Codex的在任务过程中不断输出的那种对话的交互感的小功能。\n比如，也终于可以统一管理skill和规则文档了。\n还有很多很多体验上的功能想做。\n\n做到我自己喜欢和满意的那一天，也会给大家开源～",
+  "fetched_at": "2026-12-05 15:49:52 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=note_tweet.text. Evidence: note_tweet.keys=['text']. Referenced/quoted posts not concatenated into content_text."
+}

@@ -1,0 +1,9 @@
+{
+  "post_id": "2046813385292128293",
+  "source_url": "https://x.com/Khazix0918/status/2046813385292128293",
+  "title": "今早群聊有感，图片的公信力崩塌了，再也不是有图有真相了。",
+  "content_text": "今早群聊有感，图片的公信力崩塌了，再也不是有图有真相了。\n人与人之间的信任也崩塌了。 https://t.co/zxLVIvOTSh",
+  "fetched_at": "2026-12-05 15:51:43 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=66; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

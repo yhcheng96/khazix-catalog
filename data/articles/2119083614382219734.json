@@ -1,0 +1,9 @@
+{
+  "post_id": "2119083614382219734",
+  "source_url": "https://x.com/Khazix0918/status/2119083614382219734",
+  "title": "把AIHOT的Codex重置监控给简单升级了一下，现在也监控了Codex新的代言人Andrew。",
+  "content_text": "把AIHOT的Codex重置监控给简单升级了一下，现在也监控了Codex新的代言人Andrew。 \n\n同时因为又看到了Google那个Antigravity的重置通告，所以，顺道手又把Antigravity和Claude的重置监控也做了。。。\n\n现在统一成了重置监控，大家还有想监控的类似的重置更新可以跟我说一声，我判断一下，直接加进去就行，反正AIHOT已经监控了全网几千个AI信源了，随手的事～\n\n老规矩，同样开放了匿名免费API，供大家二次开发玩。希望大家玩的开心～\n\n网址：https://t.co/3Orrx3dNva",
+  "fetched_at": "2026-12-05 15:49:52 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=note_tweet.text. Evidence: note_tweet.keys=['entities', 'text']. Referenced/quoted posts not concatenated into content_text."
+}

@@ -1,0 +1,9 @@
+{
+  "post_id": "2105936290973876379",
+  "source_url": "https://x.com/Khazix0918/status/2105936290973876379",
+  "title": "迭代了一下，又用 Agent 直接用Rust重写了一下桌搭硬件，然后绑定了Claude和Code…",
+  "content_text": "迭代了一下，又用 Agent 直接用Rust重写了一下桌搭硬件，然后绑定了Claude和Codex的双Agent工作状态，还实时监控额度重置，还有今日消耗 Token量。\n舒服了。。。这几天干的最喜欢的一个小东西哈哈哈哈 https://t.co/dsCRl3q2HQ https://t.co/7CAcpK6fJC",
+  "fetched_at": "2026-12-05 15:51:17 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=158; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

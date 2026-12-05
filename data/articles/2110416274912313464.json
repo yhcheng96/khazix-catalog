@@ -1,0 +1,9 @@
+{
+  "post_id": "2110416274912313464",
+  "source_url": "https://x.com/Khazix0918/status/2110416274912313464",
+  "title": "今天Claude推了更新，更新完以后，Claude code的UI和交互设计突然一下变得眉清目秀…",
+  "content_text": "今天Claude推了更新，更新完以后，Claude code的UI和交互设计突然一下变得眉清目秀了起来。\n左边母任务和子任务的关系、任务状态的分组、概览的展示、进度的展示等等，明显是用了心去设计的，体验很好。\n感觉Claude又回到了3月、4月那种极速迭代的状态。。。 https://t.co/8jgMAfWrdT",
+  "fetched_at": "2026-12-05 15:50:41 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=158; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

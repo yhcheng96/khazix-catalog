@@ -1,0 +1,9 @@
+{
+  "post_id": "2111753760326496325",
+  "source_url": "https://x.com/Khazix0918/status/2111753760326496325",
+  "title": "GrokBot直接卸载了。",
+  "content_text": "GrokBot直接卸载了。这个回复就是压死骆驼的最后一根稻草。\n在已经把必须详细思考、深度回复、一定要看清所有等等再回答这种上个时代的要求，都写的满屏都是了，还能干出这种事。\n我实在是忍受不了这个敷衍了事的模型和产品了。 https://t.co/U7OgMJTXJ6 https://t.co/CeBHKUNx2t",
+  "fetched_at": "2026-12-05 15:50:41 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=158; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

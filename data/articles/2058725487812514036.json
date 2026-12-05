@@ -1,0 +1,9 @@
+{
+  "post_id": "2058725487812514036",
+  "source_url": "https://x.com/Khazix0918/status/2058725487812514036",
+  "title": "正好刷到 hyper3D 发布了 Rodin Gen-2.5。",
+  "content_text": "正好刷到 hyper3D 发布了 Rodin Gen-2.5。\n\n瞅了眼介绍有点猛，感觉算是全球头一个搞到千万级面数的 3D 生成模型了。\n\n正好想起前段时间挺火的玩法，我就用 GPT-image2 + hyper3D 搞了张科普风的细胞结构 3D 图，真的一次出。\n\n步骤究极简单，有嘴就行。\n\n先让 GPT-image2 出了张结构特别复杂的细胞剖面图，然后丢进 hyper3D。\n\n进去选图生 3D 那张卡片，传图，模型选 Gen-2.5，计算强度我直接拉到 Extreme-High。\n\n这档是在模型层面做雕塑级别的细节，专门干结构复杂的。\n等几十秒模型出来，确认完材质，一个能直接拿去科普的细胞结构 3D 效果图就成了。\n\n线粒体、细胞核这些都跟我给的图一模一样，结构细节的还原度也都很高。。。\n\n真的非常有意思。\n老规矩，官网放下面了：\nhttps://t.co/VvVoQry2Vp\n感兴趣的朋友可以玩玩看。",
+  "fetched_at": "2026-12-05 15:51:43 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=note_tweet.text. Evidence: note_tweet.keys=['entities', 'text']. Referenced/quoted posts not concatenated into content_text."
+}

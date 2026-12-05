@@ -1,0 +1,9 @@
+{
+  "post_id": "2099534818623246815",
+  "source_url": "https://x.com/Khazix0918/status/2099534818623246815",
+  "title": "有时候给GPT-6太高的权限也不是什么好事，就像我现在正在非常狼狈的核查到底是怎么几天时间烧了我…",
+  "content_text": "有时候给GPT-6太高的权限也不是什么好事，就像我现在正在非常狼狈的核查到底是怎么几天时间烧了我3000多块钱的MiMo的API额度的...\n我的心都在滴血...我真的想骂人了... https://t.co/qEPN3a9nfW",
+  "fetched_at": "2026-12-05 15:51:17 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=115; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

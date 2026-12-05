@@ -1,0 +1,9 @@
+{
+  "post_id": "2024192713994981765",
+  "source_url": "https://x.com/Khazix0918/status/2024192713994981765",
+  "title": "让Claude Opus 4.6 review了两遍，自己觉得自己一丁点问题都没有了，让GPT-…",
+  "content_text": "让Claude Opus 4.6 review了两遍，自己觉得自己一丁点问题都没有了，让GPT-5.3 codex 又review了一遍。。。\nOpus：你同事review质量确实高。。。 https://t.co/sI9YtltYVu",
+  "fetched_at": "2026-12-05 15:51:54 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=118; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

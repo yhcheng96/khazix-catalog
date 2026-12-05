@@ -1,0 +1,9 @@
+{
+  "post_id": "2100614133171552435",
+  "source_url": "https://x.com/Khazix0918/status/2100614133171552435",
+  "title": "终于有空测一下Jev了，在分类准确度确实不错，AIHOT上一个小小的预筛任务，就是判断一个内容进…",
+  "content_text": "终于有空测一下Jev了，在分类准确度确实不错，AIHOT上一个小小的预筛任务，就是判断一个内容进来，是否跟AI相关。\n\nGLM 5.3 Flash是唯一一个全对的，但是也最慢和最贵。\nJev目前看起来是最综合的，准确性第二+便宜很多，比DeepSeek V4.1 Flash在空闲阶段还要便宜。\n\n但是问题在于，Qwen 3.7 Flash还是太便宜了...价格比Jev还要低一半，并且速度上也没有拉开差距，Jev说好的百毫秒级响应呢。。。\n\n还在测其他任务，思考一下要不要为了精准性提高几个点接受成本翻倍然后切换到Jev上Emmmmm",
+  "fetched_at": "2026-12-05 15:51:17 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=note_tweet.text. Evidence: note_tweet.keys=['text']. Referenced/quoted posts not concatenated into content_text."
+}

@@ -1,0 +1,9 @@
+{
+  "post_id": "2031190604022169646",
+  "source_url": "https://x.com/Khazix0918/status/2031190604022169646",
+  "title": "OpenClaw的微信指数热度正式破亿，去年那波Deepseek的热度峰值是9.8亿🤣 看看这一…",
+  "content_text": "OpenClaw的微信指数热度正式破亿，去年那波Deepseek的热度峰值是9.8亿🤣\n看看这一次，会不会，创造新的历史 https://t.co/9KkIixjK9m",
+  "fetched_at": "2026-12-05 15:51:43 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=84; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

@@ -1,0 +1,9 @@
+{
+  "post_id": "2049673817589698916",
+  "source_url": "https://x.com/Khazix0918/status/2049673817589698916",
+  "title": "分享一下2026我最常用的AI产品。",
+  "content_text": "分享一下2026我最常用的AI产品。\n\n自去年8月之后，时间又过了大半年，我觉得我又可以来分享一下我现在最常用的AI产品了。\nAI圈的变化，实在是太快了。\n\n毕竟，马上五一假期了。\n我相信很多朋友肯定不出去玩，要在家里学AI的对吧？肯定的吧！\n所以咧，出一期这个，也能帮大家，在五一假期学习AI。\n\n坦诚的讲，我用的大部分都是海外版的产品，因为从能力和质量上来说，目前海外版的一些产品确实能力更强，但也更贵。\n\n但考虑到很多人的不方便，所以如果国内有水平差不多的，我也会推荐一个国内的产品，方便大家使用，如果某项能力差很多的，我就不推荐了。\n\n那么，咱们开始。\n\n1. 知识问答：\nGPT-5.5（幻觉极低）\n豆包（国内）\n\n2. 内容创作与知识管理：\nClaude Opus 4.6（独一档的夯，别用Opus 4.7，真的拉）\nDeepSeek V4 Pro（国内）\n\n3. 数据分析：\nCodex + GPT-5.5\nClaude Code + GLM-5.1（国内）\n\n4. 前端设计：\nGemini 3.1 Pro\nKimi K2.6（国内）\n\n5. 架构规划：\nClaude Code + Claude Opus 4.7\nClaude Code + GLM-5.1（国内）\n\n6. 代码开发执行：\nCodex + GPT-5.5\nClaude Code + GLM-5.1（国内）\nPS：我现在一般是cc + Opus 4.7做完规划以后，Codex + GPT-5.5去进行详细开发和执行。\n\n7. 深度研究：\nChatGPT DeepResearch\n豆包（国内）\n\n8. 图片与平面设计：\nGPT-image-2（独一档的夯）\n即梦Seedream-5.0-lite（国内）\n\n9. 视频生成与编辑：\nSeedance 2.0（运动质感）\n可灵3.0（电影质感，原生4k夯爆了）\nPS：两个都是国内的。\n\n10. 音乐生成：\nSuno v5.5\nMiniMax Music 2.6（国内）\n\n11. 3D生成：\nTripoAI\n\n12：AI输入法：\n豆包输入法（语音输入夯爆了）\n\n13：AI硬件：\n飞书录音豆（帮我拿我自己每天的语音对话Context进飞书会议纪要）\nGetSeed录音卡（帮我每天发芽获得新的认知）\n\n14：AI热点资讯获取：\nAIHOT（我自己做的，浓缩了三年做AI自媒体的经验，五一我在家里再优化一下成本和服务器还有安全啥的，预计五一节后可以给所有人免费开放使用，做都做了，不如给大家一起玩）\n\n感觉我几乎常用的就这些了，有点想不起来别的了。。。\n如果大家有自己想知道的其他场景的好用的AI产品，也可以在评论区提问，玩了这么多，知无不言。\n\n大概就是这样。\n大家五一快乐！\n\n如果没啥大热点的话，那咱们节后再见啦！",
+  "fetched_at": "2026-12-05 15:51:43 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=note_tweet.text. Evidence: note_tweet.keys=['text']. Referenced/quoted posts not concatenated into content_text."
+}

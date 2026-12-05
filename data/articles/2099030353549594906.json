@@ -1,0 +1,9 @@
+{
+  "post_id": "2099030353549594906",
+  "source_url": "https://x.com/Khazix0918/status/2099030353549594906",
+  "title": "给大家在AIHOT上更新一个被催了无数遍的小功能：Tibo重置监控。",
+  "content_text": "给大家在AIHOT上更新一个被催了无数遍的小功能：Tibo重置监控。\n\n以后大家就不用怕Tibo重置Codex然后看不到浪费Token了：\n日历查记录：全员重置、发重置卡分开标记，统一换算成北京时间，帖子附中文译文和原帖链接。\n群里收通知：监测到新的重置、发卡预告或确认消息，会自动推送到群里。\n开放 API：无需 API Key，返回 JSON，包含历史记录、北京时间和原帖链接，可以接入自己的工具。\n\n👉 Tibo重置日历：https://t.co/4zdZZoFUJ0\n🔌 API 接口：GET https://t.co/w3uCu7zzr5\n📖 接入说明：https://t.co/0gd0Q3BtHM\n\n希望大家少刷几次推，多领几次卡～快乐Coding～",
+  "fetched_at": "2026-12-05 15:51:17 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=note_tweet.text. Evidence: note_tweet.keys=['entities', 'text']. Referenced/quoted posts not concatenated into content_text."
+}

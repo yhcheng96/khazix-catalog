@@ -1,0 +1,9 @@
+{
+  "post_id": "2041725662025986181",
+  "source_url": "https://x.com/Khazix0918/status/2041725662025986181",
+  "title": "AI FUT大会之I人在仰仗的大佬、好朋友面前，i不存在的😌",
+  "content_text": "AI FUT大会之I人在仰仗的大佬、好朋友面前，i不存在的😌 https://t.co/YFtumZRTr3",
+  "fetched_at": "2026-12-05 15:51:43 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=54; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

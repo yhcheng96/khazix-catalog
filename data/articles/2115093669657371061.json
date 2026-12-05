@@ -1,0 +1,9 @@
+{
+  "post_id": "2115093669657371061",
+  "source_url": "https://x.com/Khazix0918/status/2115093669657371061",
+  "title": "Claude操控浏览器或者操控电脑的任务，我一般都是让Claude启动Codex指挥它来去完成任…",
+  "content_text": "Claude操控浏览器或者操控电脑的任务，我一般都是让Claude启动Codex指挥它来去完成任务。\n\n今天GPT 6.1 Terra发了之后，测了一下，确实很快，效果和稳定性也不错，也非常的省，非常适合日常用来处理一下常规的操控浏览器&amp;电脑任务。\n\n直接原地把默认模型从GPT-6.1 Sol high切换到GPT-6.1 Terra https://t.co/wqLI1b8v03",
+  "fetched_at": "2026-12-05 15:50:41 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=196; note_tweet=yes; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

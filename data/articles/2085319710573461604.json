@@ -1,0 +1,9 @@
+{
+  "post_id": "2085319710573461604",
+  "source_url": "https://x.com/Khazix0918/status/2085319710573461604",
+  "title": "嫌AIHOT每次在后台加信源太麻烦了。",
+  "content_text": "嫌AIHOT每次在后台加信源太麻烦了。\n\n于是，花了10分钟用Agent手搓了一个小插件，只要我点击关注X账号，就会自动弹出弹窗，然后选择是否加入到AIHOT的监控信源里面去，是加入精选组还是加入氛围组。\n\n我选择了之后，就会把这个任务发送到我家里的Mac Mini的Codex上，通过加信源监控skill自动完成分类、评级、回测、补抓等等。。。\n\n也可以直接在某个网页打开，把某个网页加入到监控信源里以后自动爬取。\n\nAgent时代，真的是懒逼最好的时代。",
+  "fetched_at": "2026-12-05 15:51:17 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=note_tweet.text. Evidence: note_tweet.keys=['text']. Referenced/quoted posts not concatenated into content_text."
+}

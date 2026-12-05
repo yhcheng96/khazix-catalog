@@ -1,0 +1,9 @@
+{
+  "post_id": "2068642377926050254",
+  "source_url": "https://x.com/Khazix0918/status/2068642377926050254",
+  "title": "Anthropic突然大赦天下了，居然把我24年初就被封掉的Google账号解封了，怒氪200刀…",
+  "content_text": "Anthropic突然大赦天下了，居然把我24年初就被封掉的Google账号解封了，怒氪200刀，我的Claude账号和Google账号终于对上了，也终于可以用Claude原生的chrome插件随便的进行浏览器操控了。。。\n所以，我现在有2个200刀的Max账号了，赶紧蹬... https://t.co/cD1WhsGPyo",
+  "fetched_at": "2026-12-05 15:51:43 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=163; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

@@ -1,0 +1,9 @@
+{
+  "post_id": "2079591269958058011",
+  "source_url": "https://x.com/Khazix0918/status/2079591269958058011",
+  "title": "这就是用GPT-5.6 Sol Ultra 烧了20亿token烧出来的科研探索...🤡🤡🤡 我…",
+  "content_text": "这就是用GPT-5.6 Sol Ultra 烧了20亿token烧出来的科研探索...🤡🤡🤡\n我他妈的...\n这是拿19亿token去打斗地主了吗 https://t.co/BNhiNOMvqp",
+  "fetched_at": "2026-12-05 15:51:17 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=97; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

@@ -1,0 +1,9 @@
+{
+  "post_id": "2022732707894300848",
+  "source_url": "https://x.com/Khazix0918/status/2022732707894300848",
+  "title": "ChatGPT的Pro会员还是太香了。",
+  "content_text": "ChatGPT的Pro会员还是太香了。\n用了Codex之后，每天几乎都断断续续的在用GPT-5.3-codex进行两个项目的并行开发，但是几乎没有被防沉迷过，刚刚一看，2月17号重置，我的7日额度居然还有62%，尼玛。。。",
+  "fetched_at": "2026-12-05 15:51:54 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=111; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

@@ -1,0 +1,9 @@
+{
+  "post_id": "2096602176676303079",
+  "source_url": "https://x.com/Khazix0918/status/2096602176676303079",
+  "title": "GPT-6 Astra火的连OpenAI这种巨物都算力吃紧了吗... 我还是200刀用户，只并发…",
+  "content_text": "GPT-6 Astra火的连OpenAI这种巨物都算力吃紧了吗...\n我还是200刀用户，只并发了两个开发任务，然后第二个任务就不断的弹“模型容量已满”...\nCoding个东西Coding的好憋屈。\n只能说，利好英伟达，英伟达还得涨。。。。 https://t.co/40PnHZ7fMB",
+  "fetched_at": "2026-12-05 15:51:17 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=145; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

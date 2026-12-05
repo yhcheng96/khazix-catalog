@@ -1,0 +1,9 @@
+{
+  "post_id": "2034306301841596614",
+  "source_url": "https://x.com/Khazix0918/status/2034306301841596614",
+  "title": "我靠，就在刚刚，小米官宣了，前几天Openrouter上的匿名模型终于揭晓了，搞半天全猜错了，没…",
+  "content_text": "我靠，就在刚刚，小米官宣了，前几天Openrouter上的匿名模型终于揭晓了，搞半天全猜错了，没想到是小米MiMo，牛逼。。。\n\n我看了下，小米这次一口气放了3个MiMo新模型，那个很猛的匿名模型Hunter Alpha真身原来是MiMo-V2-Pro，万亿参数+百万级上下文，这基本上是国内头一个做到这个规格的吧。\n\n我去看了下AA榜单，全球第八，中国第二，真的可以说国内第一梯队了。。。\n\n而且这次主打Agent场景优化，我简单上手试了试，工具调用成功率确实还不错，跟Claude、Gemini那几个也能掰掰手腕。\n\n主要是现在API还免费，我觉得这个可以当作龙虾的天选模型了==",
+  "fetched_at": "2026-12-05 15:51:43 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=note_tweet.text. Evidence: note_tweet.keys=['text']. Referenced/quoted posts not concatenated into content_text."
+}

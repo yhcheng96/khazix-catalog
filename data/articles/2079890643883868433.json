@@ -1,0 +1,9 @@
+{
+  "post_id": "2079890643883868433",
+  "source_url": "https://x.com/Khazix0918/status/2079890643883868433",
+  "title": "@LeonardEspresso 很多都是一轮就直接过CI了，没啥问题，Ultra别用，问题太大…",
+  "content_text": "@LeonardEspresso 很多都是一轮就直接过CI了，没啥问题，Ultra别用，问题太大了",
+  "fetched_at": "2026-12-05 15:51:17 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=49; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

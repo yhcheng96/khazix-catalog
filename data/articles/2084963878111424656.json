@@ -1,0 +1,9 @@
+{
+  "post_id": "2084963878111424656",
+  "source_url": "https://x.com/Khazix0918/status/2084963878111424656",
+  "title": "这个写作Skill刚刚又小幅迭代了一版，一些AI味比较重的禁用词在一些写作能力一般的模型上面出现…",
+  "content_text": "这个写作Skill刚刚又小幅迭代了一版，一些AI味比较重的禁用词在一些写作能力一般的模型上面出现的概率会更小了，同时禁止了一些同义句映射的问题。\n\n开源这个Skill呢，其实也就是希望帮助那些不会表达的人，能借助这个东西辅助自己进行一些创作和表达。\n\n它当然不能替代那些真情实感的，真正有活人味的东西。就像我们没有办法用AI来替代自己的思想一样。\n\n开源地址：https://t.co/aRkbQ4swb2\n希望对大家有用。",
+  "fetched_at": "2026-12-05 15:51:17 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=note_tweet.text. Evidence: note_tweet.keys=['entities', 'text']. Referenced/quoted posts not concatenated into content_text."
+}

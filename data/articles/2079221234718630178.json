@@ -1,0 +1,9 @@
+{
+  "post_id": "2079221234718630178",
+  "source_url": "https://x.com/Khazix0918/status/2079221234718630178",
+  "title": "可能很多人不知道，其实现在做代码Review最牛逼的，是ChatGPT网页版上的GPT-5.6…",
+  "content_text": "可能很多人不知道，其实现在做代码Review最牛逼的，是ChatGPT网页版上的GPT-5.6 Sol Pro模式。\n其Review水平和深度，让Fable 5都甘拜下风。。。 https://t.co/Cc48oQdR16",
+  "fetched_at": "2026-12-05 15:51:17 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=112; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

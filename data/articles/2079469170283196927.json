@@ -1,0 +1,9 @@
+{
+  "post_id": "2079469170283196927",
+  "source_url": "https://x.com/Khazix0918/status/2079469170283196927",
+  "title": "为了让AIHOT的聚类更准一点，只能自己干标注了。",
+  "content_text": "为了让AIHOT的聚类更准一点，只能自己干标注了。。。\n所有的工作干到底层，怎么最后都是给Agent干标注呢... https://t.co/y70CvzEEPY",
+  "fetched_at": "2026-12-05 15:51:17 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=81; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

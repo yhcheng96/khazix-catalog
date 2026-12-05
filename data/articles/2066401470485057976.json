@@ -1,0 +1,9 @@
+{
+  "post_id": "2066401470485057976",
+  "source_url": "https://x.com/Khazix0918/status/2066401470485057976",
+  "title": "Codex现在对我最大的作用，就是在手机上启动家里电脑上的Claude code，然后开启远程控…",
+  "content_text": "Codex现在对我最大的作用，就是在手机上启动家里电脑上的Claude code，然后开启远程控制，方便我在手机上继续coding...🤣🤣🤣\n说实话， Claude自己客户端的Dispatch实在是太难用了。。。\n​其实不止 Dispatch，整个客户端做的都挺垃圾的。。。 https://t.co/PWK0mwmL9R",
+  "fetched_at": "2026-12-05 15:51:43 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=162; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

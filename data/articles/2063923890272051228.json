@@ -1,0 +1,9 @@
+{
+  "post_id": "2063923890272051228",
+  "source_url": "https://x.com/Khazix0918/status/2063923890272051228",
+  "title": "最近几天，微信Agent曝光的消息越来越多了。",
+  "content_text": "最近几天，微信Agent曝光的消息越来越多了。\n我简单汇总一下：\n\n6月2日，据外媒，腾讯正在测试一款嵌入微信的AI Agent，用户在微信主界面向右滑动即可唤出Agent对话窗口，通过自然语言下达指令后，Agent可自动调用微信生态内数百万个小程序完成任务，演示场景包括根据口味和价格要求找到一家咖啡馆并完成点单。\n\n6月4日，据媒体消息，微信正在与华为、荣耀、小米、OPPO、vivo等手机厂商合作推出A2A（Agent-to-Agent）助手能力，可通过手机语音助理发起微信的音视频通话，或向好友发送消息。\n\n6月8日，微信官方发布《关于开发者接入微信AI生态的指引》，面向小程序开发者们，开始提供接入微信AI生态的能力，未来，可以让微信的AI，对你的小程序能直接调用。\n\n今天这条指引，我觉得最有意思的细节是它提供的自动接入模式。\n\n只要你授权，打开按钮，微信就可以选择用他们的方式（可能是GUI Agent）来帮助开发者进行全自动改造，原因是小程序数量数以百万计、由不同开发者维护、界面逻辑千差万别，要求所有人配合改造不现实。\n\n而且这事好像也只有微信能干了，因为小程序的代码本身就跑在微信的沙箱里，微信天然有读取和分析的能力。\n\n这跟之前所有厂做Agent生态的方法都不一样，微信还是微信，生态太恐怖了。\n\n而且小程序的用完即走的理念，也天然的适合Agent调用的。\n海量的小程序，在一瞬间，直接成为了微信Agent背后最庞大的跟现实世界交互的桥梁。\n\n2017年1月9号小程序的种子，没想到，开花发芽在了更庞大的Agent时代。\n\n这些消息组合起来，基本上你就可以拼凑出，一个属于微信Agent的图景了。\n\n微信，要成为AI时代真正的那个操作系统。\n\n外部连接硬件，把自己变成一个巨大的Agent，供硬件厂商调用。\n内部连接恐怖的微信生态和数百万小程序，成为渠道分发的王。\n\n曾经我聊过现在AI产品的商业模式，目前只有两种，一种还卖注意力，就是ChatGPT广告的路子，一种是卖生产力，就是Claude Code的路子。\n\n但是在我的理解里，还有第三种。\nAgentic Commerce，代理式交易。\n\n就是AI直接替你完成一笔交易，帮你订机票、帮你买东西等等，然后AI从这笔交易里抽一个佣金。\n\n要知道，光电商一项，全球一年的GMV大概就是7万亿美金，更别提旅游市场、金融市场等等。\n而现在，好像，微信Agent的生态，好像天然摸到了Agentic Commerce的雏形。\n\n这个局，一旦成了。\n那就真的是，比当年微信本身。\n还要大的事。",
+  "fetched_at": "2026-12-05 15:51:43 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=note_tweet.text. Evidence: note_tweet.keys=['text']. Referenced/quoted posts not concatenated into content_text."
+}

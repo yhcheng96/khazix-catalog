@@ -1,0 +1,9 @@
+{
+  "post_id": "2030538779862458774",
+  "source_url": "https://x.com/Khazix0918/status/2030538779862458774",
+  "title": "每次小龙虾把自己改废了都得靠Claude Code救火，即使背后都是同一个模型Claude So…",
+  "content_text": "每次小龙虾把自己改废了都得靠Claude Code救火，即使背后都是同一个模型Claude Sonnet 4.6，智商上都不是一个级别...\n工程实现上差距太大了。\n但是这不妨碍OpenClaw依然是最适合大众用的产品。。。 https://t.co/7RARLnNvTp",
+  "fetched_at": "2026-12-05 15:51:54 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=136; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

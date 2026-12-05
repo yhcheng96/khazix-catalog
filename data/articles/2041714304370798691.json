@@ -1,0 +1,9 @@
+{
+  "post_id": "2041714304370798691",
+  "source_url": "https://x.com/Khazix0918/status/2041714304370798691",
+  "title": "哈哈哈哈今天的神秘嘉宾揭晓了，没错，其实是我的偶像Tim哈哈哈哈哈！",
+  "content_text": "哈哈哈哈今天的神秘嘉宾揭晓了，没错，其实是我的偶像Tim哈哈哈哈哈！！\n非常感谢Tim以特别的形式，给现场的大家分享影视飓风用AI创作的心得感受！\n \nAI FUT还在进行中，欢迎来玩～ https://t.co/EvlgMULGJR",
+  "fetched_at": "2026-12-05 15:51:43 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=117; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

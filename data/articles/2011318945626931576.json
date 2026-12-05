@@ -1,0 +1,9 @@
+{
+  "post_id": "2011318945626931576",
+  "source_url": "https://x.com/Khazix0918/status/2011318945626931576",
+  "title": "发个我2026年现在最常用的AI工具： 1. GPT-5.2 Thinking - 写内容、事实…",
+  "content_text": "发个我2026年现在最常用的AI工具：\n\n1. GPT-5.2 Thinking - 写内容、事实核查、做研究。\n\n2. GPT 5.2 Pro - 做研究用，感觉现在比DeepResearch好用很多。\n\n3. Gemini 3 Pro - 做好看的前端。\n\n4. Codex - 改各种我看不懂但是运行不起来的BUG。\n\n5. OpenCode + oh-my-opencode - Vibe Coding（用的御三家的模型）\n\n6. Comet - AI浏览器，帮我干一些网页Agent任务(PS：Atlas真垃圾）\n\n7. Lovart - 各种Vibe设计P图。\n\n8. Midjourney - niji 7 赛高。\n\n9. Suno - 每天给自己做歌真开心啊。。。\n\n10. MiniMax - 最好的TTS语音合成！\n\n11. Tripo - 买了拓竹H2C，现在天天用Tripo做3D模型然后打印。。。\n\n就这些，暂时没想到别的了，想到再补= =",
+  "fetched_at": "2026-12-05 15:51:54 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=note_tweet.text. Evidence: note_tweet.keys=['text']. Referenced/quoted posts not concatenated into content_text."
+}

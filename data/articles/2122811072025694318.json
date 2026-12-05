@@ -1,0 +1,9 @@
+{
+  "post_id": "2122811072025694318",
+  "source_url": "https://x.com/Khazix0918/status/2122811072025694318",
+  "title": "GPT系列模型在做代码审查上还是挺强的，这次进步的也不错，GPT-6.2 Sol xhigh就是…",
+  "content_text": "GPT系列模型在做代码审查上还是挺强的，这次进步的也不错，GPT-6.2 Sol xhigh就是我新一代的代码审查真神了。\n\n在我自己构建的非常简易的评测集中，GPT-6.1 Sol只能找出来65%的问题，但是GPT-6.2 Sol达到了84%，GPT-6.2 Astra史无前例的快直接干满了，直接干到了96%。\n\n而在价格和时间上，GPT-6.2 Astra相比GPT-6.2 Sol慢了大概一倍，贵了4倍，换来的是多找出了十几个BUG。\n\n但是对我场景来说，除了写后端、做审查，别的好像也不太行了...\n甚至我觉得，方案规划能力（非科研）变得比6 Astra还要差，并且更不可读了...",
+  "fetched_at": "2026-12-05 15:49:52 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=note_tweet.text. Evidence: note_tweet.keys=['text']. Referenced/quoted posts not concatenated into content_text."
+}

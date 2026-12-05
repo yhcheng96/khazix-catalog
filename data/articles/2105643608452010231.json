@@ -1,0 +1,9 @@
+{
+  "post_id": "2105643608452010231",
+  "source_url": "https://x.com/Khazix0918/status/2105643608452010231",
+  "title": "把家里的这个像素时钟用AI进行了一下二次开发，直接跟电脑上的Claude Code的所有状态挂钩…",
+  "content_text": "把家里的这个像素时钟用AI进行了一下二次开发，直接跟电脑上的Claude Code的所有状态挂钩，支持并行会话。\n有一说一，就审美这块，Claude还是太强了，Codex的做的效果真的丑哭我了。。。 https://t.co/wjbwtOEaIs",
+  "fetched_at": "2026-12-05 15:51:17 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=123; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

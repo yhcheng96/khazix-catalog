@@ -1,0 +1,9 @@
+{
+  "post_id": "2024343933086814622",
+  "source_url": "https://x.com/Khazix0918/status/2024343933086814622",
+  "title": "小龙虾还是太火了，所有的玩家都不想放过这波浪潮啊",
+  "content_text": "小龙虾还是太火了，所有的玩家都不想放过这波浪潮啊 https://t.co/HOOaR0Ncyg",
+  "fetched_at": "2026-12-05 15:51:54 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=48; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

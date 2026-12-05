@@ -1,0 +1,9 @@
+{
+  "post_id": "2079381435732160899",
+  "source_url": "https://x.com/Khazix0918/status/2079381435732160899",
+  "title": "啊？开着GPT-5.6 Sol Ultra干个AIHOT的聚类工程任务，因为发现现在市面上SOT…",
+  "content_text": "啊？开着GPT-5.6 Sol Ultra干个AIHOT的聚类工程任务，因为发现现在市面上SOTA的论文效果也不是很好，于是让它自己去做知识图谱和数学层面的底层突破，目标希望能在聚类算法上达到SOTA。\n然后，跑了6个小时，直接给我还剩92%的Codex周额度蹬完了...尼玛？？？ https://t.co/rVwYFxqMD7",
+  "fetched_at": "2026-12-05 15:51:17 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=165; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

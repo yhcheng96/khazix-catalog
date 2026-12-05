@@ -1,0 +1,9 @@
+{
+  "post_id": "2023362537488896180",
+  "source_url": "https://x.com/Khazix0918/status/2023362537488896180",
+  "title": "千问3.5刚刚开源了，今天是真的卷不动了，好多人催我总结一下，我说今天除夕夜，放过我吧，你们直接…",
+  "content_text": "千问3.5刚刚开源了，今天是真的卷不动了，好多人催我总结一下，我说今天除夕夜，放过我吧，你们直接看千问原文吧。。\n省流：原生多模态模型，397B参数的模型，推理激活17B，支持1M上下文。目前千问APP、阿里云百炼已经可用。\n最后，真的新年快乐了!!!\n晚上记得看春晚! https://t.co/FGGm8uFGDm",
+  "fetched_at": "2026-12-05 15:51:54 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=159; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

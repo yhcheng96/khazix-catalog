@@ -1,0 +1,9 @@
+{
+  "post_id": "2102405386309665101",
+  "source_url": "https://x.com/Khazix0918/status/2102405386309665101",
+  "title": "什么Muse、Grok Bot，都不如一台属于自己的24小时Agent终端。",
+  "content_text": "什么Muse、Grok Bot，都不如一台属于自己的24小时Agent终端。\n把之前M4的Macmini鸟枪换炮一下...就是这价格真的涨的太恐怖了... https://t.co/N2opEDFcHf",
+  "fetched_at": "2026-12-05 15:51:17 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=101; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

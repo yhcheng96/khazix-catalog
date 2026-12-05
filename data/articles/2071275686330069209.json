@@ -1,0 +1,9 @@
+{
+  "post_id": "2071275686330069209",
+  "source_url": "https://x.com/Khazix0918/status/2071275686330069209",
+  "title": "Claude Code闹鬼了？",
+  "content_text": "Claude Code闹鬼了？我也没手动叫停啊，我对话里更没说过要写一份详细的文档啊，这TM到底哪来的？？？\n这两天串信息感觉有点过于严重了吧，我的代码里经常会有莫名奇妙的改动，还TM能不能用了啊 https://t.co/becOnwx27K",
+  "fetched_at": "2026-12-05 15:51:43 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=122; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

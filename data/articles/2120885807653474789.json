@@ -1,0 +1,9 @@
+{
+  "post_id": "2120885807653474789",
+  "source_url": "https://x.com/Khazix0918/status/2120885807653474789",
+  "title": "AIHOT上线半年了，我几乎从来没有见过95分以上的新闻，连90分的，都屈指可数。",
+  "content_text": "AIHOT上线半年了，我几乎从来没有见过95分以上的新闻，连90分的，都屈指可数。\n但是今天，黄仁勋辞职，这条新闻，AIHOT第一次打出来98分。。。\n真正的见证历史了。。。 https://t.co/ysBRIcKMMT",
+  "fetched_at": "2026-12-05 15:49:52 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=111; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

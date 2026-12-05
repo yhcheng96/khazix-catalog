@@ -1,0 +1,9 @@
+{
+  "post_id": "2118682277102391312",
+  "source_url": "https://x.com/Khazix0918/status/2118682277102391312",
+  "title": "终于出差完回家了，打开了Windows电脑，花了一点时间，给Agent-Autoloop做完了W…",
+  "content_text": "终于出差完回家了，打开了Windows电脑，花了一点时间，给Agent-Autoloop做完了Windows兼容。 目前已经上线，Windows也支持啦！欢迎使用～ \nhttps://t.co/B6dqJ1H5X9\n（PS：开源没几天，已经3.5K的Star了，只能说，感谢各位！！！真心希望这个小小的项目，能对大家有用～） https://t.co/7aoCX9WzCk https://t.co/vTm1JcvAbB",
+  "fetched_at": "2026-12-05 15:49:52 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=210; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

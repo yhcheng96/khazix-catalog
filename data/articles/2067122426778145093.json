@@ -1,0 +1,9 @@
+{
+  "post_id": "2067122426778145093",
+  "source_url": "https://x.com/Khazix0918/status/2067122426778145093",
+  "title": "智谱 YYDS！ 官方评分也终于出来了，真是真的可以跟 Opus 4.8 掰掰手腕了",
+  "content_text": "智谱 YYDS！\n官方评分也终于出来了，真是真的可以跟 Opus 4.8 掰掰手腕了 https://t.co/HjBjE9xddq",
+  "fetched_at": "2026-12-05 15:51:43 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=66; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

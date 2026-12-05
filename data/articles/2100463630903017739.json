@@ -1,0 +1,9 @@
+{
+  "post_id": "2100463630903017739",
+  "source_url": "https://x.com/Khazix0918/status/2100463630903017739",
+  "title": "有的时候，自己发现了一个小技巧，然后满心欢喜的分享出来，希望能帮到更多的人。",
+  "content_text": "有的时候，自己发现了一个小技巧，然后满心欢喜的分享出来，希望能帮到更多的人。\n\n然后总是能看到一种评论“这不就是XXX吗”，“别人早就做过了早就知道了”，“又不知道抄了谁”。。。\n\n有的时候，感觉挺失望的，也挺悲哀的。我只是想分享一下，可他们总是想证明，你没有那么了不起。\n\n可我本身就没有那么了不起啊。\n我只是想分享一下我自己的欣喜，仅此而已。\n\nAI有些时候确实更让人开心。",
+  "fetched_at": "2026-12-05 15:51:17 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=note_tweet.text. Evidence: note_tweet.keys=['text']. Referenced/quoted posts not concatenated into content_text."
+}

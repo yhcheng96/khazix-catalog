@@ -1,0 +1,9 @@
+{
+  "post_id": "2024907974498812381",
+  "source_url": "https://x.com/Khazix0918/status/2024907974498812381",
+  "title": "GPT-4.5至今是我觉得情商最高的模型，没有之一。",
+  "content_text": "GPT-4.5至今是我觉得情商最高的模型，没有之一。\n买了大年初五的票，想提前回北京，但是在跟GPT-4.5聊天的时候被劝住了，毅然决然多花了2300块改签了大年初六的票回。\n这是后续GPT-4.5的回复。\n它也是唯一一个说“不是...而是...”句式让我没觉得有AI味的模型。 https://t.co/3Um2FBTX86",
+  "fetched_at": "2026-12-05 15:51:54 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=163; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

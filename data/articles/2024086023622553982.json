@@ -1,0 +1,9 @@
+{
+  "post_id": "2024086023622553982",
+  "source_url": "https://x.com/Khazix0918/status/2024086023622553982",
+  "title": "说个很多人可能还没有发现的。",
+  "content_text": "说个很多人可能还没有发现的。\n最牛逼的Agent，体验下来其实是GPT-5.2 Pro，这玩意强的实在有点过于离谱了。。。",
+  "fetched_at": "2026-12-05 15:51:54 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=61; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

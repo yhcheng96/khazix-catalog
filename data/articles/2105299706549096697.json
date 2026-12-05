@@ -1,0 +1,9 @@
+{
+  "post_id": "2105299706549096697",
+  "source_url": "https://x.com/Khazix0918/status/2105299706549096697",
+  "title": "这两天太多的人问我怎么防止claude被封号了，然后我之前是设备被标记了，所以几乎就是半个小时就…",
+  "content_text": "这两天太多的人问我怎么防止claude被封号了，然后我之前是设备被标记了，所以几乎就是半个小时就会被封。\n不过新的Claude账号，截止今天，已经稳定开发6天了，目前没没看到啥问题，所以呢，也斗胆给大家分享一下我的小小的经验。\n\n1. 用Google账号登录，如果自己的号被封完了，尽可能借朋友或者是家人的老号，能不用新注册的Google账号就不用新注册。\n2. 自建静态IP家宽（我是搭的日本的家宽，我就不挂地址了，免得说我打广告，我没用美国的）\n3. 一台新机器，或者清除之前的所有的设备痕迹。（我是正好买的新的MacMini到了，旧设备可以直接清除一些痕迹啥的，X里搜Claude防封指南有很多）\n4. 设备时区改台湾（不要新加坡，一堆蒸馏的。）\n5. Mac的定位直接关掉。\n5. 使用APP Store或者Google Play支付，我自己是用Google Play绑定的中国Visa卡走的订阅。\n6. 不要一上来就开200刀的Max，我是先开20刀，然后升100刀，最后用完了再升200刀。其实100刀的Max对于大多数人来说已经够用了。\n7. 不要用手机端的Claude，也不要多设备登录，我是家里有一台24小时的Mac Mini，Claude就运行在这上面，在外面或者在别的设备上想用的话，直接UU远程控制家里的Claude，保证IP永远统一。\n8. 其他的没啥，如果想到了，我会在评论区里面继续补充。其他的朋友如果有自己的经验，也可以在评论区里面共享。\n\n目前有几个现实中的朋友通过这种方式稳定的用了三四天了，我自己感觉还行。\n当然，最后给自己叠个甲，我只是分享一下我的经验，但是如果最后真的被封了，那也别来找我。。。我也解决不了。😂",
+  "fetched_at": "2026-12-05 15:51:17 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=note_tweet.text. Evidence: note_tweet.keys=['text']. Referenced/quoted posts not concatenated into content_text."
+}

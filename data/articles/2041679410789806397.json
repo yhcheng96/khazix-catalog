@@ -1,0 +1,9 @@
+{
+  "post_id": "2041679410789806397",
+  "source_url": "https://x.com/Khazix0918/status/2041679410789806397",
+  "title": "妆前→妆后 猜下坤哥今天啥角色🤣 我们AI FUT终于终于快开场了！",
+  "content_text": "妆前→妆后\n猜下坤哥今天啥角色🤣\n我们AI FUT终于终于快开场了！！！！！朋友们都到哪了\n\n我们开场表演很帅，大家别错过～ https://t.co/XdSgZxD6Vf",
+  "fetched_at": "2026-12-05 15:51:43 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=86; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

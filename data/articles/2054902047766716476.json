@@ -1,0 +1,9 @@
+{
+  "post_id": "2054902047766716476",
+  "source_url": "https://x.com/Khazix0918/status/2054902047766716476",
+  "title": "我靠！刚看到GitHub上，飞书CLI的star数过万了hhh 牛啊。",
+  "content_text": "我靠！刚看到GitHub上，飞书CLI的star数过万了hhh\n牛啊。。。\n感觉那个周末一起床，发现飞书开源CLI才过去没几天==。 https://t.co/TDnNd8YwB3",
+  "fetched_at": "2026-12-05 15:51:43 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=90; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

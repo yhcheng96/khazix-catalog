@@ -1,0 +1,9 @@
+{
+  "post_id": "2107395576321208577",
+  "source_url": "https://x.com/Khazix0918/status/2107395576321208577",
+  "title": "这两天有很多用户问我能不能在AIHOT里面加上帕累托前沿，也就是去看模型的性价比，反正数据和算法…",
+  "content_text": "这两天有很多用户问我能不能在AIHOT里面加上帕累托前沿，也就是去看模型的性价比，反正数据和算法都有，于是花了半小时的时间把这个功能怼上去了。\n\n目前已经上线，切换到右上角的性价比就可以看到：\n https://t.co/eqSJgyeesH \n\n根据场景的不同，几个场景的算法不太一样：\n1. 综合、专业办公：按日常用量算，缓存命中 : 输入 : 输出 = 7 : 2 : 1\n2. 编程：按 Agent 长时间写代码算，绝大部分 Token 都是缓存命中，缓存命中 : 输入 : 输出 = 97 : 2 : 1\n3. 科研：难题要想很久，思考算输出，输入 : 输出 = 1 : 3 \n4. 知识问答：偏知识类问答或创作，不算缓存，输入 : 输出 = 3 : 1 \n\n希望这个小功能对大家有用～",
+  "fetched_at": "2026-12-05 15:51:17 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=note_tweet.text. Evidence: note_tweet.keys=['entities', 'text']. Referenced/quoted posts not concatenated into content_text."
+}

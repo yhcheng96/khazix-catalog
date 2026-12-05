@@ -1,0 +1,9 @@
+{
+  "post_id": "2042185097512882502",
+  "source_url": "https://x.com/Khazix0918/status/2042185097512882502",
+  "title": "期待很久的，很燃很酷的5V5 battle“电竞赛”真的很帅哈哈哈哈！",
+  "content_text": "期待很久的，很燃很酷的5V5 battle“电竞赛”真的很帅哈哈哈哈！说实话最开始看AI FUT大会场地的时候，就很期待看到这个画面了！！\n当然也非常非常感谢AJ、比比和这么多特别棒的选手们愿意过来一起玩儿，给大家带来了特别有趣的体验！都太有梗了^^ https://t.co/cKujoi2O89",
+  "fetched_at": "2026-12-05 15:51:43 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=149; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

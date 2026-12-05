@@ -1,0 +1,9 @@
+{
+  "post_id": "2020862321761882528",
+  "source_url": "https://x.com/Khazix0918/status/2020862321761882528",
+  "title": "已经好几个春节没有过好年了。",
+  "content_text": "已经好几个春节没有过好年了。。。\n23年，大模型，ChatGPT。\n24年，AI视频，Sora。\n25年，大模型，DeepSeek R1。\n26年，按规律，好像又该是AI视频了...那是谁呢，好难猜啊...",
+  "fetched_at": "2026-12-05 15:51:54 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=103; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

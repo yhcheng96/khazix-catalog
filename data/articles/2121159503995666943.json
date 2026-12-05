@@ -1,0 +1,9 @@
+{
+  "post_id": "2121159503995666943",
+  "source_url": "https://x.com/Khazix0918/status/2121159503995666943",
+  "title": "有了AI之后，人啊，就是喜欢折腾。",
+  "content_text": "有了AI之后，人啊，就是喜欢折腾。。。\n我的Agent自动化系统看板之前做了一个3D微缩景观的视觉，用了2周，感觉越来越不喜欢了主要感觉是不清晰。\n于是，昨晚又折腾了一下，用Fable 5.2重新找了一下风格，重写了一下UI，这一下，喜欢多了...\n看了一天没看腻，喜欢。 https://t.co/gh3g5vY3Cb https://t.co/pTHRLMy7iZ",
+  "fetched_at": "2026-12-05 15:49:52 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=184; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

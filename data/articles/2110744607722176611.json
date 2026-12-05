@@ -1,0 +1,9 @@
+{
+  "post_id": "2110744607722176611",
+  "source_url": "https://x.com/Khazix0918/status/2110744607722176611",
+  "title": "Codex提示词联想功能是我最近用的最爽的功能。",
+  "content_text": "Codex提示词联想功能是我最近用的最爽的功能。\n直到，我今天看到给我弹了这个联想。。。\n我单方面宣布这就是AGI了。。。😂😂😂 https://t.co/QEyf9uUnK0",
+  "fetched_at": "2026-12-05 15:50:41 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=88; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

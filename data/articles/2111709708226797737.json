@@ -1,0 +1,9 @@
+{
+  "post_id": "2111709708226797737",
+  "source_url": "https://x.com/Khazix0918/status/2111709708226797737",
+  "title": "我真不行了，GrokBot我用的很多时候也是脑溢血... 常年不思考，张嘴就来，路由的垃圾模型查…",
+  "content_text": "我真不行了，GrokBot我用的很多时候也是脑溢血...\n常年不思考，张嘴就来，路由的垃圾模型查都不查直接回复...\n掰扯和出错浪费的时间，远超出给我节省的时间。。。\n你们到底都是咋用的啊，我都怀疑人生了。 https://t.co/POeh09Rwzx",
+  "fetched_at": "2026-12-05 15:50:41 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=127; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

@@ -1,0 +1,9 @@
+{
+  "post_id": "2080925557945258019",
+  "source_url": "https://x.com/Khazix0918/status/2080925557945258019",
+  "title": "时代变了，过去那么多的规则、约束、文档，感觉现在只会让模型的推理效率和效果变得越来越垃圾，Ant…",
+  "content_text": "时代变了，过去那么多的规则、约束、文档，感觉现在只会让模型的推理效率和效果变得越来越垃圾，Anthropic说的确实对。\n今天决定直接大幅重构所有的文档和规则，清空重写。。。\n从此思路不再是用规则约束模型指望它一次写对，而是在前期交给模型更多的思考空间更多的注意力，把更多的限制，加在测试侧，用测试来限制一切。\n文档和规则，真的要退环境了。",
+  "fetched_at": "2026-12-05 15:51:17 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=note_tweet.text. Evidence: note_tweet.keys=['text']. Referenced/quoted posts not concatenated into content_text."
+}

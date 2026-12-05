@@ -1,0 +1,9 @@
+{
+  "post_id": "2085258347348213968",
+  "source_url": "https://x.com/Khazix0918/status/2085258347348213968",
+  "title": "把我们公众号这两年的数据跑了一个用户兴趣的定量分析。",
+  "content_text": "把我们公众号这两年的数据跑了一个用户兴趣的定量分析。\n结果发现Prompt相关的选题效果，至今依然是遥遥领先。。。 https://t.co/mEMlWx8eos",
+  "fetched_at": "2026-12-05 15:51:17 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=81; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

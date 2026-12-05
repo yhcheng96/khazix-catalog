@@ -1,0 +1,9 @@
+{
+  "post_id": "2015145239544254925",
+  "source_url": "https://x.com/Khazix0918/status/2015145239544254925",
+  "title": "oh-my-opencode 3.0更新以后，重新配置一下他们内置的Agent。",
+  "content_text": "oh-my-opencode 3.0更新以后，重新配置一下他们内置的Agent。\n\n作为ChatGPT Pro 和Gemini Ultra的普通用户，也不懂啥成本不成本的，全部拉满算求。\n\n至此，氪金顶配版诞生= = https://t.co/cZSBMVCUqk",
+  "fetched_at": "2026-12-05 15:51:54 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=132; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

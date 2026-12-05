@@ -1,0 +1,9 @@
+{
+  "post_id": "2056601182068732316",
+  "source_url": "https://x.com/Khazix0918/status/2056601182068732316",
+  "title": "自从Codex上了远程控制，可以用我的macbook和手机来控制我家里的mac mini进行co…",
+  "content_text": "自从Codex上了远程控制，可以用我的macbook和手机来控制我家里的mac mini进行coding，我打开Claude Code的次数真的好像越来越少了。。。 https://t.co/hbW4yngATe",
+  "fetched_at": "2026-12-05 15:51:43 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=106; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

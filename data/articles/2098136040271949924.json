@@ -1,0 +1,9 @@
+{
+  "post_id": "2098136040271949924",
+  "source_url": "https://x.com/Khazix0918/status/2098136040271949924",
+  "title": "最近看到的最好的AI影像作品。",
+  "content_text": "最近看到的最好的AI影像作品。\n你永远可以相信DiDi_OK的审美和脑洞。\n推荐所有人逐帧学习。 https://t.co/B6zgKS3X29",
+  "fetched_at": "2026-12-05 15:51:17 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=72; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

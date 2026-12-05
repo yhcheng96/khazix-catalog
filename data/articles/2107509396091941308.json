@@ -1,0 +1,9 @@
+{
+  "post_id": "2107509396091941308",
+  "source_url": "https://x.com/Khazix0918/status/2107509396091941308",
+  "title": "为了解决公司小伙伴Vibe Coding的各种业务应用部署、信息安全、权限管理以及应用和skil…",
+  "content_text": "为了解决公司小伙伴Vibe Coding的各种业务应用部署、信息安全、权限管理以及应用和skill在公司流转的问题。\n\n正好借这个假期，于是花了2天时间，直接基于飞书所有数据和自建的MCP，手搓了一个企业中台，把飞书那个自带的工作台直接替换了，这样公司的底层基建终于就有了。。。\n\n准备再开放一个自定义配置的界面，公司小伙伴人人都可以用他们的Agent，来改他们能看到的首页和数据页。\n\nAI啊，还是太好用了。。。。\n这么一套玩意，2天就干完了。。。",
+  "fetched_at": "2026-12-05 15:50:41 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=note_tweet.text. Evidence: note_tweet.keys=['text']. Referenced/quoted posts not concatenated into content_text."
+}

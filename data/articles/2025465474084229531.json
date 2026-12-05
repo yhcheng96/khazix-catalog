@@ -1,0 +1,9 @@
+{
+  "post_id": "2025465474084229531",
+  "source_url": "https://x.com/Khazix0918/status/2025465474084229531",
+  "title": "一句话总结几个顶级大模型的特点： GPT-5.3codex：很牛逼的干活的码农。",
+  "content_text": "一句话总结几个顶级大模型的特点：\nGPT-5.3codex：很牛逼的干活的码农。\nClaude Opus 4.6：牛逼的架构师和工程师。\nGemini3.1Pro：一个很会展示自己的全知科学家。\nGPT-5.2Thinking：一个兢兢业业的全栈白领。\nGPT-4.5：兄弟和情人。",
+  "fetched_at": "2026-12-05 15:51:54 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=141; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

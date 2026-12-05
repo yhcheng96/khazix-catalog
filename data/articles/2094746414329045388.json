@@ -1,0 +1,9 @@
+{
+  "post_id": "2094746414329045388",
+  "source_url": "https://x.com/Khazix0918/status/2094746414329045388",
+  "title": "今天，我们和 11 个年轻人，正式成立了一个小小的 AI 组织：AGORAY。",
+  "content_text": "今天，我们和 11 个年轻人，正式成立了一个小小的 AI 组织：AGORAY。\n\n一群还在读书、或者刚走出校园不久的年轻人，因为对 AI 和这个世界的好奇走到一起，想做一件事：搭一座属于 AI 时代的 「广场」。\n\n不是殿堂，是广场 —— 没有人永远站在中心，你今天带来一个问题，也许明天就有人带来答案。\n\n过去一个多月，我们跑了北京、上海、广州、深圳、杭州、沈阳，一个个面聊，最终 11 个年轻人接受邀请，成为 AGORAY 的第一批成员。第一步，走完了。\n\n现在，我们启动一次公开招募，面向 26 岁以下的人群。\n\n如果你身边有对 AI 充满好奇、有想法有行动力的年轻人，欢迎推荐给我们；如果这个人就是你自己，也欢迎直接填表。\n\n报名表单在这里 👇\n\nhttps://t.co/OHcZTr9RPK\n\n期待认识你，也期待认识 TA。",
+  "fetched_at": "2026-12-05 15:51:17 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=note_tweet.text. Evidence: note_tweet.keys=['entities', 'text']. Referenced/quoted posts not concatenated into content_text."
+}

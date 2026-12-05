@@ -1,0 +1,9 @@
+{
+  "post_id": "2041052037434298653",
+  "source_url": "https://x.com/Khazix0918/status/2041052037434298653",
+  "title": "AIFUT大会｜倒计时冲刺2天✌🏻！！！ 最后两天了！现场已经在紧张地冲刺施工当中🚧，包括网络信…",
+  "content_text": "AIFUT大会｜倒计时冲刺2天✌🏻！！！\n\n最后两天了！现场已经在紧张地冲刺施工当中🚧，包括网络信号、水电等等等等细节都在检查。\n\n真真切切办一次活动，才能切身地体会到工作量到什么地步🫡\n\n但事无巨细不是坏事，一切都是在尽我们最大的努力，给到大家最棒最好的体验，希望大家能够在8号、9号交到好朋友，对AI有更深的感受～\n\n最后倒计时2天了，说实话真的心脏砰砰的，有种相识多年的老朋友终于要面基了的感觉😜。\n\nOK，暂时就碎碎念到这，朋友们咱们4月8号后天见！！！\n\nPS:这几天我们都住在这里，大家有啥想看的，评论区留言，我给大家拍😀，当然一些给大家留悬念和惊喜的还是要保密的～",
+  "fetched_at": "2026-12-05 15:51:43 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=note_tweet.text. Evidence: note_tweet.keys=['text']. Referenced/quoted posts not concatenated into content_text."
+}

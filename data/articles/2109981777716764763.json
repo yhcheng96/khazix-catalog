@@ -1,0 +1,9 @@
+{
+  "post_id": "2109981777716764763",
+  "source_url": "https://x.com/Khazix0918/status/2109981777716764763",
+  "title": "经常有人问我订阅了啥AI的会员，所以今天正好分享一下。",
+  "content_text": "经常有人问我订阅了啥AI的会员，所以今天正好分享一下。 \n \n1. ChatGPT Pro会员，100刀（约670块）。 \nGPT-6 Astra刚出来的时候，我是200刀的会员，那时候还在重构AIHOT，基本一天1个200刀账号，所以我还临时开了2个200刀的会员，配上重置才勉强够用。 \n现在Cluade Opus 5.5在实在太强了，所以对ChatGPT会员进行了降阶，11月初生效，100刀配上补偿的62500还有重置卡，感觉也够用了。 \n我现在用它的是几个场景：自己和公司项目的反馈和PR自动化开发、项目运维监控的自动化等等，GPT-6.1 Sol在BUG优化和修复上确实还是很不错的。 \n同时对后端、还有一些硬件进行定向优化或者协议破解，比如今晚就让它在优化新公司的网关和AP设置，提升大家的网络稳定性。 \n不过对于大家来说，我觉得ChatGPT还是最水桶的，聊天是完全免费的，也有生图的额度，开发点小东西，GPT-6.1 Sol也够了。 \n \n2. Claude Max会员，250刀（从Google Play订阅的，所以多收了50刀的渠道费，约1675人民币） \n没啥可说的，Claude Opus 5.5基本上是现在的版本真神，GPT-6.1 Sol和GPT-6 Astra除了在一些后端、硬件的优化还有浏览器操控上，我觉得很难跟Opus 5.5去打，并且我自己整体额度体感大概是Codex的5倍，高强度开发+设计+做动效做了一周了，明天下午重置，我周额度只用到了84%，还没用完。我整体消耗都是Claude Opus 5.5，Fable 5.1基本不咋用。 \n \n3. X Ultra会员，260刀（今天新定，从Google Play订阅的，所以多收了60刀的渠道费，也约1742人民币） \n马斯克的全新会员体系，今天刚刚上线，我直接定了一下，首月130刀打半价，它直接把Grok、Grok Bot、Cursor和X合并掉了，Grok 4.7比较拉，但是我依然愿意买，纯粹就是冲着Grok Bot去的，这玩意相比ChatGPT的Dots，目前还是好用的比较多的，后端模型还给你用Claude Opus 5.5。 \n且本身我是X用户，而且老马给的额度很足，200刀的Ultra直接给了50x的额度，Claude和Codex都是10x。所以我觉得性价比还行。 \n不过如果ChatGPT把Dots优化好了，没有这么蠢了，且老马的Grok 4.8或者5又拉了，那我大概率不会定了。 \n \n4. Suno Pro，8刀（我开了年付费，所以打折了，月53块） \n独一档做音乐的，不常用，但偶尔得用，属于刚需，直接包年了，跟团队共用。 \n \n5. LibTV至尊版，1499元（我开了年付费，所以打折了）。 \n我偶尔跑视频用，主要是跟团队共用，他们跑视频的量太大了，不是做视频方向的没必要定，现在视频的AI太贵了，贵的肉疼。 \n \n我自己个人最常用的基本就这些。\n杂七八糟的每个月+API大概在AI上的花费是6000多一点吧，很贵，我也只想订阅一个。\n所以这么看，ChatGPT还是最全面的水桶，对所有人都友好的。\n 以上，做个参考，希望对大家有用。",
+  "fetched_at": "2026-12-05 15:50:41 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=note_tweet.text. Evidence: note_tweet.keys=['text']. Referenced/quoted posts not concatenated into content_text."
+}

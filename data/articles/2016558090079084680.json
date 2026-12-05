@@ -1,0 +1,9 @@
+{
+  "post_id": "2016558090079084680",
+  "source_url": "https://x.com/Khazix0918/status/2016558090079084680",
+  "title": "这好像是我最近看到的最牛逼的世界模型了。",
+  "content_text": "这好像是我最近看到的最牛逼的世界模型了。。。\n居然还是开源的，一直能跟随玩家的操作实时的进行视频生成。\n可以做到16帧/秒，延迟还能1秒內。\n这个效果有点离谱了，快媲美Genie 3了我擦。 https://t.co/fR2p7VxfRQ",
+  "fetched_at": "2026-12-05 15:51:54 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=119; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

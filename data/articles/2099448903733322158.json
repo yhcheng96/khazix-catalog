@@ -1,0 +1,9 @@
+{
+  "post_id": "2099448903733322158",
+  "source_url": "https://x.com/Khazix0918/status/2099448903733322158",
+  "title": "公司的一个小小的里程碑。 终于全面从微信切换到飞书了。 这一年跑的太快，很多基石还没做好，沿着惯…",
+  "content_text": "公司的一个小小的里程碑。\n终于全面从微信切换到飞书了。\n\n这一年跑的太快，很多基石还没做好，沿着惯性在走，今天想了想，还是下定决心了。\n\n虽说只是办公方式的一个小小的变化，但是也意味着，面向未来。\n\n体验完了一些还没有面世的东西，我相信未来的飞书，是会为Agent而生，我也相信，飞书永远不会让我失望。",
+  "fetched_at": "2026-12-05 15:51:17 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=note_tweet.text. Evidence: note_tweet.keys=['text']. Referenced/quoted posts not concatenated into content_text."
+}

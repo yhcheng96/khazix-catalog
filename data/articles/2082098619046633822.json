@@ -1,0 +1,9 @@
+{
+  "post_id": "2082098619046633822",
+  "source_url": "https://x.com/Khazix0918/status/2082098619046633822",
+  "title": "傻逼Claude，我活了半年的号也没了。",
+  "content_text": "傻逼Claude，我活了半年的号也没了。\n再见，从此以后拉黑。\n时代变了，再也不是非你不可的时代了。\nGPT+Kimi，比你还能打，傻逼。 https://t.co/QdlViXLMge",
+  "fetched_at": "2026-12-05 15:51:17 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=93; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

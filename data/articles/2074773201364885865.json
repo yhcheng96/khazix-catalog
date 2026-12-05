@@ -1,0 +1,9 @@
+{
+  "post_id": "2074773201364885865",
+  "source_url": "https://x.com/Khazix0918/status/2074773201364885865",
+  "title": "周六下午6点才重置，最后fable 5的这一点额度，突然不知道该干个啥好了。",
+  "content_text": "周六下午6点才重置，最后fable 5的这一点额度，突然不知道该干个啥好了。\n后面这几天，我又要变回一个废物了。😭 https://t.co/C3rnNUMD9j",
+  "fetched_at": "2026-12-05 15:51:43 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=81; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

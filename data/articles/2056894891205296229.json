@@ -1,0 +1,9 @@
+{
+  "post_id": "2056894891205296229",
+  "source_url": "https://x.com/Khazix0918/status/2056894891205296229",
+  "title": "七. 其他 Android XR 智能眼镜 Android XR 眼镜会有两条路线。",
+  "content_text": "七. 其他\nAndroid XR 智能眼镜\n\nAndroid XR 眼镜会有两条路线。\n一类是带镜片显示屏的显示眼镜。\n另一类是今年秋天要发的的首款音频眼镜。\n没有镜片显示屏，靠声音跟你交互，平时听音乐、拍照、打电话、调App。\nTPU\n\nTPU 这次也有一次比较大的更新。\n第八代 TPU，是 Google 历史上第一次采用了双芯片路线，分别针对训练和推理做优化。\n训练芯片叫 TPU 8t，主要面向大规模预训练。原始算力接近上一代的 3 倍。\n推理芯片叫TPU 8i，重点是降低延迟、提升生成速度。\nAI科研\n\n最后，Google讲了AI在科学领域的几个项目。\n一个是Gemini for Science，新发布的科研工具集，包含三个实验性原型\n第一个叫假设生成器，基于Co-Scientist底层系统，让多个agent一起生成、辩论、评估科研假设，每个论点都有可点击的引用来源。\n第二个叫计算发现引擎，基于AlphaEvolve和ERA，并行生成上千个代码变体，让科学家几小时跑完原本要几个月的实验。\n第三个叫科学技能包，针对生物医药，整合了UniProt、AlphaFold Database、AlphaGenome API、InterPro等30多个生命科学数据库，复杂分析从几小时压到几分钟。\n此外，还有两个东西。\n一个叫Weather Next。AI天气预报，比传统模型更准、更早预警。\n一个是AI制药。Google旗下Isomorphic Labs用AI加速新药研发，已经有多个项目进入临床前阶段，针对免疫疾病和癌症。\n除了几个科研的之外，还有一个Code Mender。能自动找到代码里的安全漏洞并修好，今天起对一小批专家开放Code Mender API测试。",
+  "fetched_at": "2026-12-05 15:51:43 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=note_tweet.text. Evidence: note_tweet.keys=['text']. Referenced/quoted posts not concatenated into content_text."
+}

@@ -1,0 +1,9 @@
+{
+  "post_id": "2056258482459029968",
+  "source_url": "https://x.com/Khazix0918/status/2056258482459029968",
+  "title": "这个分析太牛逼了，比我们自己内部分析强好多。",
+  "content_text": "这个分析太牛逼了，比我们自己内部分析强好多。。。 https://t.co/Mt1xIFNDfj",
+  "fetched_at": "2026-12-05 15:51:43 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=48; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

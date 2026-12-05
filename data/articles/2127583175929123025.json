@@ -1,0 +1,9 @@
+{
+  "post_id": "2127583175929123025",
+  "source_url": "https://x.com/Khazix0918/status/2127583175929123025",
+  "title": "琢磨Agent调度层的交互很久，世面上的主流产品都调研了一圈，最后还是觉得，预设好职位，然后这种直接@的方式，是最符合普通人使用的直觉的，而且Agent互相调度起来也很简单，人类回看也很易于理解...",
+  "content_text": "琢磨Agent调度层的交互很久，世面上的主流产品都调研了一圈，最后还是觉得，预设好职位，然后这种直接@的方式，是最符合普通人使用的直觉的，而且Agent互相调度起来也很简单，人类回看也很易于理解...\n自己尝试用了2、3天了，基本已经不再打开那几家的桌面端APP了... https://t.co/U3CSVhmPrv",
+  "fetched_at": "2026-12-05 15:49:52 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=159; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

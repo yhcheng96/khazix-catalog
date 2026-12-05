@@ -1,0 +1,9 @@
+{
+  "post_id": "2028118638708793517",
+  "source_url": "https://x.com/Khazix0918/status/2028118638708793517",
+  "title": "人在巴塞罗那，荣耀邀请来参加 MWC2026 和他们的发布会。",
+  "content_text": "人在巴塞罗那，荣耀邀请来参加 MWC2026 和他们的发布会。\n然后，就看到了个大的，荣耀的新手机 Robot Phone，实在太牛逼了。。。\n​真的，很少再看到手机硬件层面的创新了，但是这玩意，真的太有意思了。\n​在下面的展台，实机被围了里三层外三层。\n​挤了 5 分钟终于挤进去了，然后，拍了一张照片= = https://t.co/e68yJ2nQz9",
+  "fetched_at": "2026-12-05 15:51:54 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=179; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

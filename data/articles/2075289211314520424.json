@@ -1,0 +1,9 @@
+{
+  "post_id": "2075289211314520424",
+  "source_url": "https://x.com/Khazix0918/status/2075289211314520424",
+  "title": "在GPT-5.6 Sol发布后，Anthropic决定重置额度。",
+  "content_text": "在GPT-5.6 Sol发布后，Anthropic决定重置额度。。。\n所以啊，有竞争才是好事！！！ https://t.co/BCFlCpdtWd",
+  "fetched_at": "2026-12-05 15:51:43 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=73; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

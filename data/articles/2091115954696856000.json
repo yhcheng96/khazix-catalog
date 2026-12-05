@@ -1,0 +1,9 @@
+{
+  "post_id": "2091115954696856000",
+  "source_url": "https://x.com/Khazix0918/status/2091115954696856000",
+  "title": "在医院等医生无聊时候的新打发时间的方式： 给数据打标。",
+  "content_text": "在医院等医生无聊时候的新打发时间的方式：\n给数据打标。。。。 https://t.co/A3ofRV8a5W",
+  "fetched_at": "2026-12-05 15:51:17 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=54; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

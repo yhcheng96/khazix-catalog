@@ -1,0 +1,9 @@
+{
+  "post_id": "2102165762429571398",
+  "source_url": "https://x.com/Khazix0918/status/2102165762429571398",
+  "title": "这一篇技术报告，值得所有人学习，他们开放了太多太多的东西。",
+  "content_text": "这一篇技术报告，值得所有人学习，他们开放了太多太多的东西。\n属于MiMo的时代，正在冉冉升起。\nhttps://t.co/rAN43HX45n https://t.co/32USqOV64b",
+  "fetched_at": "2026-12-05 15:51:17 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=95; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

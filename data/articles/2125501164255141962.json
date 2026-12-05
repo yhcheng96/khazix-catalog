@@ -1,0 +1,9 @@
+{
+  "post_id": "2125501164255141962",
+  "source_url": "https://x.com/Khazix0918/status/2125501164255141962",
+  "title": "110w阅读了，我是没想到我居然也能在X上写出110w阅读的文章，泪目了。",
+  "content_text": "110w阅读了，我是没想到我居然也能在X上写出110w阅读的文章，泪目了。\n我永远喜欢X！除了公众号之外，是每次都给我正反馈最强的平台了，让我知道，原来自己的东西和知识，分享出来，也能帮助到这么多人～\n感谢大家！ https://t.co/naZtCPFtCn",
+  "fetched_at": "2026-12-05 15:49:52 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=130; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

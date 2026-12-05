@@ -1,0 +1,9 @@
+{
+  "post_id": "2014663087073460728",
+  "source_url": "https://x.com/Khazix0918/status/2014663087073460728",
+  "title": "宝玉老师说的非常非常对，迭代才是skills最核心的点，所以这也是我今天发Skills管理三件套…",
+  "content_text": "宝玉老师说的非常非常对，迭代才是skills最核心的点，所以这也是我今天发Skills管理三件套的原因哈哈，让skill持续的迭代，自我进化，才是真理，我自己也在不断持续的学习中。\n\n其实那篇文章，更多的还是从一个非编程专业用户角度出发，因为gihub上的项目🐂🍺的非常多，但是普通用户用起来实在太难太难了。\n\n而skills，可以抹平中间巨大的能力差，让大家都能用上，对于很多很多如我一样的普通人，我私心觉得价值还是巨大的。\n\n至于什么“最正确的用法”，其实是有一点标题党，这个我得承认，但是有时候，为了流量会用一些夸张的手法....没招= =",
+  "fetched_at": "2026-12-05 15:51:54 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=note_tweet.text. Evidence: note_tweet.keys=['text']. Referenced/quoted posts not concatenated into content_text."
+}

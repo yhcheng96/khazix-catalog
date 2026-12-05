@@ -1,0 +1,9 @@
+{
+  "post_id": "2079865167278702931",
+  "source_url": "https://x.com/Khazix0918/status/2079865167278702931",
+  "title": "天才又一次陨落了，周六才重置了，千省万省还是不够用。",
+  "content_text": "天才又一次陨落了，周六才重置了，千省万省还是不够用。\n这几周每天都在Coding，真的感觉，所有的模型在做大活的对比上，还是Fable 5好啊。\nFable 5就像一个隐世的天才，出手就是绝杀。\nGPT-5.6 Sol更像是一个被规训的不敢犯错的高级牛马。\n不过有一个例外，就是GPT-5.6 Sol Ultra，这玩意就感觉是一群心智未开的Agent小朋友手牵手，约好时间一起在你的代码里疯狂拉屎。",
+  "fetched_at": "2026-12-05 15:51:17 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=note_tweet.text. Evidence: note_tweet.keys=['text']. Referenced/quoted posts not concatenated into content_text."
+}

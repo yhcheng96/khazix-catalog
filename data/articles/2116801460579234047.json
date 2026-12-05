@@ -1,0 +1,9 @@
+{
+  "post_id": "2116801460579234047",
+  "source_url": "https://x.com/Khazix0918/status/2116801460579234047",
+  "title": "把AIHOT模型榜背后抓取的公开评测集，从39份增加到了56份，然后根据之前的算法，对所有模型重…",
+  "content_text": "把AIHOT模型榜背后抓取的公开评测集，从39份增加到了56份，然后根据之前的算法，对所有模型重新进行ELO排名，剔除没有正式上线的模型（比如Gemini 4 Carbon）后，这是目前所有模型的排名结果。\n\n综合No.1：Claude Opus 5.5\n\n编程No.1：Claude Opus 5.5\n科研No.1：GPT-6 Astra\n办公No.1：Gemini 4 Argon\n知识No.1：GPT-6 Astra\n\n我个人感觉现在这个排名结果，还是挺符合我对所有模型的认知的。。\nhttps://t.co/eqSJgyeesH",
+  "fetched_at": "2026-12-05 15:50:41 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=note_tweet.text. Evidence: note_tweet.keys=['entities', 'text']. Referenced/quoted posts not concatenated into content_text."
+}

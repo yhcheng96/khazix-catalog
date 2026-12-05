@@ -1,0 +1,9 @@
+{
+  "post_id": "2041435457683431441",
+  "source_url": "https://x.com/Khazix0918/status/2041435457683431441",
+  "title": "AI FUT大会倒计时最后一天！",
+  "content_text": "AI FUT大会倒计时最后一天！\n\n啊啊啊真的就是最后一天了！明天就要跟大家面基了，我现在真的跟土拨鼠一样，不过还好整体都超出了我自己的预期！ 我们内场的彩排已经在推进中....外场也布置的差不多了！！\n\n内场先给大家卖个关子，到时候现场见分晓！！ \n\nPS: 没票的朋友们也完全可以来玩，展区是完全免费的，还有巨大的屏幕可以线下看直播，当然，线上也有。\n我们自己的账号全程都会给大家直播！如果有不方便到现场感受的朋友，也非常欢迎大家来直播间唠嗑，一起线上围观～",
+  "fetched_at": "2026-12-05 15:51:43 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=note_tweet.text. Evidence: note_tweet.keys=['text']. Referenced/quoted posts not concatenated into content_text."
+}

@@ -1,0 +1,9 @@
+{
+  "post_id": "2030529557229715590",
+  "source_url": "https://x.com/Khazix0918/status/2030529557229715590",
+  "title": "酷，官方终于支持GPT-5.4了！",
+  "content_text": "酷，官方终于支持GPT-5.4了！ https://t.co/sWoL2xT0MO",
+  "fetched_at": "2026-12-05 15:51:54 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=41; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

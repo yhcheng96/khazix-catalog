@@ -1,0 +1,9 @@
+{
+  "post_id": "2122692392218464305",
+  "source_url": "https://x.com/Khazix0918/status/2122692392218464305",
+  "title": "最近用到的一个非常舒服的Gemini 4 Carbon用法。",
+  "content_text": "最近用到的一个非常舒服的Gemini 4 Carbon用法。\n就是让Claude再做方案规划、还有设计执行的时候，把交互设计和界面文案撰写，都让Gemini 4 Carbon来把关一下，确实会在产品的用户体验上，有很舒服的优化～\n有Gemini订阅的，可以试试，这个模型确实蛮有意思，跟Claude强审美强执行的还有GPT这种强后端强算法的，确实是一个非常棒的互补，在我整个流程中，这3个模型，还真的确实都各自有用武之地。",
+  "fetched_at": "2026-12-05 15:49:52 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=note_tweet.text. Evidence: note_tweet.keys=['text']. Referenced/quoted posts not concatenated into content_text."
+}

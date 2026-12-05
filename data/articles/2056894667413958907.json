@@ -1,0 +1,9 @@
+{
+  "post_id": "2056894667413958907",
+  "source_url": "https://x.com/Khazix0918/status/2056894667413958907",
+  "title": "六. Agent电商 这块整个是新增的板块，但是反而是今天发布会最有意思的板块。",
+  "content_text": "六. Agent电商\n这块整个是新增的板块，但是反而是今天发布会最有意思的板块。\n\n两个支柱协议加一个新产品，凑成了完整的三件套。\n\n1.Universal Commerce Protocol（UCP）\nUCP是Google一月份发布的开源协议，定位是Agent电商时代的HTTP。\n\n你可以简单的理解成，给Agent自己去买东西时候用的一套通用购物规则，类似MCP。\n\n这次I/O的新进展是， Amazon、Meta、Microsoft、Salesforce、Stripe官宣 加入了UCP的技术委员会。\n\n之前只在美国上，现在开始扩展到加拿大、澳大利亚，英国也紧随其后。\n\n2.Agent Payments Protocol（AP2）\nAP2你可以简单的理解成，给 Agent付款用的授权协议。\n\nAP2解决的，其实就是Agent帮你买东西会不会乱花钱的问题。\n\n你可以给Agent设三道护栏。具体品牌、具体商品、支付金额上限，三个条件全满足，Agent才会下单。\n\n每一笔交易都有tamper-proof digital mandate，也就是篡改防护的数字授权书，如果有问题，你和商家看到的是同一份记录，可以追溯。\n\nAP2即将先在Gemini Spark上线。\n\n3.Universal Cart\n这是这次I/O真正的新发布。\n\n一个跨商家、跨服务的智能购物车。\n\n你在Search里看到一个东西可以加进去，跟Gemini聊天看到一个东西可以加进去，看YouTube视频时看到一个东西可以加进去，连读Gmail时看到一个东西也可以加进去。\n\n加进去之后这个购物车自动在后台干活，找折扣、查价格历史、对你账户里的支付卡权益、、提醒缺货补货、跨商品检查兼容性。\n\n这种能力是Google搜索过去20年从来没有的能力。\n\n我自己是真的有点期待了，非常的有意思。\n\nUniversal Cart今年夏天美国上线，先在Search和Gemini App里，YouTube和Gmail后面跟进。\n\nAgent+钱这块的基础设施，已经开始缓缓渐进了。",
+  "fetched_at": "2026-12-05 15:51:43 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=note_tweet.text. Evidence: note_tweet.keys=['text']. Referenced/quoted posts not concatenated into content_text."
+}

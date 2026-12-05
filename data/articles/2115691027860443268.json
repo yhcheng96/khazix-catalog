@@ -1,0 +1,9 @@
+{
+  "post_id": "2115691027860443268",
+  "source_url": "https://x.com/Khazix0918/status/2115691027860443268",
+  "title": "我觉得Claude和Codex的性格差异，可以用一个例子来形容。",
+  "content_text": "我觉得Claude和Codex的性格差异，可以用一个例子来形容。\n\n我：每周都要从后台下载20个Excel，再手动复制粘贴成一张总表，太麻烦了，帮我写个自动操作鼠标的脚本。\n\nGPT： 好的老板！已经帮你写好了，自动点击、下载、复制、粘贴，还加了异常处理和失败重试，以后你只需要点一下运行就行！\n\nClaude： 不是哥们，你这20个Excel不都是从同一个数据库里导出来的吗？你好好的你下载它们干啥？我直接帮你写了个SQL，接上你们后台的数据源了，以后每周自动生成最终报表，你说你好好的下载Execl干什么玩意。。。",
+  "fetched_at": "2026-12-05 15:50:41 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=note_tweet.text. Evidence: note_tweet.keys=['text']. Referenced/quoted posts not concatenated into content_text."
+}

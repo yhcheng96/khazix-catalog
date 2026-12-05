@@ -1,0 +1,9 @@
+{
+  "post_id": "2076689428819656778",
+  "source_url": "https://x.com/Khazix0918/status/2076689428819656778",
+  "title": "一天清空GPT-5.6 Sol一周额度成就达成。",
+  "content_text": "一天清空GPT-5.6 Sol一周额度成就达成。。。 https://t.co/p17lJ2N011",
+  "fetched_at": "2026-12-05 15:51:17 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=50; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

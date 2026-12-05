@@ -1,0 +1,9 @@
+{
+  "post_id": "2026365881727726028",
+  "source_url": "https://x.com/Khazix0918/status/2026365881727726028",
+  "title": "我极度支持维权。 另：跟某人早就已经分道扬镳了，我也拉黑了，有些品行和道德底线的事是我接受不了的…",
+  "content_text": "我极度支持维权。\n另：跟某人早就已经分道扬镳了，我也拉黑了，有些品行和道德底线的事是我接受不了的，这是我这辈子最大的一个识人错误，我自己和公司也花了将近半年的时候去填其留下的坑。 https://t.co/OZq6GrTBCl",
+  "fetched_at": "2026-12-05 15:51:54 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=113; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

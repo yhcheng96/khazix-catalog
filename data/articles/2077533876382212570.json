@@ -1,0 +1,9 @@
+{
+  "post_id": "2077533876382212570",
+  "source_url": "https://x.com/Khazix0918/status/2077533876382212570",
+  "title": "卧槽！K3这是真的要来了！！！ 传说中的2.5T的模型，重新做了预训练的。",
+  "content_text": "卧槽！K3这是真的要来了！！！\n传说中的2.5T的模型，重新做了预训练的。\n希望这次真的能崛起！ https://t.co/vx6QKvZ4YM",
+  "fetched_at": "2026-12-05 15:51:17 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=72; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

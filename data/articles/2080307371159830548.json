@@ -1,0 +1,9 @@
+{
+  "post_id": "2080307371159830548",
+  "source_url": "https://x.com/Khazix0918/status/2080307371159830548",
+  "title": "聊聊字节Seed的这个科学家计划。",
+  "content_text": "聊聊字节Seed的这个科学家计划。\n\n今天，字节跳动Seed发布了一个很有意思的计划，叫Seed STEM科学家计划。\n这大概率是未来的一种行业趋势了。\n\n不知道大家还有没有印象，Seed之前发起了一个Edge研究计划，主要探索一些长期重要的课题，然后呢，今天他们又发起了STEM计划，准备邀请100位前沿科学领域的研究者，到Seed和AI团队一起工作，首期6个月。\n\n需要的科学家的方向，也基本都是数学、物理、化学、生物、材料学等等。\n\n他们可以以科学家顾问的身份加入，也可以直接以博士实习生的身份加入，Seed会提供充足的算力资源、共同用AI进行大规模的科研研究，还有很有竞争力的薪酬。\n\n前几天我其实也写过一篇文章：\n\nhttps://t.co/VWiXHZCJmu\n就是今年的AI行业有个很奇特的现象，原本一大群分布在各个学科里的巨佬，正在加入Anthropic。\n诺贝尔化学奖得主John Jumper，经济学家Chad Jones，哲学家Harvey Lederman等等等等。\n\n而且这帮人不止是去做AI的，更是希望去到Anthropic，来用最先进的模型，进行AI加速科研，从而进行更前沿的探索，做出更大的突破的。\n\n当时我在那篇文章里，写了一句话。\nAI，正在变成所有学科的公共地基。\n\n以前大家聊AI公司，想到的全是模型、算法、算力和工程师。\n接下来，顶级AI实验室里会出现越来越多物理学家、化学家、生物学家，甚至哲学家、经济学家。\n\n因为前沿模型继续往上走，光靠AI研究者自己已经不够了。\n蛋白质结构预测需要化学家，量子计算模拟需要物理学家，AI安全对齐需要哲学家，经济影响评估需要经济学家。\n反过来，这些学科各自积累了几十年甚至上百年的难题，也能发现AI给了他们一个前所未有的杠杆。\n\n今天Seed这个计划也来了，我越来越确信，这会成为接下来AI行业非常明显的趋势。\nAI这个行业的边界，可能正在消失。\nAI会进入药物研发、材料、物理等等，进入每一个还存在大量未知问题的地方，进行重大的创新和科研突破。\n\n也许，也不会再有那么泾渭分明的AI行业。\n每一个行业，都会重新长出一层AI。\n\n未来，最重要的AI突破，很多可能也根本不会被叫作AI突破。\n它会被叫作一款新药、一种新材料、一个新定理，或者人类第一次理解的某条自然规律。\n\n我们脚踩大地，翱翔天空，为了灿烂的银河而战。\n这可能才是AI对我们这个时代最大的影响。\n\n科研大爆炸。\n同时也是。\n人类黄金时代的前夜。",
+  "fetched_at": "2026-12-05 15:51:17 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=note_tweet.text. Evidence: note_tweet.keys=['entities', 'text']. Referenced/quoted posts not concatenated into content_text."
+}

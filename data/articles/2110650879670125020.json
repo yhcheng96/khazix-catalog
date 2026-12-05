@@ -1,0 +1,9 @@
+{
+  "post_id": "2110650879670125020",
+  "source_url": "https://x.com/Khazix0918/status/2110650879670125020",
+  "title": "公司中台直接原地loop了起来... 定时任务每10分钟查一次后台有没有大家提的新意见。",
+  "content_text": "公司中台直接原地loop了起来...\n定时任务每10分钟查一次后台有没有大家提的新意见。\n这里有个省额度的小技巧：\n因为很多时候是没有新意见的，每10分钟都用Opus去探感觉浪费Token，所以做了一个判定，平时用Haiku 5.5去探有没有新意见，如果有的话，启动一个Opus 5.5的子Agent来去解决，这样能Token最大化。",
+  "fetched_at": "2026-12-05 15:50:41 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=note_tweet.text. Evidence: note_tweet.keys=['text']. Referenced/quoted posts not concatenated into content_text."
+}

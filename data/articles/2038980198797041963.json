@@ -1,0 +1,9 @@
+{
+  "post_id": "2038980198797041963",
+  "source_url": "https://x.com/Khazix0918/status/2038980198797041963",
+  "title": "盘一下Claude Code源码里的8个隐藏新功能。",
+  "content_text": "盘一下Claude Code源码里的8个隐藏新功能。\n\n今天的乐子事大家都知道了。\n\nClaude Code的所有源码因为一个非常低级的问题泄露了，估计全世界产品的Agent框架都要起飞了，\nAnthropic这次又以一己之力推动了全球AI圈的进步。\n\n源码地址：https://t.co/Ft3KadrNuR\n\n我也不是啥开发，你让我盘源码盘架构我也盘不明白，但是，我对功能还是非常感兴趣的。\n\n所以呢，借助AI还有身边的大佬，一起盘了下泄露的源码里面所有的隐藏的未上线的新功能，这块我觉得还是最有意思的，都给我盘兴奋了。\n\n1. Buddy，你的AI宠物\n源码里有一个叫BUDDY的功能，可以给你的Claude Code配一个宠物，它有18种物种可以选，有5个属性，甚至还有稀有度，普通60%到传说1%。\n以及，1%的概率出闪光版。\n你的Buddy由用户ID哈希决定，没法刷稀有度，据说5月上线。\n\n2. Kairos，主动模式\n一套完全不同的主动交互模式，Claude会变成24小时在线的主动助手，有自己的每日日志，还有模式下的专属工具，比如给你发文件、给你推送通知等等。\n\n3. Auto-Dream，做梦\n这个其实已经灰度了，按/memory就能开启。\n当你不用Claude Code的时候，它会在后台自动启动一个做梦进程。\n会在梦中，自动整理你让Claude存下的所有记忆，以避免记忆紊乱。\n\n4. Daemon，变身后台服务\nDaemon模式让Claude Code变成一个后台守护进程，就像数据库服务或者Web服务器那样，一直在后台跑着。\n还是小龙虾的特性。\n\n5. UDS Inbox，跨会话通信\n这个功能可以让不同的Claude Code会话之间可以互相发消息。\n比如你开了三个Claude Code窗口，以前它们是完全隔离的，互相不知道对方的存在，有了UDS Inbox之后，它们可以互相通信了。\n\n6. Teleport，跨机器传送\n对我很友好，把整个工作会话从一台电脑传送到另一台，把所有上下文全部打包，可以公司电脑干到一半，回家打开Claude Code继续，不需要每天背着电脑跑。\n\n7. Ultraplan，30分钟远程规划\n你输入/ultraplan加一段描述，系统会在云端启动一个远程Claude Code实例，用Opus 4.6模型，花最多30分钟来探索你的项目、分析可行性、规划步骤，可以提前避坑。\n\n8. Ultrareview\n输入/ultrareview，系统在云端启动一支Bug舰队，默认5个Agent出动，最多20个，每个从不同角度审查你的代码，整个过程10到25分钟，纯粹的暴力美学。\n\n还有些小的就不说了，好玩的我觉得就这些。\n\n这些功能都上了的话，Claude Code。\n\n我觉得，真的要成为那个超级Agent助理了。",
+  "fetched_at": "2026-12-05 15:51:43 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=note_tweet.text. Evidence: note_tweet.keys=['entities', 'text']. Referenced/quoted posts not concatenated into content_text."
+}

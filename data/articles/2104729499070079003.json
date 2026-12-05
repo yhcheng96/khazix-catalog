@@ -1,0 +1,9 @@
+{
+  "post_id": "2104729499070079003",
+  "source_url": "https://x.com/Khazix0918/status/2104729499070079003",
+  "title": "在重写完之后，做了一个小小的决定。",
+  "content_text": "在重写完之后，做了一个小小的决定。\n这个月活百万的AI热点站 AIHOT，正式开源了。\n\nAIHOT网址：https://t.co/Uw2WWYs2wr\n开源地址：https://t.co/mRNUdDAaWz\n\n采集流程、精选评分、聚簇机制，连生产环境里的全部Prompt，能开源的都开源给大家了。\n\n过去，总有人问我说，能不能做个游戏行业、法律行业、HR、金融等等行业版本的AIHOT……\n但我确实不懂那些行业，也没有那个时间和精力，但我知道，你们懂。\n\n于是，那不如，把火种交给大家吧。\n\n半年以前，我是一个最最基础的开发小白，只是懂一些产品和设计而已。\n半年以后，我终于可以把一个曾经只属于我的小东西，交到更多人的手里。\n\n我不知道它最后会被改成什么样子，会走到多远的地方。\n但这可能就是开源最浪漫的地方把。\n\n愿我们都能用AI，把那些曾经只有少数人才能做到的事，一点一点，变成普通人也可以拥有的能力。\n\n也愿诸君，乾坤既大，草木尤青。\n本心择路，笃志前行。\n\n以上。",
+  "fetched_at": "2026-12-05 15:51:17 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=note_tweet.text. Evidence: note_tweet.keys=['entities', 'text']. Referenced/quoted posts not concatenated into content_text."
+}

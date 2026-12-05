@@ -1,0 +1,9 @@
+{
+  "post_id": "2047289310735642718",
+  "source_url": "https://x.com/Khazix0918/status/2047289310735642718",
+  "title": "哈哈哈哈大会后首次直播，终于有机会把上次AI FUT大会时，大家签名的t恤给穿上了！",
+  "content_text": "哈哈哈哈大会后首次直播，终于有机会把上次AI FUT大会时，大家签名的t恤给穿上了！！\n千言万语，还是感谢各位观众老爷们、读者朋友们，一直以来的陪伴和支持！一会儿见！ https://t.co/ZGoJidsv1w",
+  "fetched_at": "2026-12-05 15:51:43 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=107; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

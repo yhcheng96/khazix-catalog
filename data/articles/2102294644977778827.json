@@ -1,0 +1,9 @@
+{
+  "post_id": "2102294644977778827",
+  "source_url": "https://x.com/Khazix0918/status/2102294644977778827",
+  "title": "好东西... 这些很多时候，真的就是创作者的命根子了，但是卡尔也全放出来了。",
+  "content_text": "好东西...\n这些很多时候，真的就是创作者的命根子了，但是卡尔也全放出来了。\n真的，AI时代，我们看到的好多好多人和公司，展现的开源和分享精神，好像又让互联网，回到了二十年前的那个盛夏。 https://t.co/ijLWFL3gus",
+  "fetched_at": "2026-12-05 15:51:17 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=117; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

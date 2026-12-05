@@ -1,0 +1,9 @@
+{
+  "post_id": "2103017035563466871",
+  "source_url": "https://x.com/Khazix0918/status/2103017035563466871",
+  "title": "3年前第一次写公众号的时候，每篇只有几十几百阅读，曾无数次幻想，如果每篇都有上万阅读的话，那该多…",
+  "content_text": "3年前第一次写公众号的时候，每篇只有几十几百阅读，曾无数次幻想，如果每篇都有上万阅读的话，那该多牛逼啊。\n\n​2年前，每篇都能稳定上万了，看着我很喜欢的差评和小声比比，我又在幻想，啥时候，我也能跟他们一样，篇篇10w+啊。\n\n​三年半以后的今天，这短暂的一周，好像也终于达成了这个成就，这绚烂或将短暂，但也足够刻骨铭心。\n\n​昨天去影视飓风，第一次那么完整的参观了将近3个小时，影视飓风对内容的追求，对体系的理解，给我的冲击，比想象中的还要大，前路漫漫，道阻且长。\n\n​一段旅程的终点到达了，下一个全新的阶段，背起行囊，又要上路了。",
+  "fetched_at": "2026-12-05 15:51:17 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=note_tweet.text. Evidence: note_tweet.keys=['text']. Referenced/quoted posts not concatenated into content_text."
+}

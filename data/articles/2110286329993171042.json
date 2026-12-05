@@ -1,0 +1,9 @@
+{
+  "post_id": "2110286329993171042",
+  "source_url": "https://x.com/Khazix0918/status/2110286329993171042",
+  "title": "Agent时代，电脑里Agent诞生的垃圾、装的各种乱七八糟的CLI越来越多了，迫切的需要一个符…",
+  "content_text": "Agent时代，电脑里Agent诞生的垃圾、装的各种乱七八糟的CLI越来越多了，迫切的需要一个符合这个时代的垃圾清理工具。\nMole就是我觉得做的最好的。\n虽然这个时代，可以逆向一切了，但是我还是愿意为好产品付费。\n永远向做好产品的人致敬🫡 https://t.co/GtJlEjdyGB",
+  "fetched_at": "2026-12-05 15:50:41 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=144; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

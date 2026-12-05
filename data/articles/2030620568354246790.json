@@ -1,0 +1,9 @@
+{
+  "post_id": "2030620568354246790",
+  "source_url": "https://x.com/Khazix0918/status/2030620568354246790",
+  "title": "昨天随手发了这个帖子，主要是有感而发的。",
+  "content_text": "昨天随手发了这个帖子，主要是有感而发的。\n\n没想到这个小破逼帖子，还引起了很多朋友的后续讨论，也有蛮多人找我私聊。\n\n当然这两个仅限中国，不要杠我说还有海外的那些产品。\n\n这个观点之所以这么说，其实是真的蛮有意思的。\n\n在2个月之前，OpenClaw没爆之前，苹果是公认的在AI时代掉队的大厂，大模型憋了半天没憋出来，iPhone上的Apple Intelligence憋了半天也还是一大坨。\n\n结果OpenClaw爆了之后，摇身一变，Mac成了Agnet最适合运行的平台，因为Unix，因为统一内存架构，因为低功耗可以7×24小时不关机。\n\n一台补贴完不到四千块的Mac mini，放在桌角，插上电，就是一个永不下班的Agent运行节点。苹果美国官网Mac mini一度缺货，最长的要等六周。\n\n我估计苹果自己都没想到，这些工程决策在2026年叠加到一起，刚好构成了AI Agent运行最需要的那张拼图。。。\n\n反倒是喊了三年AI PC的Windows阵营，属于是一口热乎的都没吃上。\n\n然后是飞书，这个就更有意思了。\n\n现在，在中国，OpenClaw的前端对话平台，有一个算一个，首选几乎全特么是飞书。道理也很简单，Agent要替你干活，干好活，它需要你过去积累下来的所有上下文。\n\n没有这些，小龙虾就是一个空有智商但对你的世界一无所知的聪明废物。\n\n而飞书，作为一个办公IM产品，恰好，文档、表格、日历、审批、知识库、多维表格，全是云端结构化数据，全在一个体系里，全有API。\n还恰好有非常完备的机器人体系，又恰好可以自动化你的所有数据。\n\n于是，又莫名其妙成了首选，摇身一变成了Agent平台。这时候大家突然发现，原来办公产品，最大的价值从来不是功能，是数据的积累和沉淀，这玩意，才是Agent时代的基建。\n\n当越来越多的人把自己的小龙虾接入飞书，当每个人都开始使用飞书，他们的小龙虾24小时都在飞书上替主人干活、替主人社交、替主人谈合作的时候。\n\n那我们，真的还必须要用微信吗？\n我们为啥，不能加个飞书好友呢？加了好友，咱们的小龙虾，就可以每天互通有无了啊。\n\n我白天复盘OpenClaw的这两个月的整理路径，真的也挺感慨的。\n\n一个苹果，一个飞书，两个都只是埋头好好做产品，然后莫名其妙，鲤鱼一跃，飞跃龙门，变成了Agent时代的基建，吃到了可能是OpenClaw时代，甚至未来可能是Agnet时代的超级红利。\n\n而这，仅仅才2个月而已。",
+  "fetched_at": "2026-12-05 15:51:43 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=note_tweet.text. Evidence: note_tweet.keys=['text']. Referenced/quoted posts not concatenated into content_text."
+}

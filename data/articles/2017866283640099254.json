@@ -1,0 +1,9 @@
+{
+  "post_id": "2017866283640099254",
+  "source_url": "https://x.com/Khazix0918/status/2017866283640099254",
+  "title": "最近的Vibe Coding的啊哈时刻，来自于作为纯粹的小白，终于用OpenCode创建了自己的…",
+  "content_text": "最近的Vibe Coding的啊哈时刻，来自于作为纯粹的小白，终于用OpenCode创建了自己的第一个飞书机器人，来解决我的真实需求。\n\n传一张图，就可以自动分析时间，然后自动创建到我呢飞书日历上。\n\n听起来非常简单的需求，但是确实折腾了我三个晚上，因为前端项目玩了很多，但是这是第一次涉及到后端，因为是运行在云端的项目，所以第一次去火山上租服务器，第一次知道怎么通过github完成本地和服务器端的代码更新协同，第一次知道飞书的开放平台里有那么多的权限管理，第一次知道知道什么叫systemd服务。\n\n这些在开发大佬的眼里，可能都是基础的不能再基础的常识，可是作为一个外行，却通过AI，自己真的实现了，项目没有BUG成功运行的那一刻，我真的开心的想大喊。\n在过程中，不断解决问题，从而实现自己想实现的，那股驱动力实在太强了。\n\n我还有好多好多想要开发想要实现的，我的生活里，有那么多我终于可以凭借自己+AI去解决的不爽和难题。\n\n非常开心，又找回了我自己的好奇心。",
+  "fetched_at": "2026-12-05 15:51:54 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=note_tweet.text. Evidence: note_tweet.keys=['text']. Referenced/quoted posts not concatenated into content_text."
+}

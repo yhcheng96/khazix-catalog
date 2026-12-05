@@ -1,0 +1,9 @@
+{
+  "post_id": "2087601177496277115",
+  "source_url": "https://x.com/Khazix0918/status/2087601177496277115",
+  "title": "Grok 4.6这次真的很不错，直接怒氪300刀的会员了，现在买300刀的SuperGrok H…",
+  "content_text": "Grok 4.6这次真的很不错，直接怒氪300刀的会员了，现在买300刀的SuperGrok Heavy，还能白嫖Cursor Ultra，这就很香。。。。 https://t.co/MQL3N5KCQo https://t.co/VIjHuhzLu2",
+  "fetched_at": "2026-12-05 15:51:17 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=126; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

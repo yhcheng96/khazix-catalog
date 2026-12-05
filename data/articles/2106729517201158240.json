@@ -1,0 +1,9 @@
+{
+  "post_id": "2106729517201158240",
+  "source_url": "https://x.com/Khazix0918/status/2106729517201158240",
+  "title": "用 Claude 调了半个多小时的公司的 logo 动画，感觉差不多是可用的了。",
+  "content_text": "用 Claude 调了半个多小时的公司的 logo 动画，感觉差不多是可用的了。\n放一年前，谁又能想到，连动效和视频都会被AI直接用代码暴力吞噬呢。。。\n时代啊，太快了。\n快到我们，很多时候都反应不过来。 https://t.co/8Yp0w9bVps",
+  "fetched_at": "2026-12-05 15:51:17 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=126; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

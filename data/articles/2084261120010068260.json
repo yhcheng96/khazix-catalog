@@ -1,0 +1,9 @@
+{
+  "post_id": "2084261120010068260",
+  "source_url": "https://x.com/Khazix0918/status/2084261120010068260",
+  "title": "今天，Qwen3.8-Max正式版，终于发布了。",
+  "content_text": "今天，Qwen3.8-Max正式版，终于发布了。  \n2.4T，又一个国产巨无霸，单次激活95B，100万上下文。  \n  \n开源模型，终于全面迈入了2T时代。  \n  \n今天体验了一下，综合能力大概跟Kimi K3在同一个档位，互有胜负，你要硬说谁更好一点吧，我感觉从日常的任务和开发观感上，已经很难进行区分了。  \n  \n但是Qwen3.8-Max的优点就在于，价格低很多，以及推理速度非常的快，$2/百万输入、$6/百万输出，是Opus 5的30%的价格，K3的50%左右。  \n  \n前几天DeepSeek V4 Flash的斩杀线的梗我相信很多人都看过了，在长程Agent这种海量烧Token的场景下，有时候，差不多的性能，我比你便宜，那我就是好。  \n  \nQwen的Token Plan目前价格还有优惠，可以随便买，而且这次口碑确实不错，就怕后面也涨价，我自己也买了一个季卡先囤着了。  \n  \n然后呢，这次Qwen3.8-Max的前端很强，网页结构、视觉层级、组件细节和动效都做得不错，在后端和长程任务上也不错。  \n  \n但是最让我意外的，居然是写作能力。  \n  \n这两年，所有模型都在疯狂特化Coding和Agent。  \n然后我们现在就看到一个很奇葩的现象，大家的Coding和Agent能力疯狂进步，然后写作疯狂倒退，甚至现在我做内容创作的白月光，还是很久以前的Claude Opus 4.6，但是可惜的是，Claude把我封了。  \n我的白月光也没有了。  \n  \n但是这一次，Qwen3.8-Max，居然意外地保住了语言上的感觉。  \n让我感觉，写作能力居然出乎意料的还不错？  \n它能理解语气、节奏和留白，在语感上虽然有时候也有黑话，但是比较少，可以通过Skill的限制全部去除掉，居然让我有了一种，用Opus 4.6的感觉。  \n  \nQwen3.8-Max，意外的居然是个综合水桶。  \n  \n虽然我也不想天天来回摇摆，但是事实就摆在这，新就是好，新就是棒。  \n现在，对于觉得绝大多数人来说，Qwen3.8-Max，可能就是最近一段时间的首选了。  \n  \n真的是，各家的模型，现在都是独领风骚十几天。。。  \n  \nQwen3.8-Max下周正式开源。  \n但是还有一个彩蛋，是我开心的想要跳起来的。  \n除了2.4T的这个大模型，Qwen还会开源一个供开发者们本地部署的小模型Qwen3.8-27B。  \n  \n千问终于想起了，两年前，他们是怎么让整个社区为之沸腾的。  \n  \n旗舰模型，决定一家公司的高度。  \n小模型，决定一个生态的宽度。  \n  \n如果他们只开源那个2.4T的，千问我觉得还是只能叫千问。  \n但是他们居然还要再开源一个27B的，那没啥可说的了。  \n  \n我愿称之为。  \n义父。  \n  \n2年前的那个曾经的千问。  \n他们好像，又回来了。",
+  "fetched_at": "2026-12-05 15:51:17 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=note_tweet.text. Evidence: note_tweet.keys=['text']. Referenced/quoted posts not concatenated into content_text."
+}

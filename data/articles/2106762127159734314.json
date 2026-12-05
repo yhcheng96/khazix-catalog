@@ -1,0 +1,9 @@
+{
+  "post_id": "2106762127159734314",
+  "source_url": "https://x.com/Khazix0918/status/2106762127159734314",
+  "title": "因为3天时间蹬完了一个200刀GPT账号的100%周额度+1次重置卡+送的65000的额度，感觉…",
+  "content_text": "因为3天时间蹬完了一个200刀GPT账号的100%周额度+1次重置卡+送的65000的额度，感觉有点过于不对劲了。\n对应的是Claude那边200刀的账号，狂蹬3天Opus 5.5，周额度还剩50%...\n\n于是想算一下各自200刀会员到底给了多少额度。正好监控了所有的Token消耗，Codex那边我用的都是GPT-6 Astra，Claude这边Opus5.5居多，两边成本和缓存命中都不太一样，但是还是可以大概的换算一下。\n\n最后，结论是这样的：\n\n在Claude Code 98.94%的缓存命中、Codex 98.34%的缓存命中的前提下。\nClaude周额度API等价价值为3400刀/周。\nCodex周额度API等价价值为1700刀/周。\n因为GPT-6 Astra在整体成本上，在这个缓存命中的体系下，是Claude Opus 5.5的5倍左右，所以，就显得Claude比Codex耐用了10倍。。。。。。\n没错，10倍。。。\n\n别问我为啥不用GPT-6.1 Sol，我实在是忍受不了过于墨迹的东西 = =",
+  "fetched_at": "2026-12-05 15:51:17 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=note_tweet.text. Evidence: note_tweet.keys=['text']. Referenced/quoted posts not concatenated into content_text."
+}

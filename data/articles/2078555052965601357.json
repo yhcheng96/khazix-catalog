@@ -1,0 +1,9 @@
+{
+  "post_id": "2078555052965601357",
+  "source_url": "https://x.com/Khazix0918/status/2078555052965601357",
+  "title": "牛逼！居然聊完还写了一篇文章哈哈哈哈 其实对于所有想做自媒体的人，我想说的是，要用IP的方式去做…",
+  "content_text": "牛逼！居然聊完还写了一篇文章哈哈哈哈\n其实对于所有想做自媒体的人，我想说的是，要用IP的方式去做自媒体，而不是用做流量的方式去做自媒体的。\n这会让你最终的目标完全不一样的～\n将军赶路，不追小兔。\n风雨同舟，愿与诸君共勉！\n\nPS：虚实传媒是国内TOP 1的AI赛道的MCN，同时也是国内AI赛道最大的营销与媒介公司，我们还在极速扩张中，也欢迎各种想做AI方向的博主们加入我们～",
+  "fetched_at": "2026-12-05 15:51:17 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=note_tweet.text. Evidence: note_tweet.keys=['text']. Referenced/quoted posts not concatenated into content_text."
+}

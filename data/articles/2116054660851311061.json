@@ -1,0 +1,9 @@
+{
+  "post_id": "2116054660851311061",
+  "source_url": "https://x.com/Khazix0918/status/2116054660851311061",
+  "title": "在一些简单的准确性任务评测里，Qwen 3.8 Flash这个模型意外的强... 今天看了一下，…",
+  "content_text": "在一些简单的准确性任务评测里，Qwen 3.8 Flash这个模型意外的强... \n今天看了一下，我们现在各种产品的很多自动化任务，居然已经一大半都被Claude Opus 5.5切换成Qwen 3.8 Flash了... https://t.co/dVDE0Cun5g",
+  "fetched_at": "2026-12-05 15:50:41 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=135; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

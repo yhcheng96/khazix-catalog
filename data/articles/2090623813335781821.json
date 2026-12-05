@@ -1,0 +1,9 @@
+{
+  "post_id": "2090623813335781821",
+  "source_url": "https://x.com/Khazix0918/status/2090623813335781821",
+  "title": "Codex最近额度暗砍的根本就没法用，我还是200刀的Pro，随便跑两个任务就没了快20%，这还…",
+  "content_text": "Codex最近额度暗砍的根本就没法用，我还是200刀的Pro，随便跑两个任务就没了快20%，这还玩个屁啊。 https://t.co/TfA6Ceqpun",
+  "fetched_at": "2026-12-05 15:51:17 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=77; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

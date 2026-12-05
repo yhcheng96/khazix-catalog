@@ -1,0 +1,9 @@
+{
+  "post_id": "2059540550240677998",
+  "source_url": "https://x.com/Khazix0918/status/2059540550240677998",
+  "title": "我也在努力让自己成为一个有趣的人。",
+  "content_text": "我也在努力让自己成为一个有趣的人。\n但是我也害怕自由。\n自由就像漫无边际的旷野。\n但是我却不知道该往哪去。\n所以才那么努力的工作、输出，为自己的人生尽可能找寻一些存在的意义。 https://t.co/1SoOwlajj9",
+  "fetched_at": "2026-12-05 15:51:43 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=111; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

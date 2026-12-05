@@ -1,0 +1,9 @@
+{
+  "post_id": "2126294658431201385",
+  "source_url": "https://x.com/Khazix0918/status/2126294658431201385",
+  "title": "分享个Antigravity的小技巧。",
+  "content_text": "分享个Antigravity的小技巧。\n\n就是很多人不喜欢Antigravity的交互方式，就是模型一直闷头思考或者干活，一干就是2、3个小时一点信息不输出，然后突然给你个结论。。。\n\n大家反馈的都是喜欢Claude或者Codex那种没事给你汇报一下进度的那种掌控感和交互感。\n\n但其实，你只需要在GEMINI.md里加一句话就可以了：\n“干活时边做边说：动手前一句话说要做什么；之后不用每步都说，有发现、换方向、卡住，或者连着干了四五步时再说一句，沉默不行。”\n\n就可以达到类似Claude或者Codex的那种实时汇报的感觉。",
+  "fetched_at": "2026-12-05 15:49:52 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=note_tweet.text. Evidence: note_tweet.keys=['text']. Referenced/quoted posts not concatenated into content_text."
+}

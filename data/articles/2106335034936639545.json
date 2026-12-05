@@ -1,0 +1,9 @@
+{
+  "post_id": "2106335034936639545",
+  "source_url": "https://x.com/Khazix0918/status/2106335034936639545",
+  "title": "AIHOT这个小破项目，居然几天时间拿到了5.1K的Star... 诚惶诚恐，只能说...感谢大…",
+  "content_text": "AIHOT这个小破项目，居然几天时间拿到了5.1K的Star...\n诚惶诚恐，只能说...感谢大佬们支持🙏\n更谢谢X上各种给与鼓励的小伙伴们！！！\nhttps://t.co/RozV1EVidR https://t.co/YHd4NIsHki https://t.co/jvrFmWJaDs",
+  "fetched_at": "2026-12-05 15:51:17 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=145; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

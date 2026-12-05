@@ -1,0 +1,9 @@
+{
+  "post_id": "2127636586569588762",
+  "source_url": "https://x.com/Khazix0918/status/2127636586569588762",
+  "title": "讲道理，这种还是有说法的...应用包体积降了50%到了8M，安装包从6M缩小了50%到了2.6M，启动速度找到了一个了BUG快了93倍只需要22毫秒了...然后再继续一句我最爱用的大杀器：“举一反三，继续从本质出发，遍历项目里可以极限优化和节省的地方”",
+  "content_text": "讲道理，这种还是有说法的...\n应用包体积降了50%到了8M，安装包从6M缩小了50%到了2.6M，启动速度找到了一个了BUG快了93倍只需要22毫秒了...\n然后再继续一句我最爱用的大杀器：\n“举一反三，继续从本质出发，遍历项目里可以极限优化和节省的地方” https://t.co/zfO276YHpz https://t.co/i75Ng4NzpA",
+  "fetched_at": "2026-12-05 15:48:07 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids post.fields=id,text,note_post,article,... Used field text. text len=177; note_post=absent; article=absent. No note_post/article on this main post. Verbatim text from API. Quoted post id kept out of content_text."
+}

@@ -1,0 +1,9 @@
+{
+  "post_id": "2090016430909768037",
+  "source_url": "https://x.com/Khazix0918/status/2090016430909768037",
+  "title": "（无文字，可能仅有图片/链接）",
+  "content_text": "https://t.co/66s9rcbgve",
+  "fetched_at": "2026-12-05 15:51:17 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=23; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

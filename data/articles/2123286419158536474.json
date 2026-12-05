@@ -1,0 +1,9 @@
+{
+  "post_id": "2123286419158536474",
+  "source_url": "https://x.com/Khazix0918/status/2123286419158536474",
+  "title": "Google：沟通极舒服的模型+审美不错+粗心大意+狗屎的Harness+随便用 Claude：…",
+  "content_text": "Google：沟通极舒服的模型+审美不错+粗心大意+狗屎的Harness+随便用\nClaude：沟通还不错的模型+审美极佳+一般严谨+无敌的Harness+就是不给你用你打我啊略略略\nGPT：没法沟通的模型+审美勾槽的+干活极其严谨+还不错的Harness+随便用\n\n所以，啥时候我们才能有一个真正的版本答案呢。。。",
+  "fetched_at": "2026-12-05 15:49:52 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=158; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

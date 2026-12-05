@@ -1,0 +1,9 @@
+{
+  "post_id": "2051578264263737436",
+  "source_url": "https://x.com/Khazix0918/status/2051578264263737436",
+  "title": "上一条不是我发的！！！已经删掉了 被盗号了，莫名其妙发了什么诡异的币圈的东西。",
+  "content_text": "上一条不是我发的！！！已经删掉了\n被盗号了，莫名其妙发了什么诡异的币圈的东西。\n五一在家没怎么刷X，朋友问我怎么玩币了我才看到感觉天都塌了，立刻开了X的二次验证。\n再说一遍，那个不是我发的！！！不是我！不是我！是被盗号了！！！",
+  "fetched_at": "2026-12-05 15:51:43 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=113; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

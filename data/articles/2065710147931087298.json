@@ -1,0 +1,9 @@
+{
+  "post_id": "2065710147931087298",
+  "source_url": "https://x.com/Khazix0918/status/2065710147931087298",
+  "title": "千言万语汇成一句话： 国产之光，无愧于此。",
+  "content_text": "千言万语汇成一句话：\n国产之光，无愧于此。\nGLM 5.2今晚Coding Plan上线，下周开源。 https://t.co/gvlWgHlAH9",
+  "fetched_at": "2026-12-05 15:51:43 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=74; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

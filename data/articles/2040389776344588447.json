@@ -1,0 +1,9 @@
+{
+  "post_id": "2040389776344588447",
+  "source_url": "https://x.com/Khazix0918/status/2040389776344588447",
+  "title": "AI FUT大会倒计时4天！",
+  "content_text": "AI FUT大会倒计时4天！！！\n\n现场已经在紧锣密鼓地布置中了，非常非常期待跟大家见面！\n \n听说有一些新朋友不知道FUT啥意思，其实是Future未来的意思😃\n \nPS: 我们这次活动，外场完全免费开放给大家，有超多展位可以玩儿，也准备了很多礼物，都不白来！具体礼物是啥，小伙伴们让我先保密🥲 https://t.co/OgqrcB03wS",
+  "fetched_at": "2026-12-05 15:51:43 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=172; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

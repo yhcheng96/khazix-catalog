@@ -1,0 +1,9 @@
+{
+  "post_id": "2088292325831459276",
+  "source_url": "https://x.com/Khazix0918/status/2088292325831459276",
+  "title": "智谱 GLM 5.3 的详细阐述来了。",
+  "content_text": "智谱 GLM 5.3 的详细阐述来了。\n这可能是开源最强的盾，我已经在用它开始给我的项目去做安全漏洞审查了，确实发现了不少问题。\n我们需要安全，既然闭源模型负责攻击，那就把防守交给开源吧。 https://t.co/C0bKiNleTh",
+  "fetched_at": "2026-12-05 15:51:17 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=118; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

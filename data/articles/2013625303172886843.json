@@ -1,0 +1,9 @@
+{
+  "post_id": "2013625303172886843",
+  "source_url": "https://x.com/Khazix0918/status/2013625303172886843",
+  "title": "𝕏 1万粉成就达成！ 1.12 ~ 1.20，纪念一下！！！ 谢谢X，从来没有经历过如此迅猛的起…",
+  "content_text": "𝕏 1万粉成就达成！\n1.12 ~ 1.20，纪念一下！！！\n谢谢X，从来没有经历过如此迅猛的起号...\n翻了下2023年的朋友圈，当初公众号从0开始到1万粉，花了整整86天...\n久违的就感受到了输出内容的快乐。\n时间，一定会给你真话。 https://t.co/QB0IGdNeMI",
+  "fetched_at": "2026-12-05 15:51:54 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=143; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

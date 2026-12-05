@@ -1,0 +1,9 @@
+{
+  "post_id": "2124106642933653521",
+  "source_url": "https://x.com/Khazix0918/status/2124106642933653521",
+  "title": "AIHOT半个月前就做了监控了Antigravity的重置消息的功能hhh，不仅监控了Antig…",
+  "content_text": "AIHOT半个月前就做了监控了Antigravity的重置消息的功能hhh，不仅监控了Antigravity，还有Codex、Claude、GrokBot。\n\n并且免费开放了匿名API，供大家二次接入用～\n希望对大家有用～\n\nhttps://t.co/na9sd7xwkT https://t.co/JI7pbvErNV https://t.co/JblXInvqPg",
+  "fetched_at": "2026-12-05 15:49:52 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=184; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

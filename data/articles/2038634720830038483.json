@@ -1,0 +1,9 @@
+{
+  "post_id": "2038634720830038483",
+  "source_url": "https://x.com/Khazix0918/status/2038634720830038483",
+  "title": "聊聊刚刚上线的PixVerse V6视频模型。",
+  "content_text": "聊聊刚刚上线的PixVerse V6视频模型。\n\n就在刚刚，PixVerse，也就是爱诗科技，又融了3亿美金的AI视频公司。\n\n上线了他们新的视频模型，V6，还有他们独家的那个实时世界模型R1，也进行了很多新功能的迭代和优化。\n\n我自己简单跑了一下，效果还不错，PixVerse还是那个PixVerse，保持着老传统，几乎是业界最快的生成速度，一个1080P的视频几十秒就跑出来了。\n\n然后仿真性、物理规律、导演思维、人物表演等等上都有进步，电影质感这次强化的还挺明显的，在子弹时间、虚焦、特效变身上等等，有奇效，成功率非常的高，感觉是做过针对性训练了。\n\n不过整体能力上，坦率的讲，肯定还是打不过Seedance 2.0那个变态，但是优点就是快+便宜，作为一个相当不错的平替，有很多镜头我觉得还是可以拿它去试试的。\n\n而且这次还更新了一个很有意思的给AI视频工作室用的东西，叫Team Plan，能多人一起协同，2～15个人都能用，团队共享积分池 、成员角色权限管理、个人资产可一键单向同步至团队空间。\n\n整体上确实不错。\n\n但说真的，看到他们的模型更新，我还是有一点感概的。\n\n你如果关注AI视频这个赛道的话，应该还记得2023年底那会儿。 那时候的AI视频圈，热闹得像过年，每天都有新玩家冒出来，每周都有新模型刷屏。\n\n那个年代AI视频模型有个说法，叫御三家。 分别是PIKA、Runway、PixVerse。\n\n可今天再回头看，PIKA，不知所踪，说没了可能不太准确，但你上一次听到PIKA的消息是什么时候？我反正想不起来了。 曾经那个靠一条demo视频就让整个AI圈沸腾的PIKA，现在就像从这个世界蒸发了一样。\n\nRunway，还在，但越来越像是在挣扎。模型迭代的速度明显慢了下来，社区的讨论热度也肉眼可见地在降，曾经的领跑者，现在给人的感觉更像是在吃老本。\n\n后来，还有那个王者，Sora。\n Sora啊。。。 \n当初那个让全世界都震惊的Sora，那个让无数人觉得AI视频的终局已经到了的Sora，没了，我到现在都觉得有点魔幻。\n\n没想到，整个周期穿越的最久的，是PixVerse，AI视频这个赛道浮浮沉沉，起起又落落，但是PixVerse还在，还在坚守自己的初心，而且还在第一梯队。\n\n我有时候觉得，AI这个行业太迷恋一夜成名了。\n\n每个人都想成为下一个ChatGPT时刻，每个人都在等那个everything moment。 但真实的技术进步，大多数时候就是这样的，一个版本一个版本地磨，一个bug一个bug地修，一个场景一个场景地啃。\n\n不性感，但有效。\n\n曾经御三家的故事。\n 到今天，却变成了独苗的故事。\n 一声叹息。",
+  "fetched_at": "2026-12-05 15:51:43 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=note_tweet.text. Evidence: note_tweet.keys=['text']. Referenced/quoted posts not concatenated into content_text."
+}

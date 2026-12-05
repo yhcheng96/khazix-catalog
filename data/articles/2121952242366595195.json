@@ -1,0 +1,9 @@
+{
+  "post_id": "2121952242366595195",
+  "source_url": "https://x.com/Khazix0918/status/2121952242366595195",
+  "title": "这时候就能显示出大显示器的好处了... Claude、Antigravity、GPT直接三开，还…",
+  "content_text": "这时候就能显示出大显示器的好处了...\nClaude、Antigravity、GPT直接三开，还是很爽的。\n吐槽Gemini一句，Gemini 4 Carbon这个模型真的还挺有特点的，在方案设计、文档撰写、创意层面都不错，而且维度跟Claude和GPT完全不一样，也是一个还挺有意思的可以互相启发的模型。\n但是有一说一，这个Antigravity实在是太难用，用户体验极差...直接搞CLI扔给Claude用去了...",
+  "fetched_at": "2026-12-05 15:49:52 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=note_tweet.text. Evidence: note_tweet.keys=['text']. Referenced/quoted posts not concatenated into content_text."
+}

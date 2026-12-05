@@ -1,0 +1,9 @@
+{
+  "post_id": "2117861191305609408",
+  "source_url": "https://x.com/Khazix0918/status/2117861191305609408",
+  "title": "周一我分享了自己折腾了一年的Agent自动化系统，发之前其实战战兢兢的，怕大家觉得这就是个玩具，…",
+  "content_text": "周一我分享了自己折腾了一年的Agent自动化系统，发之前其实战战兢兢的，怕大家觉得这就是个玩具，没想到反响这么好，这么多小伙伴说很有用。\n\n所以，我也花了两天世界，重新打磨了一下，借鉴了Pi极简内核与Extensions的设计，以及DeepSeek Harness「一切皆插件」的架构理念，对我的这套 Agent自动化系统进行了大幅的抽象和解耦。重新设计了最核心的内核中台，其他的无论事件、通道、Agent执行等等，全部抽离成了插件，甚至后续的CI体系，大家也可以做成自己的插件，这样，方便兼容更多人，有更好的魔改的可玩性，也能更方便的热插拔。\n\n然后也觉得，直接开源了：https://t.co/5L6541Kc9V \n\n名字很直白，叫Agent-Autoloop，初期肯定还有很多的小BUG，欢迎大家来提Issue、提PR，随便魔改。万一它真的能帮到一些人，那就太开心了！",
+  "fetched_at": "2026-12-05 15:49:52 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=note_tweet.text. Evidence: note_tweet.keys=['entities', 'text']. Referenced/quoted posts not concatenated into content_text."
+}

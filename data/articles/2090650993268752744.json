@@ -1,0 +1,9 @@
+{
+  "post_id": "2090650993268752744",
+  "source_url": "https://x.com/Khazix0918/status/2090650993268752744",
+  "title": "我擦，这个牛来模型现在在OpenRouter上是免费的啊？？？ 多模态，1M上下文，测了一下Co…",
+  "content_text": "我擦，这个牛来模型现在在OpenRouter上是免费的啊？？？\n\n多模态，1M上下文，测了一下Coding能力还很强，我觉得跟国产第一梯队是可以比一比的。。。\n\n不是，这还不赶紧先薅一波？？？\n\nhttps://t.co/DLTiRKHHFz https://t.co/ugcgWuwACy https://t.co/9TMlbmmK1K",
+  "fetched_at": "2026-12-05 15:51:17 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=169; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

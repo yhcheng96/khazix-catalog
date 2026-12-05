@@ -1,0 +1,9 @@
+{
+  "post_id": "2036421198721302982",
+  "source_url": "https://x.com/Khazix0918/status/2036421198721302982",
+  "title": "又又又跟影视飓风一拍即合了，在结尾特别鸣谢！🤗 也算是出镜了哈哈哈。",
+  "content_text": "又又又跟影视飓风一拍即合了，在结尾特别鸣谢！🤗\n\n也算是出镜了哈哈哈。\n\n帮他们做了个造梦的Skills，来支持影视飓风的100位小伙伴用嘴来记录梦境，就可以生成视频的流程，也参与了部分AI视频的直出，还有所有的AI超分。\n\n最终的成片真的非常惊艳，推荐大家都去影视飓风看，真的很好看！！！ https://t.co/xIkvtnbmnm",
+  "fetched_at": "2026-12-05 15:51:43 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=169; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

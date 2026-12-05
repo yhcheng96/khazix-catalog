@@ -1,0 +1,9 @@
+{
+  "post_id": "2087668888117129637",
+  "source_url": "https://x.com/Khazix0918/status/2087668888117129637",
+  "title": "在今天这个大模型更新后的疯狂的时间点，我也更新一下我自己现在的常用AI组合： 首先，我未来一段时…",
+  "content_text": "在今天这个大模型更新后的疯狂的时间点，我也更新一下我自己现在的常用AI组合：\n\n首先，我未来一段时间的日常主力Vibe Coding产品，大概率就是会使用Grok Build + Grok 4.6了，突破了大模型性能、速度快、额度多的不可能三角，无敌水桶，Coding了4个小时300刀的周额度只消耗了2%你敢信，速度还比Codex快N倍，还送200刀的Cursor Ultra会员。。。。\n\n第二，ChatGPT和Codex。\n它们会继续负责最困难、绝对不能出任何差池的超大型任务，还有日常的所有办公任务、创意、内容生产，以及浏览器操控和电脑操控相关。\n\n第三，DeepSeek V4 Pro正式版。\n因为无与伦比的性价比，我会把大量不要求实时反馈的自动化任务、异步任务，还有我开发的产品比如AIHOT里面的一些自动化Agent工作交给它。\n\n至于Claude，他把我封号了，我现在只能宣布我对Claude单方面发起对等制裁了，路边一条看都不看。\n\n一想起2个月前的光景，真是各领风骚好几周啊。。。",
+  "fetched_at": "2026-12-05 15:51:17 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=note_tweet.text. Evidence: note_tweet.keys=['text']. Referenced/quoted posts not concatenated into content_text."
+}

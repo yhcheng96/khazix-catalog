@@ -1,0 +1,9 @@
+{
+  "post_id": "2089558132657987785",
+  "source_url": "https://x.com/Khazix0918/status/2089558132657987785",
+  "title": "用“钢人论证法”做了一个底层很有趣的Prompt，可能会让你让AI帮你做决策的时候效果更好更加全…",
+  "content_text": "用“钢人论证法”做了一个底层很有趣的Prompt，可能会让你让AI帮你做决策的时候效果更好更加全面。\n\n先别急着回答，也别默认我已经把问题想清楚。请先对这个问题做一次详细思考的“双向钢人论证”：\n1.用最完整、最有力的方式，重述我真正想解决的问题。\n2.使用钢人论证法分别给出支持我当前想法、以及反对它的最强论证。\n3.找出双方真正的分歧，以及最可能改变结论的关键变量。\n4.只问我一个最关键的问题。等我回答后，再给出明确判断、理由和下一步行动。\n我的问题是：\n[粘贴你的问题]\n\n如果对这个Prompt的底层感兴趣，可以看看这个更详细的文章～",
+  "fetched_at": "2026-12-05 15:51:17 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=note_tweet.text. Evidence: note_tweet.keys=['text']. Referenced/quoted posts not concatenated into content_text."
+}

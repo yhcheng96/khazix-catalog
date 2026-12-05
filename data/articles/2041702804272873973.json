@@ -1,0 +1,9 @@
+{
+  "post_id": "2041702804272873973",
+  "source_url": "https://x.com/Khazix0918/status/2041702804272873973",
+  "title": "AI时代，现在就是创造最好的时代，希望大家可以找到自己真正想要的是什么，自己的答案是什么。",
+  "content_text": "AI时代，现在就是创造最好的时代，希望大家可以找到自己真正想要的是什么，自己的答案是什么。\n\nPS:我抛砖引玉一下！非常期待后面的重磅嘉宾们，感谢他们过来给我们做分享，另外我们AI FUT这次还有​​神秘嘉宾==😆 https://t.co/uwkwaIJezq",
+  "fetched_at": "2026-12-05 15:51:43 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=131; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}

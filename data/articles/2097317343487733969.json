@@ -1,0 +1,9 @@
+{
+  "post_id": "2097317343487733969",
+  "source_url": "https://x.com/Khazix0918/status/2097317343487733969",
+  "title": "说两个关于我开发的这个AI热点网站AIHOT的小变化： 1. AIHOT终于蹲点买下了并启用了全…",
+  "content_text": "说两个关于我开发的这个AI热点网站AIHOT的小变化：\n\n1.  AIHOT终于蹲点买下了并启用了全新的域名：https://t.co/O18J2NspY0，也完成了国内的备案和全面迁移，这个域名应该就非常好记了～news嘛，跟AIHOT多适配呀。\n\n2.  最近AIHOT因为整体已经快到了百万级月活，整体服务越来越冗长，正好GPT-6 Astra上了，所以借这个接回，完整的重构了全部的系统架构、后端代码、数据库，为了未来10 万级信源监控、以及承接更高并发访问和处理任务打好基础，同时减少内容漏处理、任务卡住和数据不同步等问题。本来预期是周一凌晨能搞完，但是因为我是个纯外行代码菜鸡，这种人生第一次的不停服的全方位重构没啥经验，整体重构和迁移过程中还是出了很多BUG，导致拖到了今天，目前已经重构和迁移完成，绝大多数的BUG都已经修复完毕了，这两天大家在AIHOT上不好的体验，给大家磕头道歉🙇‍♂️\n\n欢迎大家用我的小产品～纯公益的，完全免费～",
+  "fetched_at": "2026-12-05 15:51:17 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=note_tweet.text. Evidence: note_tweet.keys=['entities', 'text']. Referenced/quoted posts not concatenated into content_text."
+}

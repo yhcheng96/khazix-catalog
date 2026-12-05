@@ -1,0 +1,9 @@
+{
+  "post_id": "2072561914371338704",
+  "source_url": "https://x.com/Khazix0918/status/2072561914371338704",
+  "title": "这7天可能时间价值最高的事： 用Claude Fable 5把你的所有的工作流、SOP、Skil…",
+  "content_text": "这7天可能时间价值最高的事：\n\n用Claude Fable 5把你的所有的工作流、SOP、Skill、项目方案、项目代码全部优化迭代一遍。\n\n已经明显能感觉到200刀的Max账号不够烧了，1个半小时就见底了。。。\n\n于是又注册了一个号的200刀Max，用力蹬这7天。。。",
+  "fetched_at": "2026-12-05 15:51:43 +0800",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including text,note_post,article,article_title (note_tweet may be auto-added by API for long posts). Used field=text. Evidence: text len=135; note_tweet=no; note_post=no; article=no. Referenced/quoted posts not concatenated into content_text."
+}
