@@ -6,7 +6,7 @@
   <meta name="theme-color" content="#6642b8">
   <meta name="description" content="按主题与体裁，探索卡兹克的 AI 测评、工具分享与工作方法。">
   <title>卡兹克 · 内容目录</title>
-  <link rel="stylesheet" href="css/app.css?v=20261205-ai5">
+  <link rel="stylesheet" href="css/app.css?v=20261205-search1">
 </head>
 <body>
   <a class="skip" href="#results">跳到内容</a>
@@ -31,7 +31,8 @@
       <div class="search-box" role="search">
         <label class="sr-only" for="q">搜索目录</label>
         <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>
-        <input id="q" type="search" placeholder="搜索标题、摘要、关键词或帖子 ID" autocomplete="off" disabled>
+        <input id="q" type="search" placeholder="搜索文章标题" autocomplete="off" disabled>
+        <label class="sr-only" for="search-scope">搜索范围</label><select id="search-scope" disabled><option value="title">仅标题</option><option value="all">标题、摘要及链接</option></select>
         <span class="search-key" aria-hidden="true">/</span>
       </div>
       <div class="forms-row"><span class="sr-only">体裁筛选</span><div class="chips form-chips" id="forms" aria-label="体裁筛选"></div></div>
@@ -78,6 +79,6 @@
     </form>
   </dialog>
   <noscript><p class="error">请启用 JavaScript 以加载和筛选目录。</p></noscript>
-  <script src="js/app.js?v=20261205-ai5"></script>
+  <script src="js/app.js?v=20261205-search1"></script>
 </body>
 </html>

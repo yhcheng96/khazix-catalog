@@ -6,11 +6,11 @@
   const safeUrl = (value) => {
     try { const url = new URL(value); return /^https?:$/.test(url.protocol) ? url.href : '#'; } catch { return '#'; }
   };
-  function applyFilters(items, query, form, topic) {
+  function applyFilters(items, query, form, topic, scope = 'title') {
     const words = query.trim().toLowerCase().split(/\s+/).filter(Boolean);
     return items.filter((it) => (form === 'all' || it.form === form) &&
       (topic === 'all' || it.topic === topic || it.topic_secondary === topic) &&
-      words.every((word) => it._hay.includes(word)));
+      words.every((word) => (scope === 'all' ? it._hay : String(it.title || '').toLowerCase()).includes(word)));
   }
   function sortItems(items, mode) {
     return items.slice().sort((a,b) => {
@@ -273,19 +273,20 @@
     const chip = (value,label) => `<button type="button" class="chip" data-value="${escapeHtml(value)}" aria-pressed="false"><span>${escapeHtml(label)}</span><span class="n"></span></button>`;
     $('forms').innerHTML = chip('all','全部体裁') + forms.map((f) => chip(f.id,f.name)).join('');
     $('topics').innerHTML = chip('all','全部主题') + topics.map((t) => chip(t.id,t.name)).join('');
-    const q = $('q'), sort = $('sort');
-    q.disabled = false; sort.disabled = false;
+    const q = $('q'), sort = $('sort'), scopeEl = $('search-scope');
+    q.disabled = false; sort.disabled = false; scopeEl.disabled = false;
     let state, timer, composing = false;
     function readState() {
       const p = new URLSearchParams(location.search);
       const page = Number(p.get('page'));
-      state = {q: p.get('q') || '', form: Object.hasOwn(formName,p.get('form')) ? p.get('form') : 'all', topic: Object.hasOwn(topicName,p.get('topic')) ? p.get('topic') : 'all', sort: ['date-desc','date-asc','likes-desc'].includes(p.get('sort')) ? p.get('sort') : 'date-desc', page: Number.isSafeInteger(page) && page > 0 ? page : 1};
-      q.value = state.q; sort.value = state.sort;
+      state = {q: p.get('q') || '', scope:p.get('scope') === 'all' ? 'all' : 'title', form: Object.hasOwn(formName,p.get('form')) ? p.get('form') : 'all', topic: Object.hasOwn(topicName,p.get('topic')) ? p.get('topic') : 'all', sort: ['date-desc','date-asc','likes-desc'].includes(p.get('sort')) ? p.get('sort') : 'date-desc', page: Number.isSafeInteger(page) && page > 0 ? page : 1};
+      q.value = state.q; sort.value = state.sort; scopeEl.value = state.scope;
     }
     function writeState(mode) {
       const url = new URL(location.href);
-      for (const key of ['q','form','topic','sort','page']) url.searchParams.delete(key);
+      for (const key of ['q','form','topic','sort','page','scope']) url.searchParams.delete(key);
       if (state.q) url.searchParams.set('q',state.q);
+      if (state.scope === 'all') url.searchParams.set('scope','all');
       if (state.form !== 'all') url.searchParams.set('form',state.form);
       if (state.topic !== 'all') url.searchParams.set('topic',state.topic);
       if (state.sort !== 'date-desc') url.searchParams.set('sort',state.sort);
@@ -300,6 +301,17 @@
         button.querySelector('.n').textContent = n;
       });
     }
+    function summaryMatch(it) {
+      if (state.scope !== 'all' || !state.q.trim()) return '';
+      const title = String(it.title || '').toLowerCase();
+      const summary = String(it.summary || '');
+      const word = state.q.trim().toLowerCase().split(/\s+/).find((term) => !title.includes(term) && summary.toLowerCase().includes(term));
+      if (!word) return '';
+      const index = summary.toLowerCase().indexOf(word);
+      const before = summary.slice(Math.max(0,index-26),index);
+      const after = summary.slice(index+word.length,index+word.length+48);
+      return `<p class="search-match">摘要匹配：${index > 26 ? '…' : ''}${escapeHtml(before)}<mark>${escapeHtml(summary.slice(index,index+word.length))}</mark>${escapeHtml(after)}${index+word.length+48 < summary.length ? '…' : ''}</p>`;
+    }
     function card(it) {
       const external = 'target="_blank" rel="noopener noreferrer"';
       const mainUrl = safeUrl(it.article_url || it.url);
@@ -307,6 +319,7 @@
         <div class="card-top"><span class="form-label">${escapeHtml(formName[it.form] || it.form)}</span><time class="date">${escapeHtml(it.created_at_shanghai)}</time><span class="likes">${escapeHtml(it.likes ?? 0)} 赞</span></div>
         <h3><a href="${escapeHtml(mainUrl)}" ${external}>${escapeHtml(it.title)}</a></h3>
         ${it.summary && it.summary !== it.title ? `<p class="sum" id="summary-${escapeHtml(it.id)}">${escapeHtml(it.summary)}</p><button type="button" class="summary-toggle" aria-expanded="false" aria-controls="summary-${escapeHtml(it.id)}" hidden>展开摘要</button>` : ''}
+        ${summaryMatch(it)}
         <div class="card-bottom"><div class="tags"><span class="tag">${escapeHtml(topicName[it.topic] || it.topic)}</span>${it.topic_secondary ? `<span class="tag">次要：${escapeHtml(topicName[it.topic_secondary] || it.topic_secondary)}</span>` : ''}</div>
         <div class="links"><button type="button" class="ai-trigger" data-ai-id="${escapeHtml(it.id)}">AI 总结</button><a href="${escapeHtml(safeUrl(it.url))}" ${external}>查看原帖 <span aria-hidden="true">↗</span></a>${it.article_url ? `<a href="${escapeHtml(safeUrl(it.article_url))}" ${external}>阅读文章 <span aria-hidden="true">↗</span></a>` : ''}</div></div></article>`;
     }
@@ -323,18 +336,19 @@
     }
     window.addEventListener('resize',scheduleSummaryUpdate);
     function render(mode = 'replace') {
-      const filtered = sortItems(applyFilters(items,state.q,state.form,state.topic),state.sort);
+      q.placeholder = state.scope === 'all' ? '搜索标题、摘要、帖子 ID 或链接' : '搜索文章标题';
+      const filtered = sortItems(applyFilters(items,state.q,state.form,state.topic,state.scope),state.sort);
       const pages = Math.max(1,Math.ceil(filtered.length/PAGE_SIZE));
       state.page = Math.min(state.page,pages);
-      updateChips($('forms'),state.form,applyFilters(items,state.q,'all',state.topic),'form');
-      updateChips($('topics'),state.topic,applyFilters(items,state.q,state.form,'all'),'topic');
+      updateChips($('forms'),state.form,applyFilters(items,state.q,'all',state.topic,state.scope),'form');
+      updateChips($('topics'),state.topic,applyFilters(items,state.q,state.form,'all',state.scope),'topic');
       const start = (state.page-1)*PAGE_SIZE;
       const active = Boolean(state.q.trim() || state.form !== 'all' || state.topic !== 'all');
       $('result-title').textContent = state.topic === 'all' ? (state.form === 'all' ? '全部内容' : formName[state.form]) : topicName[state.topic];
       $('mobile-topic').textContent = topicName[state.topic] || '全部主题';
       $('result-count').textContent = `共 ${filtered.length} 条${filtered.length ? `，本页 ${start+1}–${Math.min(start+PAGE_SIZE,filtered.length)} 条` : ''} · 时间均为 ${data.timezone || 'Asia/Shanghai'}`;
       $('active-filters').hidden = !active;
-      $('filter-description').textContent = [state.q.trim() ? `搜索“${state.q.trim()}”` : '',formName[state.form],topicName[state.topic]].filter(Boolean).join(' / ');
+      $('filter-description').textContent = [state.q.trim() ? `搜索“${state.q.trim()}”（${state.scope === 'all' ? '标题、摘要及链接' : '仅标题'}）` : '',formName[state.form],topicName[state.topic]].filter(Boolean).join(' / ');
       $('list').innerHTML = filtered.length ? filtered.slice(start,start+PAGE_SIZE).map(card).join('') : '<div class="empty"><h3>暂时没有找到相关内容</h3><p>试试更短的关键词，或清空筛选重新探索。</p><button type="button" data-reset>查看全部内容</button></div>';
       scheduleSummaryUpdate();
       $('list').setAttribute('aria-busy','false');
@@ -349,7 +363,7 @@
       render(mode);
     }
     function reset() {
-      q.value = ''; change({q:'',form:'all',topic:'all'}); q.focus();
+      q.value = ''; change({q:'',form:'all',topic:'all',scope:'title'}); scopeEl.value = 'title'; q.focus();
     }
     for (const [root,key] of [[$('forms'),'form'],[$('topics'),'topic']]) {
       root.addEventListener('click',(event) => {
@@ -362,6 +376,7 @@
     q.addEventListener('compositionend',() => {composing = false; change({},'replace');});
     q.addEventListener('input',() => { if (!composing) {clearTimeout(timer); timer = setTimeout(() => change({},'replace'),180);} });
     sort.addEventListener('change',() => change({sort:sort.value}));
+    scopeEl.addEventListener('change',() => change({scope:scopeEl.value}));
     $('reset').addEventListener('click',reset);
     $('list').addEventListener('click',(event) => {
       if (event.target.closest('[data-reset]')) reset();
