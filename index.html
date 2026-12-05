@@ -8,7 +8,7 @@
   <meta name="description" content="按主题与体裁，探索卡兹克的 AI 测评、工具分享与工作方法。">
   <title>卡兹克 · 内容目录</title>
   <script>try{var t=localStorage.getItem('khazix-catalog.theme');if(t==='dark'||t==='light')document.documentElement.dataset.theme=t;}catch(e){}</script>
-  <link rel="stylesheet" href="css/app.css?v=20261205-seed-audio1">
+  <link rel="stylesheet" href="css/app.css?v=20261205-doubao-tts2">
 </head>
 <body>
   <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -236,18 +236,27 @@
   </dialog>
   <dialog class="ai-dialog ai-config-dialog" id="speech-settings-dialog" aria-labelledby="speech-settings-heading">
     <div class="ai-dialog-header">
-      <div><p class="eyebrow small">字节跳动 · 火山方舟</p><h2 id="speech-settings-heading">语音朗读设置</h2></div>
+      <div><p class="eyebrow small">字节跳动 · 豆包语音</p><h2 id="speech-settings-heading">语音朗读设置</h2></div>
       <button type="button" id="speech-settings-close" class="icon-btn ai-close" aria-label="关闭语音朗读设置"><svg class="ic"><use href="#i-x"/></svg></button>
     </div>
     <form id="speech-settings-form">
       <div class="ai-settings">
-        <label for="speech-key"><svg class="ic"><use href="#i-key"/></svg>ARK API Key</label>
-        <input id="speech-key" type="password" autocomplete="off" spellcheck="false" placeholder="输入火山方舟 API Key" required>
+        <label for="speech-key"><svg class="ic"><use href="#i-key"/></svg>火山引擎 API Key</label>
+        <input id="speech-key" type="password" autocomplete="off" spellcheck="false" placeholder="输入火山引擎 API Key" required>
+        <label for="speech-proxy"><svg class="ic"><use href="#t-industry"/></svg>Cloudflare Worker 地址</label>
+        <input id="speech-proxy" type="url" autocomplete="off" spellcheck="false" placeholder="https://your-worker.workers.dev" required>
         <label for="speech-model"><svg class="ic"><use href="#i-volume"/></svg>语音模型</label>
-        <input id="speech-model" type="text" value="Seed Audio 1.5" readonly aria-describedby="speech-model-help">
-        <p class="ai-hint" id="speech-model-help">使用 doubao-seed-audio-1-5-261128，仅在你点击朗读图标后生成并播放语音。</p>
+        <input id="speech-model" type="text" value="豆包语音合成 2.0" readonly aria-describedby="speech-model-help">
+        <label for="speech-voice"><svg class="ic"><use href="#i-volume"/></svg>固定音色</label>
+        <select id="speech-voice">
+          <option value="zh_female_vv_uranus_bigtts">Vivi 2.0 · 自然清晰（推荐）</option>
+          <option value="zh_female_qingxinnvsheng_uranus_bigtts">清新女声 2.0 · 清爽自然</option>
+          <option value="zh_female_wenroushunv_uranus_bigtts">温柔淑女 2.0 · 柔和舒缓</option>
+          <option value="zh_female_cancan_uranus_bigtts">知性灿灿 2.0 · 沉稳知性</option>
+        </select>
+        <p class="ai-hint" id="speech-model-help">使用 seed-tts-2.0 与固定女声，分段播放仍保持同一音色。仅在你点击朗读图标后生成语音。</p>
       </div>
-      <p class="ai-hint privacy"><svg class="ic"><use href="#i-info"/></svg><span>密钥仅保存在本机浏览器。请求直接发送至火山方舟，费用由密钥所属账户承担。你需要先在火山方舟开通 Seed Audio 1.5。</span></p>
+      <p class="ai-hint privacy"><svg class="ic"><use href="#i-info"/></svg><span>密钥仅保存在本机浏览器，通过你自己的 Cloudflare Worker 转发至豆包语音服务，Worker 不保存密钥。费用由密钥所属账户承担，你需要先开通豆包语音合成 2.0。</span></p>
       <div class="ai-actions">
         <button type="button" id="speech-forget" class="btn-ghost danger"><svg class="ic"><use href="#i-trash"/></svg>清除配置</button>
         <button type="submit" class="btn-primary ai-primary" id="speech-save-settings">保存设置</button>
@@ -256,6 +265,6 @@
     </form>
   </dialog>
   <noscript><p class="error">请启用 JavaScript 以加载和筛选目录。</p></noscript>
-  <script src="js/app.js?v=20261205-seed-audio1"></script>
+  <script src="js/app.js?v=20261205-doubao-tts2"></script>
 </body>
 </html>

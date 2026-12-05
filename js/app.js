@@ -203,10 +203,10 @@
     let selected, selectedArticle = null, pending = null, resumeAfterSettings = false;
     let chatMessages = [], followNearBottom = true;
     const speechStorageKey = 'khazix-catalog.seed-audio-settings.v1';
-    let speechConfig = {key:''}, speechPlayback = null;
+    let speechConfig = {key:'',voice:'zh_female_vv_uranus_bigtts',proxy:''}, speechPlayback = null;
     try {
       const saved = JSON.parse(localStorage.getItem(speechStorageKey));
-      if (saved && typeof saved.key === 'string') speechConfig.key = saved.key.trim();
+      if (saved && typeof saved.key === 'string') speechConfig = {key:saved.key.trim(),voice:typeof saved.voice === 'string' && saved.voice ? saved.voice : 'zh_female_vv_uranus_bigtts',proxy:typeof saved.proxy === 'string' ? saved.proxy.trim() : ''};
     } catch { /* Speech settings can still be used in memory. */ }
     const settingsDialog = $('ai-settings-dialog');
     const storageKey = 'khazix-catalog.openai-settings.v1';
@@ -306,6 +306,7 @@
       if (!playback) return;
       clearTimeout(playback.timeout);
       playback.controller?.abort();
+      for (const url of playback.urls || []) if (url?.startsWith('blob:')) URL.revokeObjectURL(url);
       setSpeechButton(playback.button);
       if (playback.audio) {
         playback.audio.onended = null;
@@ -317,6 +318,8 @@
     }
     function openSpeechSettings() {
       $('speech-key').value = speechConfig.key;
+      $('speech-proxy').value = speechConfig.proxy;
+      $('speech-voice').value = speechConfig.voice;
       $('speech-settings-status').textContent = '';
       $('speech-settings-dialog').showModal();
     }
@@ -325,6 +328,7 @@
         .replace(/```(?:[\w-]+)?\n?([\s\S]*?)```/g,'$1')
         .replace(/!\[([^\]]*)\]\([^)]+\)/g,'$1')
         .replace(/\[([^\]]+)\]\([^)]+\)/g,'$1')
+        .replace(/https?:\/\/[^\s]+/g,'')
         .replace(/<[^>]*>/g,'')
         .replace(/^\s{0,3}#{1,6}\s+/gm,'')
         .replace(/^\s*>\s?/gm,'')
@@ -333,75 +337,201 @@
         .replace(/[*_~`]/g,'')
         .replace(/^\s*\|\s*|\s*\|\s*$/gm,'')
         .replace(/\s*\|\s*/g,'，')
+        .replace(/\bAPI\b/g,'A P I')
+        .replace(/\bAI\b/g,'A I')
+        .replace(/\bTTS\b/g,'T T S')
         .replace(/\n{3,}/g,'\n\n')
         .trim();
       return Array.from(text).slice(0,9500).join('');
+    }
+    function splitSpeechText(text) {
+      const chunks = [];
+      let current = '';
+      const size = (value) => Array.from(value).length;
+      const limit = () => chunks.length ? 520 : 220;
+      const flush = () => {if (current.trim()) chunks.push(current.trim());current = '';};
+      for (const raw of text.split(/\n+/)) {
+        let rest = raw.trim();
+        if (!rest) continue;
+        if (current && size(current)+size(rest)+1 > limit()) flush();
+        while (size(rest) > limit()) {
+          if (current) flush();
+          const characters = Array.from(rest);
+          const maximum = limit();
+          let cut = maximum;
+          for (let i = maximum;i >= Math.floor(maximum*.55);i--) {
+            if (/[。！？!?；;]/.test(characters[i-1])) {cut = i;break;}
+          }
+          if (cut === maximum && !/[。！？!?；;]/.test(characters[maximum-1])) {
+            for (let i = maximum;i >= Math.floor(maximum*.7);i--) {
+              if (/[，,、]/.test(characters[i-1])) {cut = i;break;}
+            }
+          }
+          chunks.push(characters.slice(0,cut).join('').trim());
+          rest = characters.slice(cut).join('').trim();
+        }
+        if (rest) current = current ? `${current}\n${rest}` : rest;
+      }
+      flush();
+      return chunks;
+    }
+    function speechError(error,playback) {
+      if (speechPlayback !== playback) return;
+      if (error.name === 'NotAllowedError' && playback.audio) {
+        playback.state = 'paused';
+        setSpeechButton(playback.button,'paused');
+        status('语音已生成，点击播放图标开始朗读。');
+        return;
+      }
+      const message = playback.timedOut ? '单段语音生成超过 120 秒，已停止等待，请重试。' : error.name === 'AbortError' ? '已取消语音生成。' : error instanceof TypeError ? '无法连接 Cloudflare 语音转发服务，请检查 Worker 地址、部署状态和网络。' : error instanceof SyntaxError ? '语音接口返回的数据无法识别。' : error.message;
+      resetSpeech();
+      status(message,true);
+    }
+    async function readDoubaoAudio(response) {
+      if (!response.body) throw new Error('浏览器无法读取豆包语音流。');
+      const reader = response.body.getReader();
+      const decoder = new TextDecoder();
+      const parts = [];
+      let buffer = '';
+      const consume = (block) => {
+        const lines = block.split(/\r?\n/).map((line) => line.trim()).filter(Boolean);
+        for (const line of lines) {
+          if (line.startsWith('event:') || line.startsWith(':')) continue;
+          const payload = line.startsWith('data:') ? line.slice(5).trim() : line;
+          if (!payload || payload === '[DONE]') continue;
+          const message = JSON.parse(payload);
+          if (message.code && message.code !== 0) throw new Error(`豆包语音返回：${message.message || `错误码 ${message.code}`}`);
+          if (typeof message.data === 'string' && message.data) {
+            const binary = atob(message.data);
+            const bytes = new Uint8Array(binary.length);
+            for (let i = 0;i < binary.length;i++) bytes[i] = binary.charCodeAt(i);
+            parts.push(bytes);
+          }
+        }
+      };
+      while (true) {
+        const {done,value} = await reader.read();
+        buffer += decoder.decode(value || new Uint8Array(),{stream:!done});
+        const blocks = buffer.split(/\r?\n\r?\n/);
+        buffer = blocks.pop() || '';
+        for (const block of blocks) consume(block);
+        if (done) break;
+      }
+      if (buffer.trim()) consume(buffer);
+      if (!parts.length) throw new Error('豆包语音未返回音频数据。');
+      return URL.createObjectURL(new Blob(parts,{type:'audio/mpeg'}));
+    }
+    async function requestSpeechChunk(playback,content,index) {
+      if (playback.state === 'loading') status(`豆包语音正在生成第 ${index+1}/${playback.chunks.length} 段…`);
+      playback.timedOut = false;
+      clearTimeout(playback.timeout);
+      playback.timeout = setTimeout(() => {playback.timedOut = true;playback.controller.abort();},120000);
+      try {
+        const response = await fetch(speechConfig.proxy,{
+          method:'POST',signal:playback.controller.signal,
+          headers:{'Content-Type':'application/json','X-Api-Key':speechConfig.key,'X-Api-Resource-Id':'seed-tts-2.0'},
+          body:JSON.stringify({
+            user:{uid:'khazix-catalog'},
+            namespace:'BidirectionalTTS',
+            req_params:{
+              text:content,
+              speaker:speechConfig.voice,
+              audio_params:{format:'mp3',sample_rate:24000,speech_rate:0,loudness_rate:0},
+              additions:JSON.stringify({disable_markdown_filter:true,enable_language_detector:true,silence_duration:0,aigc_watermark:false,cache_config:{text_type:1,use_cache:true}}),
+            },
+          }),
+        });
+        if (!response.ok) {
+          let detail = '';
+          try {
+            const result = await response.json();
+            detail = result?.error?.message || result?.message || '';
+          } catch { /* The service may return a non-JSON error page. */ }
+          const errors = {400:'语音请求未被接受，请检查豆包语音合成 2.0 和所选音色是否已开通。',401:'API Key 无效或已过期，请检查语音配置。',403:'当前账户无权调用豆包语音合成 2.0，请检查服务与音色权限。',404:'未找到豆包语音合成 2.0 资源，请在当前 API Key 所属账号中开通服务。',429:'语音额度不足或请求过于频繁，请检查账户并稍后重试。'};
+          const message = errors[response.status] || `豆包语音服务暂时不可用（HTTP ${response.status}）。`;
+          throw new Error(detail ? `${message} 服务返回：${String(detail).slice(0,240)}` : message);
+        }
+        return await readDoubaoAudio(response);
+      } finally {
+        clearTimeout(playback.timeout);
+      }
+    }
+    async function playSpeechChunk(playback,index) {
+      if (speechPlayback !== playback) return;
+      if (index >= playback.chunks.length) {resetSpeech();status('');return;}
+      playback.index = index;
+      if (!playback.urls[index]) {
+        playback.waitingIndex = index;
+        playback.state = 'loading';
+        setSpeechButton(playback.button,'loading');
+        status(`正在准备第 ${index+1}/${playback.chunks.length} 段，已播放内容会继续保留。`);
+        return;
+      }
+      playback.waitingIndex = null;
+      const audio = new Audio();
+      playback.audio = audio;
+      audio.preload = 'auto';
+      audio.src = playback.urls[index];
+      audio.onended = () => {
+        if (speechPlayback !== playback) return;
+        playback.audio = null;
+        if (playback.urls[index]?.startsWith('blob:')) URL.revokeObjectURL(playback.urls[index]);
+        playback.urls[index] = null;
+        playSpeechChunk(playback,index+1);
+      };
+      audio.onerror = () => {if (speechPlayback === playback) {resetSpeech();status('音频加载失败，请稍后重试。',true);}};
+      try {
+        await audio.play();
+        if (speechPlayback !== playback) return;
+        playback.state = 'playing';
+        setSpeechButton(playback.button,'playing');
+        status(playback.chunks.length > 1 ? `正在朗读第 ${index+1}/${playback.chunks.length} 段，后续语音会自动衔接。` : '');
+      } catch (error) {
+        speechError(error,playback);
+      }
+    }
+    async function runSpeechQueue(playback) {
+      try {
+        for (let index = 0;index < playback.chunks.length;index++) {
+          const url = await requestSpeechChunk(playback,playback.chunks[index],index);
+          if (speechPlayback !== playback) {if (url.startsWith('blob:')) URL.revokeObjectURL(url);return;}
+          playback.urls[index] = url;
+          if (index === 0 || playback.waitingIndex === index) await playSpeechChunk(playback,index);
+        }
+      } catch (error) {
+        speechError(error,playback);
+      }
     }
     async function speak(text,button) {
       const current = speechPlayback;
       if (current?.button === button) {
         if (current.state === 'loading') {resetSpeech();status('已取消语音生成。');return;}
-        if (current.state === 'playing') {current.audio.pause();current.state = 'paused';setSpeechButton(button,'paused');return;}
-        if (current.state === 'paused') {
-          try {await current.audio.play();current.state = 'playing';setSpeechButton(button,'playing');status('');}
-          catch {status('浏览器未能播放音频，请再次点击继续朗读。',true);}
+        if (current.state === 'playing') {
+          current.audio?.pause();
+          current.state = 'paused';
+          setSpeechButton(button,'paused');
+          status('已暂停朗读。');
+          return;
+        }
+        if (current.state === 'paused' && current.audio) {
+          try {
+            await current.audio.play();
+            current.state = 'playing';
+            setSpeechButton(button,'playing');
+            status(current.chunks.length > 1 ? `正在朗读第 ${current.index+1}/${current.chunks.length} 段，后续语音会自动衔接。` : '');
+          } catch {status('浏览器未能播放音频，请再次点击继续朗读。',true);}
           return;
         }
       }
       resetSpeech();
-      const content = toSpeechText(text);
-      if (!content) return;
-      if (!speechConfig.key) {status('请先配置火山方舟 ARK API Key，保存后再次点击朗读。');openSpeechSettings();return;}
-      const playback = {button,state:'loading',controller:new AbortController(),audio:null,timedOut:false,timeout:null};
+      const chunks = splitSpeechText(toSpeechText(text));
+      if (!chunks.length) return;
+      if (!speechConfig.key || safeUrl(speechConfig.proxy) === '#') {status('请先在语音设置中填写 API Key 和 Cloudflare Worker 地址。');openSpeechSettings();return;}
+      const playback = {button,chunks,urls:Array(chunks.length),index:0,waitingIndex:null,state:'loading',controller:new AbortController(),audio:null,timedOut:false,timeout:null};
       speechPlayback = playback;
       setSpeechButton(button,'loading');
-      status('Seed Audio 1.5 正在生成语音…');
-      playback.timeout = setTimeout(() => {playback.timedOut = true;playback.controller.abort();},120000);
-      try {
-        const response = await fetch('https://ark.cn-beijing.volces.com/api/v3/contents/generations',{
-          method:'POST',signal:playback.controller.signal,
-          headers:{'Content-Type':'application/json','Authorization':`Bearer ${speechConfig.key}`},
-          body:JSON.stringify({
-            model:'doubao-seed-audio-1-5-261128',
-            content:[{type:'text',text:`一位语气自然、清晰、亲切的成年中文旁白，以中等语速朗读以下内容。不要添加背景音乐、音效、评论或额外内容：\n\n${content}`}],
-            output_format:'mp3',
-            audio_config:{sample_rate:44100,speech_rate:0,loudness_rate:0,pitch_rate:0},
-          }),
-        });
-        if (!response.ok) {
-          const errors = {400:'语音请求未被接受，请确认已开通 Seed Audio 1.5。',401:'ARK API Key 无效或已过期，请检查语音配置。',403:'当前账户无权调用 Seed Audio 1.5，请检查模型权限。',429:'语音额度不足或请求过于频繁，请检查账户并稍后重试。'};
-          throw new Error(errors[response.status] || `火山方舟语音服务暂时不可用（HTTP ${response.status}）。`);
-        }
-        const data = await response.json();
-        const audios = data?.content?.audios;
-        const url = safeUrl(Array.isArray(audios) ? audios[0]?.url : audios?.url);
-        if (url === '#') throw new Error('语音接口未返回可用的音频地址。');
-        if (speechPlayback !== playback) return;
-        const audio = new Audio();
-        playback.audio = audio;
-        audio.preload = 'auto';
-        audio.src = url;
-        audio.onended = () => {if (speechPlayback === playback) resetSpeech();};
-        audio.onerror = () => {if (speechPlayback === playback) {resetSpeech();status('音频加载失败，请稍后重试。',true);}};
-        await audio.play();
-        if (speechPlayback !== playback) return;
-        playback.state = 'playing';
-        setSpeechButton(button,'playing');
-        status('');
-      } catch (error) {
-        if (speechPlayback !== playback) return;
-        if (error.name === 'NotAllowedError' && playback.audio) {
-          playback.state = 'paused';
-          setSpeechButton(button,'paused');
-          status('语音已生成，点击播放图标开始朗读。');
-          return;
-        }
-        const message = playback.timedOut ? '语音生成超过 120 秒，已停止等待，请重试。' : error.name === 'AbortError' ? '已取消语音生成。' : error instanceof TypeError ? '无法连接火山方舟，请检查网络或浏览器跨域访问限制。' : error instanceof SyntaxError ? '语音接口返回的数据无法识别。' : error.message;
-        resetSpeech();
-        status(message,true);
-      } finally {
-        clearTimeout(playback.timeout);
-      }
+      status(chunks.length > 1 ? `已拆分为 ${chunks.length} 段，首段生成后立即播放。` : '豆包语音正在生成语音…');
+      runSpeechQueue(playback);
     }
     $('ai-summary-speak').addEventListener('click',(event) => speak($('ai-output').textContent,event.currentTarget));
     $('speech-global-settings').addEventListener('click',openSpeechSettings);
@@ -409,8 +539,11 @@
     $('speech-settings-form').addEventListener('submit',(event) => {
       event.preventDefault();
       const key = $('speech-key').value.trim();
+      const proxy = $('speech-proxy').value.trim();
       if (!key) return;
-      speechConfig = {key};
+      if (safeUrl(proxy) === '#') {$('speech-settings-status').textContent = '请填写有效的 Cloudflare Worker HTTPS 地址。';return;}
+      resetSpeech();
+      speechConfig = {key,voice:$('speech-voice').value,proxy};
       updateSpeechConfigState();
       try {localStorage.setItem(speechStorageKey,JSON.stringify(speechConfig));}
       catch {$('speech-settings-status').textContent = '浏览器未允许本地存储，本次配置仅在当前页面有效。';return;}
@@ -420,8 +553,10 @@
     });
     $('speech-forget').addEventListener('click',() => {
       resetSpeech();
-      speechConfig = {key:''};
+      speechConfig = {key:'',voice:'zh_female_vv_uranus_bigtts',proxy:''};
       $('speech-key').value = '';
+      $('speech-proxy').value = '';
+      $('speech-voice').value = speechConfig.voice;
       try {localStorage.removeItem(speechStorageKey);} catch { /* Ignore unavailable storage. */ }
       updateSpeechConfigState();
       $('speech-settings-status').textContent = '已清除语音配置。';
