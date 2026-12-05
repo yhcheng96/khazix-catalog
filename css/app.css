@@ -337,6 +337,14 @@ body:has(.ai-dialog[open]) { overflow: hidden; }
 .meta-with-icon { display: inline-flex; align-items: center; gap: 6px; }
 .meta-with-icon .ic, .ai-reading-meta a .ic { width: 13px; height: 13px; }
 .ai-reading-meta a { display: inline-flex; align-items: center; gap: 4px; color: var(--accent); white-space: nowrap; }
+.reading-links { display: inline-flex; align-items: center; gap: 11px; }
+.speech-btn { display: inline-grid; place-items: center; width: 28px; height: 28px; flex: 0 0 auto; padding: 0; border: 1px solid var(--line); border-radius: 8px; background: var(--surface-solid); color: var(--muted); transition: color .2s, border-color .2s, background .2s, transform .2s var(--ease); }
+.speech-btn:hover { border-color: rgba(var(--accent-rgb), .28); background: var(--soft); color: var(--accent); transform: translateY(-1px); }
+.speech-btn .ic { width: 14px; height: 14px; }
+.speech-btn[data-state="playing"], .speech-btn[data-state="paused"] { border-color: rgba(var(--accent-rgb), .2); background: var(--soft); color: var(--accent); }
+.speech-btn[data-state="loading"] .ic { animation: speech-spin 1s linear infinite; }
+@keyframes speech-spin { to { transform: rotate(360deg); } }
+#speech-model { color: var(--muted); cursor: default; }
 #ai-status { margin: 18px 0 7px; color: var(--muted); font-size: 12px; overflow-wrap: anywhere; }
 #ai-status:empty { display: none; }
 #ai-status[data-error="true"] { color: #e15b6a; }
@@ -357,6 +365,8 @@ body:has(.ai-dialog[open]) { overflow: hidden; }
 .chat-avatar { display: grid; place-items: center; width: 25px; height: 25px; flex: 0 0 auto; margin-top: 2px; border-radius: 8px; background: var(--soft); color: var(--accent); }
 .chat-avatar .ic { width: 13px; height: 13px; }
 .chat-message.user .chat-avatar { background: var(--surface-hover); color: var(--muted); font-size: 10px; font-weight: 600; }
+.chat-speak { width: 24px; height: 24px; margin-top: 2px; border-color: transparent; background: transparent; opacity: .62; }
+.chat-message:hover .chat-speak, .chat-speak:focus-visible, .chat-speak[data-state="playing"], .chat-speak[data-state="paused"], .chat-speak[data-state="loading"] { opacity: 1; }
 .chat-body { min-width: 0; max-width: calc(100% - 34px); color: var(--ink); font-size: 13px; line-height: 1.85; white-space: pre-wrap; overflow-wrap: anywhere; }
 .chat-message.user .chat-body { max-width: 82%; padding: 8px 12px; border: 1px solid rgba(var(--accent-rgb), .1); border-radius: 13px 5px 13px 13px; background: var(--soft); color: var(--accent); }
 .chat-message.assistant .chat-body { padding-top: 1px; white-space: normal; }

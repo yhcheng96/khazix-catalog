@@ -202,6 +202,12 @@
     const cache = new Map();
     let selected, selectedArticle = null, pending = null, resumeAfterSettings = false;
     let chatMessages = [], followNearBottom = true;
+    const speechStorageKey = 'khazix-catalog.seed-audio-settings.v1';
+    let speechConfig = {key:''}, speechPlayback = null;
+    try {
+      const saved = JSON.parse(localStorage.getItem(speechStorageKey));
+      if (saved && typeof saved.key === 'string') speechConfig.key = saved.key.trim();
+    } catch { /* Speech settings can still be used in memory. */ }
     const settingsDialog = $('ai-settings-dialog');
     const storageKey = 'khazix-catalog.openai-settings.v1';
     const defaultModel = 'gpt-6.2-sol';
@@ -256,7 +262,7 @@
         status('浏览器未允许保存配置，本次页面内仍可供所有文章使用。');
         if (!dialog.open) {settingsDialog.showModal();$('ai-settings-status').textContent = '浏览器未允许保存配置，本次页面内仍可供所有文章使用。';}
       }
-      if (modelChanged) {$('ai-output').replaceChildren();$('ai-generate').textContent = '生成总结';resetFollowup();selectedArticle = null;}
+      if (modelChanged) {$('ai-output').replaceChildren();$('ai-generate').textContent = '生成总结';resetFollowup();$('ai-summary-speak').hidden = true;selectedArticle = null;}
       if (resumeAfterSettings && dialog.open) generate();
     });
     $('ai-forget').addEventListener('click',() => {
@@ -268,6 +274,7 @@
       fillModel(config.model);
       cache.clear();
       resetFollowup();
+      $('ai-summary-speak').hidden = true;
       selectedArticle = null;
       updateConfigState();
       $('ai-settings-status').textContent = removed ? '已清除本浏览器保存的配置，所有文章均已停止使用该密钥。' : '已清除本页配置；浏览器存储不可用，请通过浏览器设置清除本站数据。';
@@ -277,10 +284,154 @@
       $('ai-status').textContent = message;
       $('ai-status').dataset.error = String(error);
     }
+    function updateSpeechConfigState() {
+      $('speech-config-state').textContent = speechConfig.key ? ' · 已配置' : ' · 未配置';
+      $('speech-global-settings').classList.toggle('is-configured',Boolean(speechConfig.key));
+      $('speech-global-settings').setAttribute('aria-label',speechConfig.key ? '语音朗读设置（已配置）' : '语音朗读设置（未配置）');
+      $('speech-global-settings').disabled = false;
+    }
+    function setSpeechButton(button,state = 'idle') {
+      if (!button) return;
+      const icons = {idle:'i-volume',loading:'i-loading',playing:'i-pause',paused:'i-play'};
+      const labels = {idle:button.dataset.label || '朗读',loading:'取消语音生成',playing:'暂停朗读',paused:'继续朗读'};
+      button.dataset.state = state;
+      button.innerHTML = icon(icons[state]);
+      button.setAttribute('aria-label',labels[state]);
+      button.title = labels[state];
+      button.setAttribute('aria-pressed',String(state === 'playing'));
+    }
+    function resetSpeech() {
+      const playback = speechPlayback;
+      speechPlayback = null;
+      if (!playback) return;
+      clearTimeout(playback.timeout);
+      playback.controller?.abort();
+      setSpeechButton(playback.button);
+      if (playback.audio) {
+        playback.audio.onended = null;
+        playback.audio.onerror = null;
+        playback.audio.pause();
+        playback.audio.removeAttribute('src');
+        playback.audio.load();
+      }
+    }
+    function openSpeechSettings() {
+      $('speech-key').value = speechConfig.key;
+      $('speech-settings-status').textContent = '';
+      $('speech-settings-dialog').showModal();
+    }
+    function toSpeechText(markdown) {
+      const text = String(markdown || '')
+        .replace(/```(?:[\w-]+)?\n?([\s\S]*?)```/g,'$1')
+        .replace(/!\[([^\]]*)\]\([^)]+\)/g,'$1')
+        .replace(/\[([^\]]+)\]\([^)]+\)/g,'$1')
+        .replace(/<[^>]*>/g,'')
+        .replace(/^\s{0,3}#{1,6}\s+/gm,'')
+        .replace(/^\s*>\s?/gm,'')
+        .replace(/^\s*(?:[-+*]|\d+[.)])\s+/gm,'')
+        .replace(/^\s*\|?[\s:|\-]+\|?$/gm,'')
+        .replace(/[*_~`]/g,'')
+        .replace(/^\s*\|\s*|\s*\|\s*$/gm,'')
+        .replace(/\s*\|\s*/g,'，')
+        .replace(/\n{3,}/g,'\n\n')
+        .trim();
+      return Array.from(text).slice(0,9500).join('');
+    }
+    async function speak(text,button) {
+      const current = speechPlayback;
+      if (current?.button === button) {
+        if (current.state === 'loading') {resetSpeech();status('已取消语音生成。');return;}
+        if (current.state === 'playing') {current.audio.pause();current.state = 'paused';setSpeechButton(button,'paused');return;}
+        if (current.state === 'paused') {
+          try {await current.audio.play();current.state = 'playing';setSpeechButton(button,'playing');status('');}
+          catch {status('浏览器未能播放音频，请再次点击继续朗读。',true);}
+          return;
+        }
+      }
+      resetSpeech();
+      const content = toSpeechText(text);
+      if (!content) return;
+      if (!speechConfig.key) {status('请先配置火山方舟 ARK API Key，保存后再次点击朗读。');openSpeechSettings();return;}
+      const playback = {button,state:'loading',controller:new AbortController(),audio:null,timedOut:false,timeout:null};
+      speechPlayback = playback;
+      setSpeechButton(button,'loading');
+      status('Seed Audio 1.5 正在生成语音…');
+      playback.timeout = setTimeout(() => {playback.timedOut = true;playback.controller.abort();},120000);
+      try {
+        const response = await fetch('https://ark.cn-beijing.volces.com/api/v3/contents/generations',{
+          method:'POST',signal:playback.controller.signal,
+          headers:{'Content-Type':'application/json','Authorization':`Bearer ${speechConfig.key}`},
+          body:JSON.stringify({
+            model:'doubao-seed-audio-1-5-261128',
+            content:[{type:'text',text:`一位语气自然、清晰、亲切的成年中文旁白，以中等语速朗读以下内容。不要添加背景音乐、音效、评论或额外内容：\n\n${content}`}],
+            output_format:'mp3',
+            audio_config:{sample_rate:44100,speech_rate:0,loudness_rate:0,pitch_rate:0},
+          }),
+        });
+        if (!response.ok) {
+          const errors = {400:'语音请求未被接受，请确认已开通 Seed Audio 1.5。',401:'ARK API Key 无效或已过期，请检查语音配置。',403:'当前账户无权调用 Seed Audio 1.5，请检查模型权限。',429:'语音额度不足或请求过于频繁，请检查账户并稍后重试。'};
+          throw new Error(errors[response.status] || `火山方舟语音服务暂时不可用（HTTP ${response.status}）。`);
+        }
+        const data = await response.json();
+        const audios = data?.content?.audios;
+        const url = safeUrl(Array.isArray(audios) ? audios[0]?.url : audios?.url);
+        if (url === '#') throw new Error('语音接口未返回可用的音频地址。');
+        if (speechPlayback !== playback) return;
+        const audio = new Audio();
+        playback.audio = audio;
+        audio.preload = 'auto';
+        audio.src = url;
+        audio.onended = () => {if (speechPlayback === playback) resetSpeech();};
+        audio.onerror = () => {if (speechPlayback === playback) {resetSpeech();status('音频加载失败，请稍后重试。',true);}};
+        await audio.play();
+        if (speechPlayback !== playback) return;
+        playback.state = 'playing';
+        setSpeechButton(button,'playing');
+        status('');
+      } catch (error) {
+        if (speechPlayback !== playback) return;
+        if (error.name === 'NotAllowedError' && playback.audio) {
+          playback.state = 'paused';
+          setSpeechButton(button,'paused');
+          status('语音已生成，点击播放图标开始朗读。');
+          return;
+        }
+        const message = playback.timedOut ? '语音生成超过 120 秒，已停止等待，请重试。' : error.name === 'AbortError' ? '已取消语音生成。' : error instanceof TypeError ? '无法连接火山方舟，请检查网络或浏览器跨域访问限制。' : error instanceof SyntaxError ? '语音接口返回的数据无法识别。' : error.message;
+        resetSpeech();
+        status(message,true);
+      } finally {
+        clearTimeout(playback.timeout);
+      }
+    }
+    $('ai-summary-speak').addEventListener('click',(event) => speak($('ai-output').textContent,event.currentTarget));
+    $('speech-global-settings').addEventListener('click',openSpeechSettings);
+    $('speech-settings-close').addEventListener('click',() => $('speech-settings-dialog').close());
+    $('speech-settings-form').addEventListener('submit',(event) => {
+      event.preventDefault();
+      const key = $('speech-key').value.trim();
+      if (!key) return;
+      speechConfig = {key};
+      updateSpeechConfigState();
+      try {localStorage.setItem(speechStorageKey,JSON.stringify(speechConfig));}
+      catch {$('speech-settings-status').textContent = '浏览器未允许本地存储，本次配置仅在当前页面有效。';return;}
+      updateSpeechConfigState();
+      $('speech-settings-dialog').close();
+      status('语音设置已保存，点击朗读图标即可播放。');
+    });
+    $('speech-forget').addEventListener('click',() => {
+      resetSpeech();
+      speechConfig = {key:''};
+      $('speech-key').value = '';
+      try {localStorage.removeItem(speechStorageKey);} catch { /* Ignore unavailable storage. */ }
+      updateSpeechConfigState();
+      $('speech-settings-status').textContent = '已清除语音配置。';
+    });
+    updateSpeechConfigState();
     function updateFollowupSend() {
       $('ai-followup-send').disabled = Boolean(pending) || !$('ai-followup-input').value.trim();
     }
     function resetFollowup() {
+      resetSpeech();
       chatMessages = [];
       $('ai-chat-messages').replaceChildren();
       $('ai-followup').hidden = true;
@@ -304,7 +455,15 @@
       avatar.innerHTML = role === 'assistant' ? icon('i-sparkles') : '你';
       const body = document.createElement('div');
       body.className = role === 'assistant' ? 'chat-body markdown-body' : 'chat-body';
-      message.append(avatar,body);
+      const speechButton = document.createElement('button');
+      speechButton.type = 'button';
+      speechButton.className = 'speech-btn chat-speak';
+      speechButton.dataset.label = role === 'assistant' ? '朗读回答' : '朗读问题';
+      speechButton.hidden = role === 'assistant';
+      speechButton.speechText = () => body.textContent;
+      setSpeechButton(speechButton);
+      speechButton.addEventListener('click',() => speak(speechButton.speechText(),speechButton));
+      message.append(avatar,body,speechButton);
       $('ai-chat-messages').append(message);
       return body;
     }
@@ -360,6 +519,7 @@
       $('ai-source-note').textContent = saved.sourceNote;
       $('ai-timing').textContent = saved.timing;
       $('ai-generate').textContent = '重新生成';
+      $('ai-summary-speak').hidden = false;
       $('ai-followup').hidden = false;
       updateFollowupSend();
     }
@@ -368,6 +528,7 @@
       pending.renderer.flush();
       pending.renderer.stop();
       pending.controller.abort();
+      if (pending.kind === 'followup' && pending.text?.trim()) pending.speechButton.hidden = false;
       pending = null;
       busy(false);
       status(message);
@@ -383,6 +544,7 @@
       }
       const item = selected;
       resetFollowup();
+      $('ai-summary-speak').hidden = true;
       selectedArticle = null;
       const started = performance.now();
       const request = {kind:'summary',controller:new AbortController(),timedOut:false,renderer:createAiRenderer($('ai-output'))};
@@ -462,6 +624,7 @@
     }
     async function askFollowup(question) {
       if (!selected || pending || !question.trim()) return;
+      resetSpeech();
       const item = selected;
       const query = question.trim();
       const input = $('ai-followup-input');
@@ -472,6 +635,8 @@
       input.style.height = '';
       const answer = appendChatMessage('assistant');
       const request = {kind:'followup',controller:new AbortController(),timedOut:false,renderer:createMarkdownRenderer(answer),text:''};
+      request.speechButton = answer.parentElement.querySelector('.chat-speak');
+      request.speechButton.speechText = () => request.text;
       pending = request;
       followNearBottom = true;
       scrollConversation(true);
@@ -522,6 +687,7 @@
         if (pending !== request) return;
         request.renderer.flush();
         request.renderer.stop();
+        request.speechButton.hidden = false;
         chatMessages.push({role:'assistant',content:text});
         const sources = (completedResponse?.output || []).flatMap((output) => {
           const actionSources = output.type === 'web_search_call' ? output.action?.sources || [] : [];
@@ -534,7 +700,7 @@
       } catch (error) {
         if (pending !== request) return;
         request.renderer.flush();
-        if (request.text.trim()) chatMessages.push({role:'assistant',content:request.text});
+        if (request.text.trim()) {chatMessages.push({role:'assistant',content:request.text});request.speechButton.hidden = false;}
         else answer.closest('.chat-message')?.remove();
         status(request.timedOut ? '90 秒未收到新内容，已停止等待，请重试。' : error.name === 'AbortError' ? '已停止回答。' : error instanceof TypeError ? '无法连接服务，请检查网络及浏览器的跨域访问限制。' : error.message,true);
       } finally {
@@ -563,8 +729,8 @@
     $('ai-generate').addEventListener('click',() => generate(true));
     $('ai-cancel').addEventListener('click',() => cancel('已停止，已保留收到的内容。'));
     $('ai-close').addEventListener('click',() => dialog.close());
-    dialog.addEventListener('close',() => cancel('已停止生成。'));
-    dialog.addEventListener('cancel',() => cancel('已停止生成。'));
+    dialog.addEventListener('close',() => {cancel('已停止生成。');resetSpeech();});
+    dialog.addEventListener('cancel',() => {cancel('已停止生成。');resetSpeech();});
     return (id) => {
       const item = byId.get(id);
       if (!item) return;
@@ -572,6 +738,7 @@
       selected = item;
       selectedArticle = null;
       resetFollowup();
+      $('ai-summary-speak').hidden = true;
       $('ai-article-title').textContent = item.title;
       $('ai-original-link').href = safeUrl(item.article_url || item.url);
       $('ai-output').replaceChildren();

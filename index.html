@@ -8,7 +8,7 @@
   <meta name="description" content="按主题与体裁，探索卡兹克的 AI 测评、工具分享与工作方法。">
   <title>卡兹克 · 内容目录</title>
   <script>try{var t=localStorage.getItem('khazix-catalog.theme');if(t==='dark'||t==='light')document.documentElement.dataset.theme=t;}catch(e){}</script>
-  <link rel="stylesheet" href="css/app.css?v=20261205-chat-markdown1">
+  <link rel="stylesheet" href="css/app.css?v=20261205-seed-audio1">
 </head>
 <body>
   <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -32,6 +32,10 @@
     <symbol id="i-sort" viewBox="0 0 24 24"><path d="M7 4v16M3 16l4 4 4-4M17 20V4M13 8l4-4 4 4"/></symbol>
     <symbol id="i-scope" viewBox="0 0 24 24"><path d="M4 6h16M4 12h10M4 18h6"/></symbol>
     <symbol id="i-gear" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.6 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.6-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></symbol>
+    <symbol id="i-volume" viewBox="0 0 24 24"><path d="M11 5 6.5 9H3v6h3.5l4.5 4zM15 9a4 4 0 0 1 0 6M18 6a8 8 0 0 1 0 12"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="m8 5 11 7-11 7z"/></symbol>
+    <symbol id="i-pause" viewBox="0 0 24 24"><path d="M9 5v14M15 5v14"/></symbol>
+    <symbol id="i-loading" viewBox="0 0 24 24"><path d="M21 12a9 9 0 1 1-6.2-8.56"/></symbol>
     <symbol id="i-stop" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2.5"/></symbol>
     <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M3 12a9 9 0 0 1 15.5-6.3L21 8M21 3v5h-5M21 12a9 9 0 0 1-15.5 6.3L3 16M3 21v-5h5"/></symbol>
     <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></symbol>
@@ -70,6 +74,9 @@
       <div class="header-actions">
         <button type="button" id="ai-global-settings" class="icon-btn has-dot" data-tip="AI 设置" aria-label="AI 设置" disabled>
           <svg class="ic"><use href="#i-sparkles"/></svg><span id="ai-config-state" class="sr-only"> · 未配置</span>
+        </button>
+        <button type="button" id="speech-global-settings" class="icon-btn has-dot" data-tip="语音朗读设置" aria-label="语音朗读设置" disabled>
+          <svg class="ic"><use href="#i-volume"/></svg><span id="speech-config-state" class="sr-only"> · 未配置</span>
         </button>
         <button type="button" id="theme-toggle" class="icon-btn theme-btn" data-tip="切换外观" aria-label="切换浅色 / 深色外观">
           <svg class="ic sun"><use href="#i-sun"/></svg><svg class="ic moon"><use href="#i-moon"/></svg>
@@ -169,7 +176,7 @@
     <h3 id="ai-article-title"></h3>
     <div class="ai-reading-meta">
       <span class="meta-with-icon"><svg class="ic"><use href="#i-book"/></svg><span id="ai-source-note">将读取已抓取的原文</span></span>
-      <a id="ai-original-link" target="_blank" rel="noopener noreferrer">阅读原文<svg class="ic"><use href="#i-arrow-out"/></svg></a>
+      <div class="reading-links"><button type="button" id="ai-summary-speak" class="speech-btn" data-label="朗读总结" aria-label="朗读总结" hidden><svg class="ic"><use href="#i-volume"/></svg></button><a id="ai-original-link" target="_blank" rel="noopener noreferrer">阅读原文<svg class="ic"><use href="#i-arrow-out"/></svg></a></div>
     </div>
     <p id="ai-status" role="status" aria-live="polite"></p>
     <p id="ai-timing" class="ai-hint"></p>
@@ -227,7 +234,28 @@
       <p id="ai-settings-status" role="status" aria-live="polite"></p>
     </form>
   </dialog>
+  <dialog class="ai-dialog ai-config-dialog" id="speech-settings-dialog" aria-labelledby="speech-settings-heading">
+    <div class="ai-dialog-header">
+      <div><p class="eyebrow small">字节跳动 · 火山方舟</p><h2 id="speech-settings-heading">语音朗读设置</h2></div>
+      <button type="button" id="speech-settings-close" class="icon-btn ai-close" aria-label="关闭语音朗读设置"><svg class="ic"><use href="#i-x"/></svg></button>
+    </div>
+    <form id="speech-settings-form">
+      <div class="ai-settings">
+        <label for="speech-key"><svg class="ic"><use href="#i-key"/></svg>ARK API Key</label>
+        <input id="speech-key" type="password" autocomplete="off" spellcheck="false" placeholder="输入火山方舟 API Key" required>
+        <label for="speech-model"><svg class="ic"><use href="#i-volume"/></svg>语音模型</label>
+        <input id="speech-model" type="text" value="Seed Audio 1.5" readonly aria-describedby="speech-model-help">
+        <p class="ai-hint" id="speech-model-help">使用 doubao-seed-audio-1-5-261128，仅在你点击朗读图标后生成并播放语音。</p>
+      </div>
+      <p class="ai-hint privacy"><svg class="ic"><use href="#i-info"/></svg><span>密钥仅保存在本机浏览器。请求直接发送至火山方舟，费用由密钥所属账户承担。你需要先在火山方舟开通 Seed Audio 1.5。</span></p>
+      <div class="ai-actions">
+        <button type="button" id="speech-forget" class="btn-ghost danger"><svg class="ic"><use href="#i-trash"/></svg>清除配置</button>
+        <button type="submit" class="btn-primary ai-primary" id="speech-save-settings">保存设置</button>
+      </div>
+      <p id="speech-settings-status" role="status" aria-live="polite"></p>
+    </form>
+  </dialog>
   <noscript><p class="error">请启用 JavaScript 以加载和筛选目录。</p></noscript>
-  <script src="js/app.js?v=20261205-chat-markdown1"></script>
+  <script src="js/app.js?v=20261205-seed-audio1"></script>
 </body>
 </html>
