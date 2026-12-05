@@ -349,15 +349,37 @@ body:has(.ai-dialog[open]) { overflow: hidden; }
 #ai-output[aria-busy="true"] { position: relative; }
 #ai-output[aria-busy="true"]::after { content: ""; display: inline-block; width: 7px; height: 16px; margin-left: 3px; vertical-align: -3px; border-radius: 2px; background: var(--accent); animation: blink .8s infinite; }
 @keyframes blink { 50% { opacity: .15; } }
-.ai-chat-messages { display: grid; gap: 15px; margin: 16px 2px 5px; }
+.ai-chat-messages { display: grid; gap: 18px; margin: 16px 0 5px; padding: 17px; border: 1px solid var(--line); border-radius: 14px; background: var(--surface-solid); }
 .ai-chat-messages:empty { display: none; }
 .chat-message { display: flex; align-items: flex-start; gap: 9px; animation: filter-in .3s var(--ease); }
+.chat-message.user { flex-direction: row-reverse; padding-left: 48px; }
+.chat-message.assistant { padding-right: 10px; }
 .chat-avatar { display: grid; place-items: center; width: 25px; height: 25px; flex: 0 0 auto; margin-top: 2px; border-radius: 8px; background: var(--soft); color: var(--accent); }
 .chat-avatar .ic { width: 13px; height: 13px; }
 .chat-message.user .chat-avatar { background: var(--surface-hover); color: var(--muted); font-size: 10px; font-weight: 600; }
 .chat-body { min-width: 0; max-width: calc(100% - 34px); color: var(--ink); font-size: 13px; line-height: 1.85; white-space: pre-wrap; overflow-wrap: anywhere; }
-.chat-message.user .chat-body { padding: 8px 12px; border: 1px solid rgba(var(--accent-rgb), .1); border-radius: 5px 13px 13px 13px; background: var(--soft); color: var(--accent); }
-.chat-message.assistant .chat-body { padding-top: 1px; }
+.chat-message.user .chat-body { max-width: 82%; padding: 8px 12px; border: 1px solid rgba(var(--accent-rgb), .1); border-radius: 13px 5px 13px 13px; background: var(--soft); color: var(--accent); }
+.chat-message.assistant .chat-body { padding-top: 1px; white-space: normal; }
+.markdown-body > :first-child { margin-top: 0; }
+.markdown-body > :last-child { margin-bottom: 0; }
+.markdown-body p { margin: 0 0 12px; }
+.markdown-body p + p { margin-top: 12px; }
+.markdown-body h4 { margin: 20px 0 9px; font-size: 14px; line-height: 1.55; font-weight: 650; }
+.markdown-body ul, .markdown-body ol { margin: 8px 0 14px; padding-left: 22px; }
+.markdown-body li { margin: 5px 0; padding-left: 2px; }
+.markdown-body li::marker { color: var(--accent); }
+.markdown-body strong { color: var(--ink); font-weight: 650; }
+.markdown-body a { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
+.markdown-body code { padding: 2px 5px; border: 1px solid var(--line); border-radius: 5px; background: var(--surface-hover); color: var(--accent); font: 11px/1.5 ui-monospace, SFMono-Regular, Menlo, monospace; }
+.markdown-body pre { max-width: 100%; margin: 12px 0; padding: 13px; overflow-x: auto; border: 1px solid var(--line); border-radius: 10px; background: var(--bg); }
+.markdown-body pre code { padding: 0; border: 0; background: transparent; color: var(--ink); white-space: pre; }
+.markdown-body blockquote { margin: 12px 0; padding: 7px 12px; border-left: 2px solid var(--accent); background: var(--soft); color: var(--muted); }
+.markdown-body hr { margin: 18px 0; border: 0; border-top: 1px solid var(--line); }
+.md-table-wrap { max-width: 100%; margin: 12px 0 16px; overflow-x: auto; border: 1px solid var(--line); border-radius: 10px; }
+.markdown-body table { width: 100%; border-collapse: collapse; font-size: 12px; white-space: nowrap; }
+.markdown-body th, .markdown-body td { padding: 8px 11px; border-bottom: 1px solid var(--line); text-align: left; }
+.markdown-body th { background: var(--surface-hover); color: var(--muted); font-weight: 600; }
+.markdown-body tr:last-child td { border-bottom: 0; }
 .chat-sources { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; margin-top: 10px; white-space: normal; }
 .chat-sources > span { display: inline-flex; align-items: center; gap: 4px; color: var(--faint); font-size: 10px; }
 .chat-sources > span .ic { width: 12px; height: 12px; }
