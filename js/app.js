@@ -324,6 +324,7 @@
       $('ai-article-title').textContent = item.title;
       $('ai-original-link').href = safeUrl(item.article_url || item.url);
       $('ai-output').replaceChildren();
+      $('ai-output').scrollTop = 0;
       $('ai-timing').textContent = '';
       $('ai-generate').textContent = '生成总结';
       sourceNote();

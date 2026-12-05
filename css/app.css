@@ -340,7 +340,10 @@ body:has(.ai-dialog[open]) { overflow: hidden; }
 #ai-status { margin: 18px 0 7px; color: var(--muted); font-size: 12px; overflow-wrap: anywhere; }
 #ai-status:empty { display: none; }
 #ai-status[data-error="true"] { color: #e15b6a; }
-#ai-output { color: var(--ink); font-size: 14px; line-height: 1.95; white-space: pre-wrap; overflow-wrap: anywhere; }
+#ai-dialog[open] { display: flex; flex-direction: column; height: min(760px, calc(100dvh - 48px)); overflow: hidden; }
+#ai-dialog > * { flex-shrink: 0; }
+#ai-output { flex: 1 1 auto; min-height: 0; overflow-y: auto; overscroll-behavior: contain; scrollbar-width: thin; scrollbar-color: var(--line-strong) transparent; color: var(--ink); font-size: 14px; line-height: 1.95; white-space: pre-wrap; overflow-wrap: anywhere; }
+#ai-dialog > #ai-output { flex-shrink: 1; }
 #ai-output:not(:empty) { margin: 22px 0; padding: 20px; border: 1px solid var(--line); border-radius: 14px; background: var(--bg); }
 #ai-output[aria-busy="true"] { position: relative; }
 #ai-output[aria-busy="true"]::after { content: ""; display: inline-block; width: 7px; height: 16px; margin-left: 3px; vertical-align: -3px; border-radius: 2px; background: var(--accent); animation: blink .8s infinite; }
