@@ -404,12 +404,34 @@ select {
   text-underline-offset:4px;
 }
 .sum {
+  display:-webkit-box;
+  -webkit-box-orient:vertical;
+  -webkit-line-clamp:3;
+  overflow:hidden;
   font-size:13px;
   color:var(--muted);
   line-height:1.85;
   margin:0 0 15px;
   overflow-wrap:anywhere;
   white-space:pre-line;
+}
+.sum.is-expanded {
+  display:block;
+  -webkit-line-clamp:unset;
+}
+.summary-toggle {
+  display:block;
+  min-height:44px;
+  margin:-12px 0 8px;
+  padding:8px 0;
+  border:0;
+  background:transparent;
+  color:var(--accent);
+  font-size:12px;
+}
+.summary-toggle:hover {
+  text-decoration:underline;
+  text-underline-offset:4px;
 }
 .card-bottom {
   display:flex;
@@ -676,7 +698,25 @@ footer {
   .card h3 {
     font-size:17px;
   }
-  .card-bottom {
+  .sum.is-expanded {
+  display:block;
+  -webkit-line-clamp:unset;
+}
+.summary-toggle {
+  display:block;
+  min-height:44px;
+  margin:-12px 0 8px;
+  padding:8px 0;
+  border:0;
+  background:transparent;
+  color:var(--accent);
+  font-size:12px;
+}
+.summary-toggle:hover {
+  text-decoration:underline;
+  text-underline-offset:4px;
+}
+.card-bottom {
     gap:4px;
   }
   .links {

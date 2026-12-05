@@ -71,10 +71,22 @@
       return `<article class="card" data-form="${escapeHtml(it.form)}" data-id="${escapeHtml(it.id)}">
         <div class="card-top"><span class="form-label">${escapeHtml(formName[it.form] || it.form)}</span><time class="date">${escapeHtml(it.created_at_shanghai)}</time><span class="likes">${escapeHtml(it.likes ?? 0)} 赞</span></div>
         <h3><a href="${escapeHtml(mainUrl)}" ${external}>${escapeHtml(it.title)}</a></h3>
-        ${it.summary && it.summary !== it.title ? `<p class="sum">${escapeHtml(it.summary)}</p>` : ''}
+        ${it.summary && it.summary !== it.title ? `<p class="sum" id="summary-${escapeHtml(it.id)}">${escapeHtml(it.summary)}</p><button type="button" class="summary-toggle" aria-expanded="false" aria-controls="summary-${escapeHtml(it.id)}" hidden>展开摘要</button>` : ''}
         <div class="card-bottom"><div class="tags"><span class="tag">${escapeHtml(topicName[it.topic] || it.topic)}</span>${it.topic_secondary ? `<span class="tag">次要：${escapeHtml(topicName[it.topic_secondary] || it.topic_secondary)}</span>` : ''}</div>
         <div class="links"><a href="${escapeHtml(safeUrl(it.url))}" ${external}>查看原帖 <span aria-hidden="true">↗</span></a>${it.article_url ? `<a href="${escapeHtml(safeUrl(it.article_url))}" ${external}>阅读文章 <span aria-hidden="true">↗</span></a>` : ''}</div></div></article>`;
     }
+    function updateSummaryToggles() {
+      $('list').querySelectorAll('.sum').forEach((summary) => {
+        const button = summary.nextElementSibling;
+        button.hidden = !summary.classList.contains('is-expanded') && summary.scrollHeight <= summary.clientHeight + 1;
+      });
+    }
+    let summaryFrame;
+    function scheduleSummaryUpdate() {
+      cancelAnimationFrame(summaryFrame);
+      summaryFrame = requestAnimationFrame(updateSummaryToggles);
+    }
+    window.addEventListener('resize',scheduleSummaryUpdate);
     function render(mode = 'replace') {
       const filtered = sortItems(applyFilters(items,state.q,state.form,state.topic),state.sort);
       const pages = Math.max(1,Math.ceil(filtered.length/PAGE_SIZE));
@@ -89,6 +101,7 @@
       $('active-filters').hidden = !active;
       $('filter-description').textContent = [state.q.trim() ? `搜索“${state.q.trim()}”` : '',formName[state.form],topicName[state.topic]].filter(Boolean).join(' / ');
       $('list').innerHTML = filtered.length ? filtered.slice(start,start+PAGE_SIZE).map(card).join('') : '<div class="empty"><h3>暂时没有找到相关内容</h3><p>试试更短的关键词，或清空筛选重新探索。</p><button type="button" data-reset>查看全部内容</button></div>';
+      scheduleSummaryUpdate();
       $('list').setAttribute('aria-busy','false');
       $('pagination').hidden = pages <= 1;
       $('prev').disabled = state.page === 1; $('next').disabled = state.page === pages;
@@ -115,7 +128,16 @@
     q.addEventListener('input',() => { if (!composing) {clearTimeout(timer); timer = setTimeout(() => change({},'replace'),180);} });
     sort.addEventListener('change',() => change({sort:sort.value}));
     $('reset').addEventListener('click',reset);
-    $('list').addEventListener('click',(event) => {if (event.target.closest('[data-reset]')) reset();});
+    $('list').addEventListener('click',(event) => {
+      if (event.target.closest('[data-reset]')) reset();
+      const button = event.target.closest('.summary-toggle');
+      if (!button) return;
+      const expanded = button.getAttribute('aria-expanded') !== 'true';
+      $(button.getAttribute('aria-controls')).classList.toggle('is-expanded',expanded);
+      button.setAttribute('aria-expanded',String(expanded));
+      button.textContent = expanded ? '收起摘要' : '展开摘要';
+      if (!expanded && button.getBoundingClientRect().top < 0) button.scrollIntoView({block:'nearest'});
+    });
     for (const [id,delta] of [['prev',-1],['next',1]]) $(id).addEventListener('click',() => {
       clearTimeout(timer);
       if (q.value !== state.q) change({},'push');
