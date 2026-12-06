@@ -26,6 +26,14 @@ python3 -m http.server 4173
 
 前端会直接读取 `data/catalog.json` 里的统计、定义和条目。更新数据后刷新页面即可，不必改 HTML。
 
+## 网站图标
+
+- `icons/brand.svg`：紫蓝渐变星形原稿，同时用于浏览器图标。
+- `icons/favicon-32.png`：32 × 32 浏览器备用图标。
+- `icons/apple-touch-icon.png`：180 × 180、不透明的正方形 PNG，用于 iPhone「添加到主屏幕」。圆角由系统处理。
+
+更换图案时更新这些文件，并同步更新 `index.html` 对应图标链接的版本参数。已添加的 iPhone 主屏幕图标可能保留旧缓存；发布后在 Safari 重新打开网站，再添加到主屏幕。
+
 ## 用 Codex 接着改
 
 把本仓库拉到本地后，在项目根目录打开 Codex，并让它先读 `AGENTS.md`。它应只改前端，不改 `data/`。

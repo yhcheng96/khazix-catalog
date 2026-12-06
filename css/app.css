@@ -84,6 +84,11 @@ button:focus-visible, a:focus-visible, summary:focus-visible, select:focus-visib
   outline: 2px solid var(--accent);
   outline-offset: 3px;
 }
+/* Keep keyboard focus rings, including on touch devices with a keyboard.
+   Text fields retain their own focus feedback while typing. */
+:root[data-input-modality="pointer"] :is(button, a, summary, select, [tabindex]):focus:not(input, textarea, [contenteditable]) {
+  outline: none;
+}
 button:disabled { opacity: .35; cursor: not-allowed; transform: none !important; }
 [hidden] { display: none !important; }
 ::selection { background: rgba(var(--accent-rgb), .22); }

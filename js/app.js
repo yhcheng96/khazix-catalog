@@ -1,5 +1,15 @@
 (() => {
   'use strict';
+  // Safari can mark programmatic focus (pagination/dialogs) as focus-visible
+  // after a tap. Track input modality without blurring accessible focus targets.
+  document.addEventListener('pointerdown',() => {
+    document.documentElement.dataset.inputModality = 'pointer';
+  },{capture:true,passive:true});
+  document.addEventListener('keydown',(event) => {
+    if (!event.metaKey && !event.ctrlKey && !event.altKey) {
+      document.documentElement.dataset.inputModality = 'keyboard';
+    }
+  },true);
   const $ = (id) => document.getElementById(id);
   const PAGE_SIZE = 20;
   const escapeHtml = (value) => String(value ?? '').replace(/[&<>"']/g, (c) => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
