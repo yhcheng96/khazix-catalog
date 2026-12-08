@@ -1,10 +1,10 @@
 {
   "source": "@Khazix0918",
   "timezone": "Asia/Shanghai",
-  "checked_at": "2026-12-07 12:34",
-  "newest_post_id": "2129766608050815467",
+  "checked_at": "2026-12-08 10:38",
+  "newest_post_id": "2130126462825243134",
   "oldest_post_id": "2010583610324140081",
-  "coverage_note": "覆盖公开接口可见的 @Khazix0918 非转发帖，时间范围 2026-01-12 13:24 至 2026-12-07 10:35（Asia/Shanghai）。共入库 898 条（已合并 78 条同一帖的编辑快照；原始抓取 911 条，此后按例行监控新增 61 条）。账号公开 tweet_count 约 981；对 2026-01-12 之前、以及转发（is:retweet）的搜索与时间线查询均返回空，差额可能来自转发、已删除帖或接口不可见的更早内容，不编造未拉到的帖。2026-01-12 至 2026-11-18 期间按月分页已翻到没有 next_token；用户时间线交叉核对补上了少量搜索遗漏。X Article 均已回填标题、preview 与 article id。2026-11-19 起按例行监控追加新帖。",
+  "coverage_note": "覆盖公开接口可见的 @Khazix0918 非转发帖，时间范围 2026-01-12 13:24 至 2026-12-08 10:24（Asia/Shanghai）。共入库 899 条（已合并 78 条同一帖的编辑快照；原始抓取 911 条，此后按例行监控新增 62 条）。账号公开 tweet_count 约 981；对 2026-01-12 之前、以及转发（is:retweet）的搜索与时间线查询均返回空，差额可能来自转发、已删除帖或接口不可见的更早内容，不编造未拉到的帖。2026-01-12 至 2026-11-18 期间按月分页已翻到没有 next_token；用户时间线交叉核对补上了少量搜索遗漏。X Article 均已回填标题、preview 与 article id。2026-11-19 起按例行监控追加新帖。",
   "taxonomy": {
     "forms": [
       {
@@ -68,14 +68,14 @@
   },
   "counts": {
     "by_form": {
-      "article": 195,
+      "article": 196,
       "reply": 450,
       "main": 237,
       "note": 16
     },
     "by_topic": {
       "tools": 158,
-      "workflow": 68,
+      "workflow": 69,
       "misc": 438,
       "model-review": 107,
       "hiring": 11,
@@ -84,7 +84,7 @@
     },
     "by_form_topic": {
       "article": {
-        "workflow": 36,
+        "workflow": 37,
         "model-review": 27,
         "industry": 58,
         "tools": 63,
@@ -112,12 +112,24 @@
         "misc": 16
       }
     },
-    "total": 898,
-    "articles": 195,
+    "total": 899,
+    "articles": 196,
     "raw_fetched": 911,
     "edit_snapshots_collapsed": 78
   },
   "items": [
+    {
+      "id": "2130126462825243134",
+      "created_at_shanghai": "2026-12-08 10:24",
+      "form": "article",
+      "topic": "workflow",
+      "topic_secondary": null,
+      "title": "分享一个我最近玩上瘾的Prompt，一句话把一切优化100倍。",
+      "summary": "这两周，推特上很流行一个Prompt，大家习惯性的称为：100倍。起因是之前GrokBot的大佬土豆姐发了一条推，说你的提示词，应该有点妄想。",
+      "url": "https://x.com/Khazix0918/status/2130126462825243134",
+      "article_url": "https://x.com/i/article/2130124352570216448",
+      "likes": 28
+    },
     {
       "id": "2129766608050815467",
       "created_at_shanghai": "2026-12-07 10:35",
