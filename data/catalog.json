@@ -1,10 +1,10 @@
 {
   "source": "@Khazix0918",
   "timezone": "Asia/Shanghai",
-  "checked_at": "2026-12-08 10:38",
-  "newest_post_id": "2130126462825243134",
+  "checked_at": "2026-12-09 10:31",
+  "newest_post_id": "2130472841195995418",
   "oldest_post_id": "2010583610324140081",
-  "coverage_note": "覆盖公开接口可见的 @Khazix0918 非转发帖，时间范围 2026-01-12 13:24 至 2026-12-08 10:24（Asia/Shanghai）。共入库 899 条（已合并 78 条同一帖的编辑快照；原始抓取 911 条，此后按例行监控新增 62 条）。账号公开 tweet_count 约 981；对 2026-01-12 之前、以及转发（is:retweet）的搜索与时间线查询均返回空，差额可能来自转发、已删除帖或接口不可见的更早内容，不编造未拉到的帖。2026-01-12 至 2026-11-18 期间按月分页已翻到没有 next_token；用户时间线交叉核对补上了少量搜索遗漏。X Article 均已回填标题、preview 与 article id。2026-11-19 起按例行监控追加新帖。",
+  "coverage_note": "覆盖公开接口可见的 @Khazix0918 非转发帖，时间范围 2026-01-12 13:24 至 2026-12-09 09:21（Asia/Shanghai）。共入库 900 条（已合并 78 条同一帖的编辑快照；原始抓取 911 条，此后按例行监控新增 63 条）。账号公开 tweet_count 约 981；对 2026-01-12 之前、以及转发（is:retweet）的搜索与时间线查询均返回空，差额可能来自转发、已删除帖或接口不可见的更早内容，不编造未拉到的帖。2026-01-12 至 2026-11-18 期间按月分页已翻到没有 next_token；用户时间线交叉核对补上了少量搜索遗漏。X Article 均已回填标题、preview 与 article id。2026-11-19 起按例行监控追加新帖。",
   "taxonomy": {
     "forms": [
       {
@@ -68,7 +68,7 @@
   },
   "counts": {
     "by_form": {
-      "article": 196,
+      "article": 197,
       "reply": 450,
       "main": 237,
       "note": 16
@@ -77,7 +77,7 @@
       "tools": 158,
       "workflow": 69,
       "misc": 438,
-      "model-review": 107,
+      "model-review": 108,
       "hiring": 11,
       "industry": 93,
       "creation": 23
@@ -85,7 +85,7 @@
     "by_form_topic": {
       "article": {
         "workflow": 37,
-        "model-review": 27,
+        "model-review": 28,
         "industry": 58,
         "tools": 63,
         "creation": 9,
@@ -112,12 +112,24 @@
         "misc": 16
       }
     },
-    "total": 899,
-    "articles": 196,
+    "total": 900,
+    "articles": 197,
     "raw_fetched": 911,
     "edit_snapshots_collapsed": 78
   },
   "items": [
+    {
+      "id": "2130472841195995418",
+      "created_at_shanghai": "2026-12-09 09:21",
+      "form": "article",
+      "topic": "model-review",
+      "topic_secondary": "creation",
+      "title": "实测Nano Banana 3，又一个极致的偏科战神。",
+      "summary": "今天凌晨，Google终于发布了他们全新一代的生图模型，Nano Banana 3，终于来了。一声长叹，回来了，都回来了。",
+      "url": "https://x.com/Khazix0918/status/2130472841195995418",
+      "article_url": "https://x.com/i/article/2130471930935549952",
+      "likes": 95
+    },
     {
       "id": "2130126462825243134",
       "created_at_shanghai": "2026-12-08 10:24",
