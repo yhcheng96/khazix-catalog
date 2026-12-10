@@ -1,10 +1,10 @@
 {
   "source": "@Khazix0918",
   "timezone": "Asia/Shanghai",
-  "checked_at": "2026-12-10 12:32",
-  "newest_post_id": "2130869392066126206",
+  "checked_at": "2026-12-10 16:33",
+  "newest_post_id": "2130937232471339280",
   "oldest_post_id": "2010583610324140081",
-  "coverage_note": "覆盖公开接口可见的 @Khazix0918 非转发帖，时间范围 2026-01-12 13:24 至 2026-12-10 11:37（Asia/Shanghai）。共入库 901 条（已合并 78 条同一帖的编辑快照；原始抓取 911 条，此后按例行监控新增 64 条）。账号公开 tweet_count 约 981；对 2026-01-12 之前、以及转发（is:retweet）的搜索与时间线查询均返回空，差额可能来自转发、已删除帖或接口不可见的更早内容，不编造未拉到的帖。2026-01-12 至 2026-11-18 期间按月分页已翻到没有 next_token；用户时间线交叉核对补上了少量搜索遗漏。X Article 均已回填标题、preview 与 article id。2026-11-19 起按例行监控追加新帖。",
+  "coverage_note": "覆盖公开接口可见的 @Khazix0918 非转发帖，时间范围 2026-01-12 13:24 至 2026-12-10 16:06（Asia/Shanghai）。共入库 907 条（已合并 79 条同一帖的编辑快照；原始抓取 918 条，此后按例行监控新增 70 条）。账号公开 tweet_count 约 981；对 2026-01-12 之前、以及转发（is:retweet）的搜索与时间线查询均返回空，差额可能来自转发、已删除帖或接口不可见的更早内容，不编造未拉到的帖。2026-01-12 至 2026-11-18 期间按月分页已翻到没有 next_token；用户时间线交叉核对补上了少量搜索遗漏。X Article 均已回填标题、preview 与 article id。2026-11-19 起按例行监控追加新帖。",
   "taxonomy": {
     "forms": [
       {
@@ -69,13 +69,13 @@
   "counts": {
     "by_form": {
       "article": 198,
-      "reply": 450,
-      "main": 237,
+      "reply": 455,
+      "main": 238,
       "note": 16
     },
     "by_topic": {
-      "tools": 159,
-      "workflow": 69,
+      "tools": 163,
+      "workflow": 71,
       "misc": 438,
       "model-review": 108,
       "hiring": 11,
@@ -92,15 +92,15 @@
         "hiring": 2
       },
       "reply": {
-        "tools": 29,
-        "workflow": 15,
+        "tools": 32,
+        "workflow": 17,
         "misc": 375,
         "model-review": 21,
         "industry": 5,
         "creation": 5
       },
       "main": {
-        "tools": 66,
+        "tools": 67,
         "workflow": 17,
         "hiring": 9,
         "model-review": 59,
@@ -112,12 +112,84 @@
         "misc": 16
       }
     },
-    "total": 901,
+    "total": 907,
     "articles": 198,
-    "raw_fetched": 911,
-    "edit_snapshots_collapsed": 78
+    "raw_fetched": 918,
+    "edit_snapshots_collapsed": 79
   },
   "items": [
+    {
+      "id": "2130937232471339280",
+      "created_at_shanghai": "2026-12-10 16:06",
+      "form": "reply",
+      "topic": "tools",
+      "topic_secondary": null,
+      "title": "@AYu990406 什么都不用干，本身就已经适配好了绝大多数主流 harness，Windows 我都做了支持",
+      "summary": "有人理解这份 Skill 省的是重复成本，并问换到别的 Harness 上要改多少。他回应：什么都不用干，本身就已经适配好了绝大多数主流 harness，Windows 他也做了支持。",
+      "url": "https://x.com/Khazix0918/status/2130937232471339280",
+      "article_url": null,
+      "likes": 0
+    },
+    {
+      "id": "2130935509350510836",
+      "created_at_shanghai": "2026-12-10 15:59",
+      "form": "reply",
+      "topic": "tools",
+      "topic_secondary": null,
+      "title": "@Erickongkong89 早就官宣支持了 ACP 协议调用，没有任何问题，你去翻翻官方的推特",
+      "summary": "有人担心反重力不让后台调用、这样搞容易封号。他回应：早就官宣支持了 ACP 协议调用，没有任何问题，让对方去翻翻官方的推特。",
+      "url": "https://x.com/Khazix0918/status/2130935509350510836",
+      "article_url": null,
+      "likes": 0
+    },
+    {
+      "id": "2130933446830936533",
+      "created_at_shanghai": "2026-12-10 15:51",
+      "form": "reply",
+      "topic": "workflow",
+      "topic_secondary": null,
+      "title": "@SuperRayan 主 Agent 自己判断",
+      "summary": "有人问一个 Skill 调度几个 Agent、任务冲突了谁停。他回应：主 Agent 自己判断。",
+      "url": "https://x.com/Khazix0918/status/2130933446830936533",
+      "article_url": null,
+      "likes": 0
+    },
+    {
+      "id": "2130929170305966309",
+      "created_at_shanghai": "2026-12-10 15:34",
+      "form": "reply",
+      "topic": "tools",
+      "topic_secondary": null,
+      "title": "@aocici127 不可能，这个是明确所有家都支持的行为，这又不是反代",
+      "summary": "有人问这种方式下被调用的账号会不会有封号风险。他回应：不可能，这个是明确所有家都支持的行为，这又不是反代。",
+      "url": "https://x.com/Khazix0918/status/2130929170305966309",
+      "article_url": null,
+      "likes": 1
+    },
+    {
+      "id": "2130928931704377586",
+      "created_at_shanghai": "2026-12-10 15:33",
+      "form": "reply",
+      "topic": "workflow",
+      "topic_secondary": "tools",
+      "title": "@Glory_YZM 很多的重复成本也是成本，比如说该怎么去调用 CLI，每一家的接口和命令都是不一样的，也有一些连 ACP 都不支持，而且派工单怎么派？怎么保证一次来回效果最佳？怎么配置未来的默认模型？这种其实是重复成本，我不可能每一次都写得非常详细，告诉你这个地方要怎么调，然后你去用 Work Body 里面的 DeepSeek 来给我执行，太麻烦了。\nSkill 最大的优势和用处就是降低所有的重复成本",
+      "summary": "有人认为一句话就能解决，关键是思路、路径和使用的 Agent 要清晰，根本不需要 Skill 或 Orca。他回应：很多重复成本也是成本，比如各家 CLI 的接口和命令不同、有的连 ACP 都不支持，还有派工单、保证一次来回效果、配置未来默认模型；他不可能每次都写得很细。Skill 最大的优势和用处就是降低所有的重复成本。",
+      "url": "https://x.com/Khazix0918/status/2130928931704377586",
+      "article_url": null,
+      "likes": 9
+    },
+    {
+      "id": "2130923479755305402",
+      "created_at_shanghai": "2026-12-10 15:12",
+      "form": "main",
+      "topic": "tools",
+      "topic_secondary": "workflow",
+      "title": "做了一个对习惯于用官方Harness（比如Claude、Antigravity、Codex等）、以及实在觉得Orca、T3 Code之类的ADE产品学习成本比较高的普通用户们，可能更加友好、简单且稳定的Agent调度的方式。\n不需要用其他任何东西，用一个极简的Skill就能解决。'\n\n肯定没有那些ADE产品功能多且全面，但是胜在方便和简单，也能稳定的支持国内的Agent比如WorkBuddy、MiniMax Code之类的。\n\n开源地址：https://t.co/kRgbf1gNtU\n\n希望能对大家玩转多Agent协同有一些小小的帮助～",
+      "summary": "引用上午那篇 Agent 调度 Skill 长文，介绍一个更友好、简单且稳定的 Agent 调度方式：面向习惯官方 Harness（Claude、Antigravity、Codex 等）、又觉得 Orca、T3 Code 这类 ADE 学习成本高的普通用户，用一个极简 Skill 就能解决。功能不如那些 ADE 全面，但胜在方便和简单，也能稳定支持国内的 WorkBuddy、MiniMax Code。开源地址：https://github.com/KKKKhazix/khazix-skills/tree/main/agent-cast。同一主帖有一次较早编辑快照 2130923389858832635，只保留终稿。",
+      "url": "https://x.com/Khazix0918/status/2130923479755305402",
+      "article_url": null,
+      "likes": 44
+    },
     {
       "id": "2130869392066126206",
       "created_at_shanghai": "2026-12-10 11:37",

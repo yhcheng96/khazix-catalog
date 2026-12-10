@@ -1,0 +1,9 @@
+{
+  "post_id": "2130929170305966309",
+  "source_url": "https://x.com/Khazix0918/status/2130929170305966309",
+  "title": "@aocici127 不可能，这个是明确所有家都支持的行为，这又不是反代",
+  "content_text": "@aocici127 不可能，这个是明确所有家都支持的行为，这又不是反代",
+  "fetched_at": "2026-12-10 16:33 Asia/Shanghai",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including note_post and article (note_tweet auto-added for long posts). Used field=text. Evidence: note_tweet absent; article absent; text is the complete short reply. Referenced/replied-to posts not concatenated into content_text."
+}

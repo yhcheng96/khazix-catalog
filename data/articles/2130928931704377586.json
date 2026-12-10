@@ -1,0 +1,9 @@
+{
+  "post_id": "2130928931704377586",
+  "source_url": "https://x.com/Khazix0918/status/2130928931704377586",
+  "title": "@Glory_YZM 很多的重复成本也是成本，比如说该怎么去调用 CLI，每一家的接口和命令都是不一样的，也有一些连 ACP 都不支持，而且派工单怎么派？怎么保证一次来回效果最佳？怎么配置未来的默认模型？这种其实是重复成本，我不可能每一次都写得非常详细，告诉你这个地方要怎么调，然后你去用 Work Body 里面的 DeepSeek 来给我执行，太麻烦了。\nSkill 最大的优势和用处就是降低所有的重复成本",
+  "content_text": "很多的重复成本也是成本，比如说该怎么去调用 CLI，每一家的接口和命令都是不一样的，也有一些连 ACP 都不支持，而且派工单怎么派？怎么保证一次来回效果最佳？怎么配置未来的默认模型？这种其实是重复成本，我不可能每一次都写得非常详细，告诉你这个地方要怎么调，然后你去用 Work Body 里面的 DeepSeek 来给我执行，太麻烦了。\nSkill 最大的优势和用处就是降低所有的重复成本",
+  "fetched_at": "2026-12-10 16:33 Asia/Shanghai",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including note_post and article (note_tweet auto-added for long posts). Used field=note_tweet.text, not the truncated text field. note_tweet length 194 chars. No article field. Quoted/replied-to posts and the earlier edit snapshot were not concatenated into content_text."
+}

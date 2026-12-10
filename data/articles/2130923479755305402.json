@@ -1,0 +1,9 @@
+{
+  "post_id": "2130923479755305402",
+  "source_url": "https://x.com/Khazix0918/status/2130923479755305402",
+  "title": "做了一个对习惯于用官方Harness（比如Claude、Antigravity、Codex等）、以及实在觉得Orca、T3 Code之类的ADE产品学习成本比较高的普通用户们，可能更加友好、简单且稳定的Agent调度的方式。\n不需要用其他任何东西，用一个极简的Skill就能解决。'\n\n肯定没有那些ADE产品功能多且全面，但是胜在方便和简单，也能稳定的支持国内的Agent比如WorkBuddy、MiniMax Code之类的。\n\n开源地址：https://t.co/kRgbf1gNtU\n\n希望能对大家玩转多Agent协同有一些小小的帮助～",
+  "content_text": "做了一个对习惯于用官方Harness（比如Claude、Antigravity、Codex等）、以及实在觉得Orca、T3 Code之类的ADE产品学习成本比较高的普通用户们，可能更加友好、简单且稳定的Agent调度的方式。\n不需要用其他任何东西，用一个极简的Skill就能解决。'\n\n肯定没有那些ADE产品功能多且全面，但是胜在方便和简单，也能稳定的支持国内的Agent比如WorkBuddy、MiniMax Code之类的。\n\n开源地址：https://t.co/kRgbf1gNtU\n\n希望能对大家玩转多Agent协同有一些小小的帮助～",
+  "fetched_at": "2026-12-10 16:33 Asia/Shanghai",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids with post.fields including note_post and article (note_tweet auto-added for long posts). Used field=note_tweet.text, not the truncated text field. note_tweet length 271 chars. No article field. Quoted/replied-to posts and the earlier edit snapshot were not concatenated into content_text."
+}
