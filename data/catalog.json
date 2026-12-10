@@ -1,10 +1,10 @@
 {
   "source": "@Khazix0918",
   "timezone": "Asia/Shanghai",
-  "checked_at": "2026-12-09 10:31",
-  "newest_post_id": "2130472841195995418",
+  "checked_at": "2026-12-10 12:32",
+  "newest_post_id": "2130869392066126206",
   "oldest_post_id": "2010583610324140081",
-  "coverage_note": "覆盖公开接口可见的 @Khazix0918 非转发帖，时间范围 2026-01-12 13:24 至 2026-12-09 09:21（Asia/Shanghai）。共入库 900 条（已合并 78 条同一帖的编辑快照；原始抓取 911 条，此后按例行监控新增 63 条）。账号公开 tweet_count 约 981；对 2026-01-12 之前、以及转发（is:retweet）的搜索与时间线查询均返回空，差额可能来自转发、已删除帖或接口不可见的更早内容，不编造未拉到的帖。2026-01-12 至 2026-11-18 期间按月分页已翻到没有 next_token；用户时间线交叉核对补上了少量搜索遗漏。X Article 均已回填标题、preview 与 article id。2026-11-19 起按例行监控追加新帖。",
+  "coverage_note": "覆盖公开接口可见的 @Khazix0918 非转发帖，时间范围 2026-01-12 13:24 至 2026-12-10 11:37（Asia/Shanghai）。共入库 901 条（已合并 78 条同一帖的编辑快照；原始抓取 911 条，此后按例行监控新增 64 条）。账号公开 tweet_count 约 981；对 2026-01-12 之前、以及转发（is:retweet）的搜索与时间线查询均返回空，差额可能来自转发、已删除帖或接口不可见的更早内容，不编造未拉到的帖。2026-01-12 至 2026-11-18 期间按月分页已翻到没有 next_token；用户时间线交叉核对补上了少量搜索遗漏。X Article 均已回填标题、preview 与 article id。2026-11-19 起按例行监控追加新帖。",
   "taxonomy": {
     "forms": [
       {
@@ -68,13 +68,13 @@
   },
   "counts": {
     "by_form": {
-      "article": 197,
+      "article": 198,
       "reply": 450,
       "main": 237,
       "note": 16
     },
     "by_topic": {
-      "tools": 158,
+      "tools": 159,
       "workflow": 69,
       "misc": 438,
       "model-review": 108,
@@ -87,7 +87,7 @@
         "workflow": 37,
         "model-review": 28,
         "industry": 58,
-        "tools": 63,
+        "tools": 64,
         "creation": 9,
         "hiring": 2
       },
@@ -112,12 +112,24 @@
         "misc": 16
       }
     },
-    "total": 900,
-    "articles": 197,
+    "total": 901,
+    "articles": 198,
     "raw_fetched": 911,
     "edit_snapshots_collapsed": 78
   },
   "items": [
+    {
+      "id": "2130869392066126206",
+      "created_at_shanghai": "2026-12-10 11:37",
+      "form": "article",
+      "topic": "tools",
+      "topic_secondary": "workflow",
+      "title": "分享一个我自己的Agent调度Skill，让Claude、GPT和Gemini完美协同。",
+      "summary": "前段时间我给大家也分享过，我自己是如何进行多模型协同的。",
+      "url": "https://x.com/Khazix0918/status/2130869392066126206",
+      "article_url": "https://x.com/i/article/2130867328808341504",
+      "likes": 118
+    },
     {
       "id": "2130472841195995418",
       "created_at_shanghai": "2026-12-09 09:21",
