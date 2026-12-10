@@ -1,10 +1,10 @@
 {
   "source": "@Khazix0918",
   "timezone": "Asia/Shanghai",
-  "checked_at": "2026-12-10 16:33",
-  "newest_post_id": "2130937232471339280",
+  "checked_at": "2026-12-10 20:33",
+  "newest_post_id": "2130970711716159722",
   "oldest_post_id": "2010583610324140081",
-  "coverage_note": "覆盖公开接口可见的 @Khazix0918 非转发帖，时间范围 2026-01-12 13:24 至 2026-12-10 16:06（Asia/Shanghai）。共入库 907 条（已合并 79 条同一帖的编辑快照；原始抓取 918 条，此后按例行监控新增 70 条）。账号公开 tweet_count 约 981；对 2026-01-12 之前、以及转发（is:retweet）的搜索与时间线查询均返回空，差额可能来自转发、已删除帖或接口不可见的更早内容，不编造未拉到的帖。2026-01-12 至 2026-11-18 期间按月分页已翻到没有 next_token；用户时间线交叉核对补上了少量搜索遗漏。X Article 均已回填标题、preview 与 article id。2026-11-19 起按例行监控追加新帖。",
+  "coverage_note": "覆盖公开接口可见的 @Khazix0918 非转发帖，时间范围 2026-01-12 13:24 至 2026-12-10 18:19（Asia/Shanghai）。共入库 909 条（已合并 79 条同一帖的编辑快照；原始抓取 918 条，此后按例行监控新增 72 条）。账号公开 tweet_count 约 981；对 2026-01-12 之前、以及转发（is:retweet）的搜索与时间线查询均返回空，差额可能来自转发、已删除帖或接口不可见的更早内容，不编造未拉到的帖。2026-01-12 至 2026-11-18 期间按月分页已翻到没有 next_token；用户时间线交叉核对补上了少量搜索遗漏。X Article 均已回填标题、preview 与 article id。2026-11-19 起按例行监控追加新帖。",
   "taxonomy": {
     "forms": [
       {
@@ -69,32 +69,32 @@
   "counts": {
     "by_form": {
       "article": 198,
-      "reply": 455,
+      "reply": 457,
       "main": 238,
       "note": 16
     },
     "by_topic": {
-      "tools": 163,
+      "tools": 164,
       "workflow": 71,
-      "misc": 438,
+      "misc": 439,
       "model-review": 108,
-      "hiring": 11,
       "industry": 93,
+      "hiring": 11,
       "creation": 23
     },
     "by_form_topic": {
       "article": {
+        "tools": 64,
         "workflow": 37,
         "model-review": 28,
         "industry": 58,
-        "tools": 64,
-        "creation": 9,
-        "hiring": 2
+        "hiring": 2,
+        "creation": 9
       },
       "reply": {
-        "tools": 32,
+        "tools": 33,
         "workflow": 17,
-        "misc": 375,
+        "misc": 376,
         "model-review": 21,
         "industry": 5,
         "creation": 5
@@ -102,22 +102,46 @@
       "main": {
         "tools": 67,
         "workflow": 17,
-        "hiring": 9,
+        "misc": 47,
         "model-review": 59,
         "industry": 30,
-        "creation": 9,
-        "misc": 47
+        "hiring": 9,
+        "creation": 9
       },
       "note": {
         "misc": 16
       }
     },
-    "total": 907,
+    "total": 909,
     "articles": 198,
     "raw_fetched": 918,
     "edit_snapshots_collapsed": 79
   },
   "items": [
+    {
+      "id": "2130970711716159722",
+      "created_at_shanghai": "2026-12-10 18:19",
+      "form": "reply",
+      "topic": "misc",
+      "topic_secondary": null,
+      "title": "@Nenlyonis 醒醒🌚周额度要用完了...",
+      "summary": "回复 @Nenlyonis 晒出的「Vibe Coding做游戏最爽的时刻」。他回：醒醒🌚周额度要用完了...",
+      "url": "https://x.com/Khazix0918/status/2130970711716159722",
+      "article_url": null,
+      "likes": 3
+    },
+    {
+      "id": "2130970268986425461",
+      "created_at_shanghai": "2026-12-10 18:17",
+      "form": "reply",
+      "topic": "tools",
+      "topic_secondary": null,
+      "title": "@yangle0227 我来思考一下！！！",
+      "summary": "有人问有没有兴趣在 aihot 里做个提示词市场，让用户上传好用的提示词，并支持点赞和排行。他回应：我来思考一下！！！",
+      "url": "https://x.com/Khazix0918/status/2130970268986425461",
+      "article_url": null,
+      "likes": 3
+    },
     {
       "id": "2130937232471339280",
       "created_at_shanghai": "2026-12-10 16:06",

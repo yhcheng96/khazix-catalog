@@ -1,0 +1,9 @@
+{
+  "post_id": "2130970711716159722",
+  "source_url": "https://x.com/Khazix0918/status/2130970711716159722",
+  "title": "@Nenlyonis 醒醒🌚周额度要用完了...",
+  "content_text": "@Nenlyonis 醒醒🌚周额度要用完了...",
+  "fetched_at": "2026-12-10 20:33 Asia/Shanghai",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids and x.get_users_posts with post.fields including note_post and article. Used field=text. Evidence: note_tweet absent; note_post absent; article absent; text is the complete short reply and ends with the author's own ellipsis. Referenced/replied-to post 2130942297277919251 not concatenated into content_text."
+}

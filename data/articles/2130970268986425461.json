@@ -1,0 +1,9 @@
+{
+  "post_id": "2130970268986425461",
+  "source_url": "https://x.com/Khazix0918/status/2130970268986425461",
+  "title": "@yangle0227 我来思考一下！！！",
+  "content_text": "@yangle0227 我来思考一下！！！",
+  "fetched_at": "2026-12-10 20:33 Asia/Shanghai",
+  "status": "complete",
+  "reason": "x.get_posts_by_ids and x.get_users_posts with post.fields including note_post and article. Used field=text. Evidence: note_tweet absent; note_post absent; article absent; text is the complete short reply. Referenced/replied-to post 2130871377133797806 not concatenated into content_text."
+}
