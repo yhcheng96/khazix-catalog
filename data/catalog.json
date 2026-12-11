@@ -1,10 +1,10 @@
 {
   "source": "@Khazix0918",
   "timezone": "Asia/Shanghai",
-  "checked_at": "2026-12-10 20:33",
-  "newest_post_id": "2130970711716159722",
+  "checked_at": "2026-12-11 10:28",
+  "newest_post_id": "2131212874148393120",
   "oldest_post_id": "2010583610324140081",
-  "coverage_note": "覆盖公开接口可见的 @Khazix0918 非转发帖，时间范围 2026-01-12 13:24 至 2026-12-10 18:19（Asia/Shanghai）。共入库 909 条（已合并 79 条同一帖的编辑快照；原始抓取 918 条，此后按例行监控新增 72 条）。账号公开 tweet_count 约 981；对 2026-01-12 之前、以及转发（is:retweet）的搜索与时间线查询均返回空，差额可能来自转发、已删除帖或接口不可见的更早内容，不编造未拉到的帖。2026-01-12 至 2026-11-18 期间按月分页已翻到没有 next_token；用户时间线交叉核对补上了少量搜索遗漏。X Article 均已回填标题、preview 与 article id。2026-11-19 起按例行监控追加新帖。",
+  "coverage_note": "覆盖公开接口可见的 @Khazix0918 非转发帖，时间范围 2026-01-12 13:24 至 2026-12-11 10:21（Asia/Shanghai）。共入库 910 条（已合并 79 条同一帖的编辑快照；原始抓取 918 条，此后按例行监控新增 73 条）。账号公开 tweet_count 约 981；对 2026-01-12 之前、以及转发（is:retweet）的搜索与时间线查询均返回空，差额可能来自转发、已删除帖或接口不可见的更早内容，不编造未拉到的帖。2026-01-12 至 2026-11-18 期间按月分页已翻到没有 next_token；用户时间线交叉核对补上了少量搜索遗漏。X Article 均已回填标题、preview 与 article id。2026-11-19 起按例行监控追加新帖。",
   "taxonomy": {
     "forms": [
       {
@@ -68,15 +68,15 @@
   },
   "counts": {
     "by_form": {
-      "article": 198,
+      "article": 199,
       "reply": 457,
       "main": 238,
       "note": 16
     },
     "by_topic": {
-      "tools": 164,
-      "workflow": 71,
+      "tools": 165,
       "misc": 439,
+      "workflow": 71,
       "model-review": 108,
       "industry": 93,
       "hiring": 11,
@@ -84,17 +84,17 @@
     },
     "by_form_topic": {
       "article": {
-        "tools": 64,
-        "workflow": 37,
+        "tools": 65,
         "model-review": 28,
+        "workflow": 37,
         "industry": 58,
-        "hiring": 2,
-        "creation": 9
+        "creation": 9,
+        "hiring": 2
       },
       "reply": {
+        "misc": 376,
         "tools": 33,
         "workflow": 17,
-        "misc": 376,
         "model-review": 21,
         "industry": 5,
         "creation": 5
@@ -102,22 +102,34 @@
       "main": {
         "tools": 67,
         "workflow": 17,
-        "misc": 47,
+        "hiring": 9,
         "model-review": 59,
         "industry": 30,
-        "hiring": 9,
-        "creation": 9
+        "creation": 9,
+        "misc": 47
       },
       "note": {
         "misc": 16
       }
     },
-    "total": 909,
-    "articles": 198,
+    "total": 910,
+    "articles": 199,
     "raw_fetched": 918,
     "edit_snapshots_collapsed": 79
   },
   "items": [
+    {
+      "id": "2131212874148393120",
+      "created_at_shanghai": "2026-12-11 10:21",
+      "form": "article",
+      "topic": "tools",
+      "topic_secondary": null,
+      "title": "从0到1带你速通Google Antigravity，最新版完全攻略来了。",
+      "summary": "最近Gemini的热度，真的是直线飙升。",
+      "url": "https://x.com/Khazix0918/status/2131212874148393120",
+      "article_url": "https://x.com/i/article/2131209061597380608",
+      "likes": 23
+    },
     {
       "id": "2130970711716159722",
       "created_at_shanghai": "2026-12-10 18:19",
