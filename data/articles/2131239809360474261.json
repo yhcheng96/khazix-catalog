@@ -1,0 +1,9 @@
+{
+  "post_id": "2131239809360474261",
+  "source_url": "https://x.com/Khazix0918/status/2131239809360474261",
+  "title": "花了两个通宵的时间，自我蒸馏，把我对内容的要求、对内容的标准、还有我自己文风的蒸馏，总结成了全新版本的内容创作方法论，然后分享给团队里所有的内容小伙伴。。。\n希望我们每个小伙伴，未来都能在内容领域，都能独当一面。\n\n方法论的开头，反而是我最后返回来才写的，我一直在想，这几年如果一定要我定一个最终心法、给所有内容人一个建议的话，到底是什么。\n\n最后，想了很久，我想到了一句话。\n\n“失去了流量，还有无数机会可以再挣回来。可一旦失去了读者的信任，你往后写的每一个字，都会变得廉价。”\n\n这可能就是一个内容人，一生的注脚。",
+  "content_text": "花了两个通宵的时间，自我蒸馏，把我对内容的要求、对内容的标准、还有我自己文风的蒸馏，总结成了全新版本的内容创作方法论，然后分享给团队里所有的内容小伙伴。。。\n希望我们每个小伙伴，未来都能在内容领域，都能独当一面。\n\n方法论的开头，反而是我最后返回来才写的，我一直在想，这几年如果一定要我定一个最终心法、给所有内容人一个建议的话，到底是什么。\n\n最后，想了很久，我想到了一句话。\n\n“失去了流量，还有无数机会可以再挣回来。可一旦失去了读者的信任，你往后写的每一个字，都会变得廉价。”\n\n这可能就是一个内容人，一生的注脚。",
+  "fetched_at": "2026-12-11 12:31 Asia/Shanghai",
+  "status": "complete",
+  "reason": "connectors/x getPostsByIds with post.fields including note_post and article. Body taken verbatim from note_tweet.text (expanded long-post field; the API note said text holds only the opening). note_tweet.text length 259 chars and includes the paragraphs after the opening that text omits. article absent. The trailing t.co in text is the attached photo (pic.x.com/38tvI4SbYd) and is not part of note_tweet.text; image content was not OCR'd. No quoted post or thread continuation concatenated. edit_history_post_ids contains only this post id. Completeness: note_tweet.text is the full long-post field, ends with the closing sentence 这可能就是一个内容人，一生的注脚。, no truncation marker."
+}

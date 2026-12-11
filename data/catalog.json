@@ -1,10 +1,10 @@
 {
   "source": "@Khazix0918",
   "timezone": "Asia/Shanghai",
-  "checked_at": "2026-12-11 10:28",
-  "newest_post_id": "2131212874148393120",
+  "checked_at": "2026-12-11 12:31",
+  "newest_post_id": "2131242323090805186",
   "oldest_post_id": "2010583610324140081",
-  "coverage_note": "覆盖公开接口可见的 @Khazix0918 非转发帖，时间范围 2026-01-12 13:24 至 2026-12-11 10:21（Asia/Shanghai）。共入库 910 条（已合并 79 条同一帖的编辑快照；原始抓取 918 条，此后按例行监控新增 73 条）。账号公开 tweet_count 约 981；对 2026-01-12 之前、以及转发（is:retweet）的搜索与时间线查询均返回空，差额可能来自转发、已删除帖或接口不可见的更早内容，不编造未拉到的帖。2026-01-12 至 2026-11-18 期间按月分页已翻到没有 next_token；用户时间线交叉核对补上了少量搜索遗漏。X Article 均已回填标题、preview 与 article id。2026-11-19 起按例行监控追加新帖。",
+  "coverage_note": "覆盖公开接口可见的 @Khazix0918 非转发帖，时间范围 2026-01-12 13:24 至 2026-12-11 12:19（Asia/Shanghai）。共入库 912 条（已合并 79 条同一帖的编辑快照；原始抓取 918 条，此后按例行监控新增 75 条）。账号公开 tweet_count 约 981；对 2026-01-12 之前、以及转发（is:retweet）的搜索与时间线查询均返回空，差额可能来自转发、已删除帖或接口不可见的更早内容，不编造未拉到的帖。2026-01-12 至 2026-11-18 期间按月分页已翻到没有 next_token；用户时间线交叉核对补上了少量搜索遗漏。X Article 均已回填标题、preview 与 article id。2026-11-19 起按例行监控追加新帖。",
   "taxonomy": {
     "forms": [
       {
@@ -69,14 +69,14 @@
   "counts": {
     "by_form": {
       "article": 199,
-      "reply": 457,
-      "main": 238,
+      "reply": 458,
+      "main": 239,
       "note": 16
     },
     "by_topic": {
       "tools": 165,
       "misc": 439,
-      "workflow": 71,
+      "workflow": 73,
       "model-review": 108,
       "industry": 93,
       "hiring": 11,
@@ -94,14 +94,14 @@
       "reply": {
         "misc": 376,
         "tools": 33,
-        "workflow": 17,
+        "workflow": 18,
         "model-review": 21,
         "industry": 5,
         "creation": 5
       },
       "main": {
         "tools": 67,
-        "workflow": 17,
+        "workflow": 18,
         "hiring": 9,
         "model-review": 59,
         "industry": 30,
@@ -112,12 +112,36 @@
         "misc": 16
       }
     },
-    "total": 910,
+    "total": 912,
     "articles": 199,
     "raw_fetched": 918,
     "edit_snapshots_collapsed": 79
   },
   "items": [
+    {
+      "id": "2131242323090805186",
+      "created_at_shanghai": "2026-12-11 12:19",
+      "form": "reply",
+      "topic": "workflow",
+      "topic_secondary": null,
+      "title": "@Cheny_cooool To 内部的😂这种肯定没办法对外了，命根子了...",
+      "summary": "@Cheny_cooool To 内部的😂这种肯定没办法对外了，命根子了...",
+      "url": "https://x.com/Khazix0918/status/2131242323090805186",
+      "article_url": null,
+      "likes": 0
+    },
+    {
+      "id": "2131239809360474261",
+      "created_at_shanghai": "2026-12-11 12:09",
+      "form": "main",
+      "topic": "workflow",
+      "topic_secondary": null,
+      "title": "花了两个通宵的时间，自我蒸馏，把我对内容的要求、对内容的标准、还有我自己文风的蒸馏，总结成了全新版本的内容创作方法论，然后分享给团队里所有的内容小伙伴。。。\n希望我们每个小伙伴，未来都能在内容领域，都能独当一面。\n\n方法论的开头，反而是我最后返回来才写的，我一直在想，这几年如果一定要我定一个最终心法、给所有内容人一个建议的话，到底是什么。\n\n最后，想了很久，我想到了一句话。\n\n“失去了流量，还有无数机会可以再挣回来。可一旦失去了读者的信任，你往后写的每一个字，都会变得廉价。”\n\n这可能就是一个内容人，一生的注脚。",
+      "summary": "花了两个通宵的时间，自我蒸馏，把我对内容的要求、对内容的标准、还有我自己文风的蒸馏，总结成了全新版本的内容创作方法论，然后分享给团队里所有的内容小伙伴。。。",
+      "url": "https://x.com/Khazix0918/status/2131239809360474261",
+      "article_url": null,
+      "likes": 32
+    },
     {
       "id": "2131212874148393120",
       "created_at_shanghai": "2026-12-11 10:21",

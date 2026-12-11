@@ -1,0 +1,9 @@
+{
+  "post_id": "2131242323090805186",
+  "source_url": "https://x.com/Khazix0918/status/2131242323090805186",
+  "title": "@Cheny_cooool To 内部的😂这种肯定没办法对外了，命根子了...",
+  "content_text": "@Cheny_cooool To 内部的😂这种肯定没办法对外了，命根子了...",
+  "fetched_at": "2026-12-11 12:31 Asia/Shanghai",
+  "status": "complete",
+  "reason": "connectors/x getPostsByIds with post.fields including note_post and article. Used field=text. Evidence: note_tweet absent; note_post absent; article absent; text is the complete short reply and ends with the author's own ellipsis. Replied-to post 2131241748102058198 by @Cheny_cooool (贴地址！！！我也想学学) not concatenated into content_text. edit_history_post_ids contains only this post id."
+}
