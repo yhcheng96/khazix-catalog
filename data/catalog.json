@@ -1,10 +1,10 @@
 {
   "source": "@Khazix0918",
   "timezone": "Asia/Shanghai",
-  "checked_at": "2026-12-11 12:31",
-  "newest_post_id": "2131242323090805186",
+  "checked_at": "2026-12-11 14:36",
+  "newest_post_id": "2131265896874389722",
   "oldest_post_id": "2010583610324140081",
-  "coverage_note": "覆盖公开接口可见的 @Khazix0918 非转发帖，时间范围 2026-01-12 13:24 至 2026-12-11 12:19（Asia/Shanghai）。共入库 912 条（已合并 79 条同一帖的编辑快照；原始抓取 918 条，此后按例行监控新增 75 条）。账号公开 tweet_count 约 981；对 2026-01-12 之前、以及转发（is:retweet）的搜索与时间线查询均返回空，差额可能来自转发、已删除帖或接口不可见的更早内容，不编造未拉到的帖。2026-01-12 至 2026-11-18 期间按月分页已翻到没有 next_token；用户时间线交叉核对补上了少量搜索遗漏。X Article 均已回填标题、preview 与 article id。2026-11-19 起按例行监控追加新帖。",
+  "coverage_note": "覆盖公开接口可见的 @Khazix0918 非转发帖，时间范围 2026-01-12 13:24 至 2026-12-11 13:52（Asia/Shanghai）。共入库 917 条（已合并 79 条同一帖的编辑快照；原始抓取 918 条，此后按例行监控新增 80 条）。账号公开 tweet_count 约 981；对 2026-01-12 之前、以及转发（is:retweet）的搜索与时间线查询均返回空，差额可能来自转发、已删除帖或接口不可见的更早内容，不编造未拉到的帖。2026-01-12 至 2026-11-18 期间按月分页已翻到没有 next_token；用户时间线交叉核对补上了少量搜索遗漏。X Article 均已回填标题、preview 与 article id。2026-11-19 起按例行监控追加新帖。",
   "taxonomy": {
     "forms": [
       {
@@ -69,13 +69,13 @@
   "counts": {
     "by_form": {
       "article": 199,
-      "reply": 458,
+      "reply": 463,
       "main": 239,
       "note": 16
     },
     "by_topic": {
-      "tools": 165,
-      "misc": 439,
+      "tools": 166,
+      "misc": 443,
       "workflow": 73,
       "model-review": 108,
       "industry": 93,
@@ -92,8 +92,8 @@
         "hiring": 2
       },
       "reply": {
-        "misc": 376,
-        "tools": 33,
+        "misc": 380,
+        "tools": 34,
         "workflow": 18,
         "model-review": 21,
         "industry": 5,
@@ -112,12 +112,72 @@
         "misc": 16
       }
     },
-    "total": 912,
+    "total": 917,
     "articles": 199,
     "raw_fetched": 918,
     "edit_snapshots_collapsed": 79
   },
   "items": [
+    {
+      "id": "2131265896874389722",
+      "created_at_shanghai": "2026-12-11 13:52",
+      "form": "reply",
+      "topic": "misc",
+      "topic_secondary": null,
+      "title": "@slfYukino 泪目了，谢谢你！",
+      "summary": "回复 @slfYukino 说他的文章写得太好、每篇都会亲自阅读而不是扔给 agent、受益匪浅。他回：泪目了，谢谢你！",
+      "url": "https://x.com/Khazix0918/status/2131265896874389722",
+      "article_url": null,
+      "likes": 2
+    },
+    {
+      "id": "2131261843385745656",
+      "created_at_shanghai": "2026-12-11 13:36",
+      "form": "reply",
+      "topic": "misc",
+      "topic_secondary": null,
+      "title": "@MarkBaii 泪目了，谢谢你！！",
+      "summary": "回复 @MarkBaii 称其 Antigravity 保姆级教程是最优质的 Antigravity 教程。他回：泪目了，谢谢你！！",
+      "url": "https://x.com/Khazix0918/status/2131261843385745656",
+      "article_url": null,
+      "likes": 0
+    },
+    {
+      "id": "2131261759134875770",
+      "created_at_shanghai": "2026-12-11 13:36",
+      "form": "reply",
+      "topic": "misc",
+      "topic_secondary": null,
+      "title": "@noahduck283 谢谢你！",
+      "summary": "回复 @noahduck283 称这篇 Antigravity 文章建议人来看、讲得很清楚。他回：谢谢你！",
+      "url": "https://x.com/Khazix0918/status/2131261759134875770",
+      "article_url": null,
+      "likes": 0
+    },
+    {
+      "id": "2131261651316089243",
+      "created_at_shanghai": "2026-12-11 13:35",
+      "form": "reply",
+      "topic": "misc",
+      "topic_secondary": null,
+      "title": "@miles_mazy 谢谢你！",
+      "summary": "回复 @miles_mazy 的调侃「codex 不要再来找我了！我怕 agy 误会！」。他回：谢谢你！",
+      "url": "https://x.com/Khazix0918/status/2131261651316089243",
+      "article_url": null,
+      "likes": 0
+    },
+    {
+      "id": "2131256255906029744",
+      "created_at_shanghai": "2026-12-11 13:14",
+      "form": "reply",
+      "topic": "tools",
+      "topic_secondary": null,
+      "title": "@SunJ1ayu 试了，感觉比较一般，远低于预期",
+      "summary": "回复 @SunJ1ayu 问 Claude Duet 今天开放了、卡神不试试吗。他回：试了，感觉比较一般，远低于预期。",
+      "url": "https://x.com/Khazix0918/status/2131256255906029744",
+      "article_url": null,
+      "likes": 0
+    },
     {
       "id": "2131242323090805186",
       "created_at_shanghai": "2026-12-11 12:19",

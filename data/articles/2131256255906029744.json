@@ -1,0 +1,9 @@
+{
+  "post_id": "2131256255906029744",
+  "source_url": "https://x.com/Khazix0918/status/2131256255906029744",
+  "title": "@SunJ1ayu 试了，感觉比较一般，远低于预期",
+  "content_text": "@SunJ1ayu 试了，感觉比较一般，远低于预期",
+  "fetched_at": "2026-12-11 14:36 Asia/Shanghai",
+  "status": "complete",
+  "reason": "connectors/x getPostsByIds with post.fields including note_post and article. Used field=text. Evidence: note_tweet absent; note_post absent; article absent; text is the complete short reply. Replied-to post 2131229015499522075 by @SunJ1ayu not concatenated into content_text. edit_history_post_ids contains only this post id."
+}

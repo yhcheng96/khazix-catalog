@@ -1,0 +1,9 @@
+{
+  "post_id": "2131265896874389722",
+  "source_url": "https://x.com/Khazix0918/status/2131265896874389722",
+  "title": "@slfYukino 泪目了，谢谢你！",
+  "content_text": "@slfYukino 泪目了，谢谢你！",
+  "fetched_at": "2026-12-11 14:36 Asia/Shanghai",
+  "status": "complete",
+  "reason": "connectors/x getPostsByIds with post.fields including note_post and article. Used field=text. Evidence: note_tweet absent; note_post absent; article absent; text is the complete short reply. Replied-to post 2131263807658037584 by @slfYukino not concatenated into content_text. edit_history_post_ids contains only this post id."
+}
