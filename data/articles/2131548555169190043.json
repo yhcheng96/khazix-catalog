@@ -1,0 +1,9 @@
+{
+  "post_id": "2131548555169190043",
+  "source_url": "https://x.com/Khazix0918/status/2131548555169190043",
+  "title": "@orion_knox 极强",
+  "content_text": "@orion_knox 极强",
+  "fetched_at": "2026-12-12 10:30 Asia/Shanghai",
+  "status": "complete",
+  "reason": "connectors/x getPostsByIds with post.fields including note_post and article. Used field=text. Evidence: note_tweet absent; note_post absent; article absent; text is the complete post. Replied-to post 2131547092925681789 (@orion_knox) not concatenated into content_text. edit_history_post_ids contains only this post id."
+}

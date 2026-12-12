@@ -1,0 +1,9 @@
+{
+  "post_id": "2131550044696527288",
+  "source_url": "https://x.com/Khazix0918/status/2131550044696527288",
+  "title": "开始让GPT-6.3 Astra大人在用Blender跑《变形金刚》了...\n已经可以初见眉目了。\n感觉今晚就能看到一个由AI驱动传统建模方式做的，媲美当年迈克尔贝的变形金刚的变形视频了了。。。 https://t.co/Qd3pW7tJTx",
+  "content_text": "开始让GPT-6.3 Astra大人在用Blender跑《变形金刚》了...\n已经可以初见眉目了。\n感觉今晚就能看到一个由AI驱动传统建模方式做的，媲美当年迈克尔贝的变形金刚的变形视频了了。。。 https://t.co/Qd3pW7tJTx",
+  "fetched_at": "2026-12-12 10:30 Asia/Shanghai",
+  "status": "complete",
+  "reason": "connectors/x getPostsByIds with post.fields including note_post and article. Used field=text. Evidence: note_tweet absent; note_post absent; article absent; display_text_range [0, 97] covers the text; text is the complete post. Trailing t.co media link kept as returned in text; image OCR not stored as body. edit_history_post_ids contains only this post id."
+}

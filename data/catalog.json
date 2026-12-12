@@ -1,10 +1,10 @@
 {
   "source": "@Khazix0918",
   "timezone": "Asia/Shanghai",
-  "checked_at": "2026-12-12 08:30",
-  "newest_post_id": "2131543725612609580",
+  "checked_at": "2026-12-12 10:28",
+  "newest_post_id": "2131550044696527288",
   "oldest_post_id": "2010583610324140081",
-  "coverage_note": "覆盖公开接口可见的 @Khazix0918 非转发帖，时间范围 2026-01-12 13:24 至 2026-12-12 08:16（Asia/Shanghai）。共入库 925 条（已合并 80 条同一帖的编辑快照；原始抓取 918 条，此后按例行监控新增 88 条）。账号公开 tweet_count 约 981；对 2026-01-12 之前、以及转发（is:retweet）的搜索与时间线查询均返回空，差额可能来自转发、已删除帖或接口不可见的更早内容，不编造未拉到的帖。2026-01-12 至 2026-11-18 期间按月分页已翻到没有 next_token；用户时间线交叉核对补上了少量搜索遗漏。X Article 均已回填标题、preview 与 article id。2026-11-19 起按例行监控追加新帖。",
+  "coverage_note": "覆盖公开接口可见的 @Khazix0918 非转发帖，时间范围 2026-01-12 13:24 至 2026-12-12 08:41（Asia/Shanghai）。共入库 927 条（已合并 80 条同一帖的编辑快照；原始抓取 918 条，此后按例行监控新增 90 条）。账号公开 tweet_count 约 981；对 2026-01-12 之前、以及转发（is:retweet）的搜索与时间线查询均返回空，差额可能来自转发、已删除帖或接口不可见的更早内容，不编造未拉到的帖。2026-01-12 至 2026-11-18 期间按月分页已翻到没有 next_token；用户时间线交叉核对补上了少量搜索遗漏。X Article 均已回填标题、preview 与 article id。2026-11-19 起按例行监控追加新帖。",
   "taxonomy": {
     "forms": [
       {
@@ -68,14 +68,14 @@
   },
   "counts": {
     "by_form": {
-      "reply": 467,
+      "main": 242,
+      "reply": 468,
       "article": 200,
-      "main": 241,
       "note": 17
     },
     "by_topic": {
-      "creation": 28,
-      "model-review": 109,
+      "creation": 29,
+      "model-review": 110,
       "misc": 445,
       "tools": 166,
       "workflow": 73,
@@ -83,6 +83,23 @@
       "hiring": 11
     },
     "by_form_topic": {
+      "main": {
+        "creation": 12,
+        "workflow": 18,
+        "tools": 67,
+        "hiring": 9,
+        "model-review": 59,
+        "industry": 30,
+        "misc": 47
+      },
+      "reply": {
+        "model-review": 22,
+        "creation": 8,
+        "misc": 381,
+        "tools": 34,
+        "workflow": 18,
+        "industry": 5
+      },
       "article": {
         "model-review": 29,
         "tools": 65,
@@ -91,33 +108,40 @@
         "creation": 9,
         "hiring": 2
       },
-      "reply": {
-        "creation": 8,
-        "misc": 381,
-        "tools": 34,
-        "workflow": 18,
-        "model-review": 21,
-        "industry": 5
-      },
-      "main": {
-        "creation": 11,
-        "workflow": 18,
-        "tools": 67,
-        "hiring": 9,
-        "model-review": 59,
-        "industry": 30,
-        "misc": 47
-      },
       "note": {
         "misc": 17
       }
     },
-    "total": 925,
+    "total": 927,
     "articles": 200,
     "raw_fetched": 918,
     "edit_snapshots_collapsed": 80
   },
   "items": [
+    {
+      "id": "2131550044696527288",
+      "created_at_shanghai": "2026-12-12 08:41",
+      "form": "main",
+      "topic": "creation",
+      "topic_secondary": "model-review",
+      "title": "开始让GPT-6.3 Astra大人在用Blender跑《变形金刚》了...\n已经可以初见眉目了。\n感觉今晚就能看到一个由AI驱动传统建模方式做的，媲美当年迈克尔贝的变形金刚的变形视频了了。。。 https://t.co/Qd3pW7tJTx",
+      "summary": "开始让GPT-6.3 Astra大人在用Blender跑《变形金刚》了...\n已经可以初见眉目了。\n感觉今晚就能看到一个由AI驱动传统建模方式做的，媲美当年迈克尔贝的变形金刚的变形视频了了。。。 https://t.co/Qd3pW7tJTx",
+      "url": "https://x.com/Khazix0918/status/2131550044696527288",
+      "article_url": null,
+      "likes": 52
+    },
+    {
+      "id": "2131548555169190043",
+      "created_at_shanghai": "2026-12-12 08:35",
+      "form": "reply",
+      "topic": "model-review",
+      "topic_secondary": null,
+      "title": "@orion_knox 极强",
+      "summary": "回复 @orion_knox 在GPT-6.3 Astra实测长文下问写作情况怎么样、能讲人话了吗。他回：极强。",
+      "url": "https://x.com/Khazix0918/status/2131548555169190043",
+      "article_url": null,
+      "likes": 11
+    },
     {
       "id": "2131543725612609580",
       "created_at_shanghai": "2026-12-12 08:16",
