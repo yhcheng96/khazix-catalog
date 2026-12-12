@@ -1,0 +1,9 @@
+{
+  "post_id": "2131539379374240027",
+  "source_url": "https://x.com/Khazix0918/status/2131539379374240027",
+  "title": "@Fish8AI 干预了1次",
+  "content_text": "@Fish8AI 干预了1次",
+  "fetched_at": "2026-12-12 08:31 Asia/Shanghai",
+  "status": "complete",
+  "reason": "connectors/x getPostsByIds with post.fields including note_post and article. Used field=text. Evidence: note_tweet absent; note_post absent; article absent; text is the complete post. Replied-to post 2131539302740029914 not concatenated into content_text. edit_history_post_ids contains only this post id."
+}

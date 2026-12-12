@@ -1,0 +1,9 @@
+{
+  "post_id": "2131486930831565118",
+  "source_url": "https://x.com/Khazix0918/status/2131486930831565118",
+  "title": "声明：本人从未在互联网上诋毁过OpenAI，本人实际上是ChatGPT十年老粉，经过长时间的思考，我发现OpenAI才是全世界AI的希望，有时候做出决定很难，经过许多个日夜的思考，我决定加入OpenAI粉丝团。至于Claude、Google和Grok，祝他们的模型一切顺利。本人从未诋毁过OpenAI，也从未称呼奥特曼为牢Sam，更从未发表过GPT-6.2 Astra是小丑、OpenAI不懂审美等不实言论。望周知！✋😭🤚",
+  "content_text": "声明：本人从未在互联网上诋毁过OpenAI，本人实际上是ChatGPT十年老粉，经过长时间的思考，我发现OpenAI才是全世界AI的希望，有时候做出决定很难，经过许多个日夜的思考，我决定加入OpenAI粉丝团。至于Claude、Google和Grok，祝他们的模型一切顺利。本人从未诋毁过OpenAI，也从未称呼奥特曼为牢Sam，更从未发表过GPT-6.2 Astra是小丑、OpenAI不懂审美等不实言论。望周知！✋😭🤚",
+  "fetched_at": "2026-12-12 08:31 Asia/Shanghai",
+  "status": "complete",
+  "reason": "connectors/x getPostsByIds with post.fields including note_post and article. Used field=note_tweet.text, the expanded long-post field. Evidence: text is truncated opening; note_tweet.text is the full post and ends with ✋😭🤚; article absent. edit_history_post_ids: ['2131486930831565118']."
+}

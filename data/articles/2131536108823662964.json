@@ -1,0 +1,9 @@
+{
+  "post_id": "2131536108823662964",
+  "source_url": "https://x.com/Khazix0918/status/2131536108823662964",
+  "title": "以及GPT-6.3 Astra大人，花了两个小时，用Blender做出来的《流浪地球2》那经典的太空电梯特效... https://t.co/JC29Dq364v https://t.co/g0S9sgnba0",
+  "content_text": "以及GPT-6.3 Astra大人，花了两个小时，用Blender做出来的《流浪地球2》那经典的太空电梯特效... https://t.co/JC29Dq364v https://t.co/g0S9sgnba0",
+  "fetched_at": "2026-12-12 08:31 Asia/Shanghai",
+  "status": "complete",
+  "reason": "connectors/x getPostsByIds with post.fields including note_post and article. Used field=text. Evidence: note_tweet absent; note_post absent; article absent; text is the complete post. Quoted post 2131535183144996911 not concatenated into content_text. edit_history_post_ids contains only this post id. Trailing t.co media/link kept as returned in text; video transcript not stored as body."
+}

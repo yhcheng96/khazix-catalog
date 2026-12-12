@@ -1,10 +1,10 @@
 {
   "source": "@Khazix0918",
   "timezone": "Asia/Shanghai",
-  "checked_at": "2026-12-11 14:36",
-  "newest_post_id": "2131265896874389722",
+  "checked_at": "2026-12-12 08:30",
+  "newest_post_id": "2131543725612609580",
   "oldest_post_id": "2010583610324140081",
-  "coverage_note": "覆盖公开接口可见的 @Khazix0918 非转发帖，时间范围 2026-01-12 13:24 至 2026-12-11 13:52（Asia/Shanghai）。共入库 917 条（已合并 79 条同一帖的编辑快照；原始抓取 918 条，此后按例行监控新增 80 条）。账号公开 tweet_count 约 981；对 2026-01-12 之前、以及转发（is:retweet）的搜索与时间线查询均返回空，差额可能来自转发、已删除帖或接口不可见的更早内容，不编造未拉到的帖。2026-01-12 至 2026-11-18 期间按月分页已翻到没有 next_token；用户时间线交叉核对补上了少量搜索遗漏。X Article 均已回填标题、preview 与 article id。2026-11-19 起按例行监控追加新帖。",
+  "coverage_note": "覆盖公开接口可见的 @Khazix0918 非转发帖，时间范围 2026-01-12 13:24 至 2026-12-12 08:16（Asia/Shanghai）。共入库 925 条（已合并 80 条同一帖的编辑快照；原始抓取 918 条，此后按例行监控新增 88 条）。账号公开 tweet_count 约 981；对 2026-01-12 之前、以及转发（is:retweet）的搜索与时间线查询均返回空，差额可能来自转发、已删除帖或接口不可见的更早内容，不编造未拉到的帖。2026-01-12 至 2026-11-18 期间按月分页已翻到没有 next_token；用户时间线交叉核对补上了少量搜索遗漏。X Article 均已回填标题、preview 与 article id。2026-11-19 起按例行监控追加新帖。",
   "taxonomy": {
     "forms": [
       {
@@ -68,56 +68,152 @@
   },
   "counts": {
     "by_form": {
-      "article": 199,
-      "reply": 463,
-      "main": 239,
-      "note": 16
+      "reply": 467,
+      "article": 200,
+      "main": 241,
+      "note": 17
     },
     "by_topic": {
+      "creation": 28,
+      "model-review": 109,
+      "misc": 445,
       "tools": 166,
-      "misc": 443,
       "workflow": 73,
-      "model-review": 108,
       "industry": 93,
-      "hiring": 11,
-      "creation": 23
+      "hiring": 11
     },
     "by_form_topic": {
       "article": {
+        "model-review": 29,
         "tools": 65,
-        "model-review": 28,
         "workflow": 37,
         "industry": 58,
         "creation": 9,
         "hiring": 2
       },
       "reply": {
-        "misc": 380,
+        "creation": 8,
+        "misc": 381,
         "tools": 34,
         "workflow": 18,
         "model-review": 21,
-        "industry": 5,
-        "creation": 5
+        "industry": 5
       },
       "main": {
-        "tools": 67,
+        "creation": 11,
         "workflow": 18,
+        "tools": 67,
         "hiring": 9,
         "model-review": 59,
         "industry": 30,
-        "creation": 9,
         "misc": 47
       },
       "note": {
-        "misc": 16
+        "misc": 17
       }
     },
-    "total": 917,
-    "articles": 199,
+    "total": 925,
+    "articles": 200,
     "raw_fetched": 918,
-    "edit_snapshots_collapsed": 79
+    "edit_snapshots_collapsed": 80
   },
   "items": [
+    {
+      "id": "2131543725612609580",
+      "created_at_shanghai": "2026-12-12 08:16",
+      "form": "reply",
+      "topic": "creation",
+      "topic_secondary": "model-review",
+      "title": "@Mindhikers 没事，给AI大人一天的时间，持续模式跑到晚上看看。",
+      "summary": "回复 @Mindhikers 评价太空电梯那条比清明上河图强、但细节仍经不起推敲。他回：没事，给AI大人一天的时间，持续模式跑到晚上看看。",
+      "url": "https://x.com/Khazix0918/status/2131543725612609580",
+      "article_url": null,
+      "likes": 1
+    },
+    {
+      "id": "2131543712190837060",
+      "created_at_shanghai": "2026-12-12 08:16",
+      "form": "article",
+      "topic": "model-review",
+      "topic_secondary": "creation",
+      "title": "实测GPT-6.3 Astra，抱歉，这次我真的眩晕瘫坐了...",
+      "summary": "大周末的，本来准备睡觉了。",
+      "url": "https://x.com/Khazix0918/status/2131543712190837060",
+      "article_url": "https://x.com/i/article/2131542900769243136",
+      "likes": 43
+    },
+    {
+      "id": "2131539417450111297",
+      "created_at_shanghai": "2026-12-12 07:59",
+      "form": "reply",
+      "topic": "creation",
+      "topic_secondary": null,
+      "title": "@emmabrain2ts 他自己做的",
+      "summary": "回复 @emmabrain2ts 问配乐是一起生成还是后期加上去的。他回：他自己做的。",
+      "url": "https://x.com/Khazix0918/status/2131539417450111297",
+      "article_url": null,
+      "likes": 0
+    },
+    {
+      "id": "2131539379374240027",
+      "created_at_shanghai": "2026-12-12 07:59",
+      "form": "reply",
+      "topic": "creation",
+      "topic_secondary": null,
+      "title": "@Fish8AI 干预了1次",
+      "summary": "回复 @Fish8AI 问过程中完全不用干预吗。他回：干预了1次。",
+      "url": "https://x.com/Khazix0918/status/2131539379374240027",
+      "article_url": null,
+      "likes": 1
+    },
+    {
+      "id": "2131536108823662964",
+      "created_at_shanghai": "2026-12-12 07:46",
+      "form": "main",
+      "topic": "creation",
+      "topic_secondary": "model-review",
+      "title": "以及GPT-6.3 Astra大人，花了两个小时，用Blender做出来的《流浪地球2》那经典的太空电梯特效... https://t.co/JC29Dq364v https://t.co/g0S9sgnba0",
+      "summary": "以及GPT-6.3 Astra大人，花了两个小时，用Blender做出来的《流浪地球2》那经典的太空电梯特效... https://t.co/JC29Dq364v https://t.co/g0S9sgnba0",
+      "url": "https://x.com/Khazix0918/status/2131536108823662964",
+      "article_url": null,
+      "likes": 134
+    },
+    {
+      "id": "2131535183144996911",
+      "created_at_shanghai": "2026-12-12 07:42",
+      "form": "main",
+      "topic": "creation",
+      "topic_secondary": "model-review",
+      "title": "我的GPT-6.3 Astra花了3小时做出来的《清明上河图》世界...\n美的我想哭，而且还远远不是极限，还可以开着持续模式继续迭代...\n这次我真的眩晕瘫坐了... https://t.co/3JSPejVXDv",
+      "summary": "我的GPT-6.3 Astra花了3小时做出来的《清明上河图》世界...\n美的我想哭，而且还远远不是极限，还可以开着持续模式继续迭代...\n这次我真的眩晕瘫坐了... https://t.co/3JSPejVXDv",
+      "url": "https://x.com/Khazix0918/status/2131535183144996911",
+      "article_url": null,
+      "likes": 173
+    },
+    {
+      "id": "2131486930831565118",
+      "created_at_shanghai": "2026-12-12 04:31",
+      "form": "note",
+      "topic": "misc",
+      "topic_secondary": null,
+      "title": "声明：本人从未在互联网上诋毁过OpenAI，本人实际上是ChatGPT十年老粉，经过长时间的思考，我发现OpenAI才是全世界AI的希望，有时候做出决定很难，经过许多个日夜的思考，我决定加入OpenAI粉丝团。至于Claude、Google和Grok，祝他们的模型一切顺利。本人从未诋毁过OpenAI，也从未称呼奥特曼为牢Sam，更从未发表过GPT-6.2 Astra是小丑、OpenAI不懂审美等不实言论。望周知！✋😭🤚",
+      "summary": "声明：本人从未在互联网上诋毁过OpenAI，本人实际上是ChatGPT十年老粉，经过长时间的思考，我发现OpenAI才是全世界AI的希望，有时候做出决定很难，经过许多个日夜的思考，我决定加入OpenAI粉丝团。至于Claude、Google和Grok，祝他们的模型一切顺利。本人从未诋毁过OpenAI，也从未称呼奥特曼为牢Sam，更从未发表过GPT-6.2 Astra是小丑、OpenAI不懂审美等不实言论。望周知！✋😭🤚",
+      "url": "https://x.com/Khazix0918/status/2131486930831565118",
+      "article_url": null,
+      "likes": 395
+    },
+    {
+      "id": "2131388115067793897",
+      "created_at_shanghai": "2026-12-11 21:58",
+      "form": "reply",
+      "topic": "misc",
+      "topic_secondary": null,
+      "title": "@Ni_Agent 感动了，谢谢你！",
+      "summary": "回复 @Ni_Agent 说从接触AI开始一直坚持读卡神的每一篇长文、帮助很大以至于想着蒸馏他。他回：感动了，谢谢你！",
+      "url": "https://x.com/Khazix0918/status/2131388115067793897",
+      "article_url": null,
+      "likes": 2
+    },
     {
       "id": "2131265896874389722",
       "created_at_shanghai": "2026-12-11 13:52",

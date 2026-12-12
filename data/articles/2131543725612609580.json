@@ -1,0 +1,9 @@
+{
+  "post_id": "2131543725612609580",
+  "source_url": "https://x.com/Khazix0918/status/2131543725612609580",
+  "title": "@Mindhikers 没事，给AI大人一天的时间，持续模式跑到晚上看看。",
+  "content_text": "@Mindhikers 没事，给AI大人一天的时间，持续模式跑到晚上看看。",
+  "fetched_at": "2026-12-12 08:31 Asia/Shanghai",
+  "status": "complete",
+  "reason": "connectors/x getPostsByIds with post.fields including note_post and article. Used field=text. Evidence: note_tweet absent; note_post absent; article absent; text is the complete post. Replied-to post 2131541936607781254 not concatenated into content_text. edit_history_post_ids contains only this post id."
+}

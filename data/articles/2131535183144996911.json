@@ -1,0 +1,9 @@
+{
+  "post_id": "2131535183144996911",
+  "source_url": "https://x.com/Khazix0918/status/2131535183144996911",
+  "title": "我的GPT-6.3 Astra花了3小时做出来的《清明上河图》世界...\n美的我想哭，而且还远远不是极限，还可以开着持续模式继续迭代...\n这次我真的眩晕瘫坐了... https://t.co/3JSPejVXDv",
+  "content_text": "我的GPT-6.3 Astra花了3小时做出来的《清明上河图》世界...\n美的我想哭，而且还远远不是极限，还可以开着持续模式继续迭代...\n这次我真的眩晕瘫坐了... https://t.co/3JSPejVXDv",
+  "fetched_at": "2026-12-12 08:31 Asia/Shanghai",
+  "status": "complete",
+  "reason": "connectors/x getPostsByIds with post.fields including note_post and article. Used field=text. Evidence: note_tweet absent; note_post absent; article absent; text is the complete post. Final edited version; edit_history_post_ids ['2131535026512863362', '2131535183144996911']; earlier snapshot not cataloged separately. Trailing t.co media/link kept as returned in text; video transcript not stored as body."
+}
