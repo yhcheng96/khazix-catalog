@@ -1,0 +1,9 @@
+{
+  "post_id": "2131672165850484963",
+  "source_url": "https://x.com/Khazix0918/status/2131672165850484963",
+  "title": "@corinthe948 跑blender啊",
+  "content_text": "@corinthe948 跑blender啊",
+  "fetched_at": "2026-12-12 20:36 Asia/Shanghai",
+  "status": "complete",
+  "reason": "connectors/x getPostsByIds with post.fields including note_post, article and display_text_range. Used field=text. Evidence: note_tweet absent; note_post absent; article absent; text is the complete reply as returned, including the leading mention. Replied-to post 2131671525971620222 (@corinthe948) not concatenated into content_text. edit_history_post_ids contains only this post id."
+}

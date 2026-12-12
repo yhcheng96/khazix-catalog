@@ -1,0 +1,9 @@
+{
+  "post_id": "2131672090239766664",
+  "source_url": "https://x.com/Khazix0918/status/2131672090239766664",
+  "title": "@flowerCrystal1 跑建模和渲染，128G的统一内存极其舒服",
+  "content_text": "@flowerCrystal1 跑建模和渲染，128G的统一内存极其舒服",
+  "fetched_at": "2026-12-12 20:36 Asia/Shanghai",
+  "status": "complete",
+  "reason": "connectors/x getPostsByIds with post.fields including note_post, article and display_text_range. Used field=text. Evidence: note_tweet absent; note_post absent; article absent; text is the complete reply as returned, including the leading mention. Replied-to post 2131671351471509871 (@flowerCrystal1) not concatenated into content_text. edit_history_post_ids contains only this post id."
+}

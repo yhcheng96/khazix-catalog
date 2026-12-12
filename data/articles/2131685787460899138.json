@@ -1,0 +1,9 @@
+{
+  "post_id": "2131685787460899138",
+  "source_url": "https://x.com/Khazix0918/status/2131685787460899138",
+  "title": "@cmike33992940 要的是显存，不是内存，我跑 Blender。",
+  "content_text": "@cmike33992940 要的是显存，不是内存，我跑 Blender。",
+  "fetched_at": "2026-12-12 20:36 Asia/Shanghai",
+  "status": "complete",
+  "reason": "connectors/x getPostsByIds with post.fields including note_post, article and display_text_range. Used field=text. Evidence: note_tweet absent; note_post absent; article absent; text is the complete reply as returned, including the leading mention. Replied-to post 2131674693958566240 (@cmike33992940) not concatenated into content_text. edit_history_post_ids contains only this post id."
+}

@@ -1,0 +1,9 @@
+{
+  "post_id": "2131669139999891918",
+  "source_url": "https://x.com/Khazix0918/status/2131669139999891918",
+  "title": "限制 GPT-6.3 Astra 大人痛快的发挥自己的能力的瓶颈，头一回卡在了硬件上，爆了一天的内存了，为了做出好的效果，忍无可忍，直接下单了一台 128G 的 MacStudio，一会接着干... https://t.co/q5mHjmuJIO",
+  "content_text": "限制 GPT-6.3 Astra 大人痛快的发挥自己的能力的瓶颈，头一回卡在了硬件上，爆了一天的内存了，为了做出好的效果，忍无可忍，直接下单了一台 128G 的 MacStudio，一会接着干... https://t.co/q5mHjmuJIO",
+  "fetched_at": "2026-12-12 20:36 Asia/Shanghai",
+  "status": "complete",
+  "reason": "connectors/x getPostsByIds with post.fields including note_post, article and display_text_range. Used field=text. Evidence: note_tweet absent; note_post absent; article absent; display_text_range [0, 99] covers the text; text is the complete post, and the trailing '...' is the author's own ellipsis. Trailing t.co media link kept as returned in text; image OCR not stored as body. edit_history_post_ids contains only this post id."
+}

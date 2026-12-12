@@ -1,10 +1,10 @@
 {
   "source": "@Khazix0918",
   "timezone": "Asia/Shanghai",
-  "checked_at": "2026-12-12 10:28",
-  "newest_post_id": "2131550044696527288",
+  "checked_at": "2026-12-12 20:36",
+  "newest_post_id": "2131685787460899138",
   "oldest_post_id": "2010583610324140081",
-  "coverage_note": "覆盖公开接口可见的 @Khazix0918 非转发帖，时间范围 2026-01-12 13:24 至 2026-12-12 08:41（Asia/Shanghai）。共入库 927 条（已合并 80 条同一帖的编辑快照；原始抓取 918 条，此后按例行监控新增 90 条）。账号公开 tweet_count 约 981；对 2026-01-12 之前、以及转发（is:retweet）的搜索与时间线查询均返回空，差额可能来自转发、已删除帖或接口不可见的更早内容，不编造未拉到的帖。2026-01-12 至 2026-11-18 期间按月分页已翻到没有 next_token；用户时间线交叉核对补上了少量搜索遗漏。X Article 均已回填标题、preview 与 article id。2026-11-19 起按例行监控追加新帖。",
+  "coverage_note": "覆盖公开接口可见的 @Khazix0918 非转发帖，时间范围 2026-01-12 13:24 至 2026-12-12 17:41（Asia/Shanghai）。共入库 933 条（已合并 80 条同一帖的编辑快照；原始抓取 918 条，此后按例行监控新增 96 条）。账号公开 tweet_count 约 981；对 2026-01-12 之前、以及转发（is:retweet）的搜索与时间线查询均返回空，差额可能来自转发、已删除帖或接口不可见的更早内容，不编造未拉到的帖。2026-01-12 至 2026-11-18 期间按月分页已翻到没有 next_token；用户时间线交叉核对补上了少量搜索遗漏。X Article 均已回填标题、preview 与 article id。2026-11-19 起按例行监控追加新帖。",
   "taxonomy": {
     "forms": [
       {
@@ -68,37 +68,37 @@
   },
   "counts": {
     "by_form": {
-      "main": 242,
-      "reply": 468,
+      "reply": 473,
+      "main": 243,
       "article": 200,
       "note": 17
     },
     "by_topic": {
-      "creation": 29,
+      "creation": 33,
+      "misc": 447,
       "model-review": 110,
-      "misc": 445,
       "tools": 166,
       "workflow": 73,
       "industry": 93,
       "hiring": 11
     },
     "by_form_topic": {
+      "reply": {
+        "creation": 11,
+        "misc": 383,
+        "model-review": 22,
+        "tools": 34,
+        "workflow": 18,
+        "industry": 5
+      },
       "main": {
-        "creation": 12,
+        "creation": 13,
         "workflow": 18,
         "tools": 67,
         "hiring": 9,
         "model-review": 59,
         "industry": 30,
         "misc": 47
-      },
-      "reply": {
-        "model-review": 22,
-        "creation": 8,
-        "misc": 381,
-        "tools": 34,
-        "workflow": 18,
-        "industry": 5
       },
       "article": {
         "model-review": 29,
@@ -112,12 +112,84 @@
         "misc": 17
       }
     },
-    "total": 927,
+    "total": 933,
     "articles": 200,
     "raw_fetched": 918,
     "edit_snapshots_collapsed": 80
   },
   "items": [
+    {
+      "id": "2131685787460899138",
+      "created_at_shanghai": "2026-12-12 17:41",
+      "form": "reply",
+      "topic": "creation",
+      "topic_secondary": null,
+      "title": "@cmike33992940 要的是显存，不是内存，我跑 Blender。",
+      "summary": "回复 @cmike33992940 建议直接装一台 Linux 主机、内存可以更大、上到 1024G 都不是问题。他回：要的是显存，不是内存，我跑 Blender。",
+      "url": "https://x.com/Khazix0918/status/2131685787460899138",
+      "article_url": null,
+      "likes": 4
+    },
+    {
+      "id": "2131685629994152265",
+      "created_at_shanghai": "2026-12-12 17:40",
+      "form": "reply",
+      "topic": "misc",
+      "topic_secondary": null,
+      "title": "@Koekeshian 硬盘可以扩，主要是苹果的硬盘加价实在是太狠了，感觉有点智商税了。。。。",
+      "summary": "回复 @Koekeshian 说硬盘少了。他回：硬盘可以扩，主要是苹果的硬盘加价实在是太狠了，感觉有点智商税了。。。。",
+      "url": "https://x.com/Khazix0918/status/2131685629994152265",
+      "article_url": null,
+      "likes": 2
+    },
+    {
+      "id": "2131685329266704730",
+      "created_at_shanghai": "2026-12-12 17:39",
+      "form": "reply",
+      "topic": "misc",
+      "topic_secondary": null,
+      "title": "@Nenlyonis 早知道听你的，早买早好了😭",
+      "summary": "回复 @Nenlyonis 说「知道我为什么要买128G内存了吧（doge」。他回：早知道听你的，早买早好了😭",
+      "url": "https://x.com/Khazix0918/status/2131685329266704730",
+      "article_url": null,
+      "likes": 6
+    },
+    {
+      "id": "2131672165850484963",
+      "created_at_shanghai": "2026-12-12 16:47",
+      "form": "reply",
+      "topic": "creation",
+      "topic_secondary": null,
+      "title": "@corinthe948 跑blender啊",
+      "summary": "回复 @corinthe948 问为什么云端的模型还需要这么强大的电脑配置。他回：跑blender啊",
+      "url": "https://x.com/Khazix0918/status/2131672165850484963",
+      "article_url": null,
+      "likes": 44
+    },
+    {
+      "id": "2131672090239766664",
+      "created_at_shanghai": "2026-12-12 16:46",
+      "form": "reply",
+      "topic": "creation",
+      "topic_secondary": null,
+      "title": "@flowerCrystal1 跑建模和渲染，128G的统一内存极其舒服",
+      "summary": "回复 @flowerCrystal1 问不需要本地部署为什么还需要这么大内存。他回：跑建模和渲染，128G的统一内存极其舒服",
+      "url": "https://x.com/Khazix0918/status/2131672090239766664",
+      "article_url": null,
+      "likes": 15
+    },
+    {
+      "id": "2131669139999891918",
+      "created_at_shanghai": "2026-12-12 16:35",
+      "form": "main",
+      "topic": "creation",
+      "topic_secondary": "model-review",
+      "title": "限制 GPT-6.3 Astra 大人痛快的发挥自己的能力的瓶颈，头一回卡在了硬件上，爆了一天的内存了，为了做出好的效果，忍无可忍，直接下单了一台 128G 的 MacStudio，一会接着干... https://t.co/q5mHjmuJIO",
+      "summary": "限制 GPT-6.3 Astra 大人痛快的发挥自己的能力的瓶颈，头一回卡在了硬件上，爆了一天的内存了，为了做出好的效果，忍无可忍，直接下单了一台 128G 的 MacStudio，一会接着干... https://t.co/q5mHjmuJIO",
+      "url": "https://x.com/Khazix0918/status/2131669139999891918",
+      "article_url": null,
+      "likes": 534
+    },
     {
       "id": "2131550044696527288",
       "created_at_shanghai": "2026-12-12 08:41",

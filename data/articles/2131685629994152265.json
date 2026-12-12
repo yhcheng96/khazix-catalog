@@ -1,0 +1,9 @@
+{
+  "post_id": "2131685629994152265",
+  "source_url": "https://x.com/Khazix0918/status/2131685629994152265",
+  "title": "@Koekeshian 硬盘可以扩，主要是苹果的硬盘加价实在是太狠了，感觉有点智商税了。。。。",
+  "content_text": "@Koekeshian 硬盘可以扩，主要是苹果的硬盘加价实在是太狠了，感觉有点智商税了。。。。",
+  "fetched_at": "2026-12-12 20:36 Asia/Shanghai",
+  "status": "complete",
+  "reason": "connectors/x getPostsByIds with post.fields including note_post, article and display_text_range. Used field=text. Evidence: note_tweet absent; note_post absent; article absent; text is the complete reply as returned, including the leading mention. Replied-to post 2131669786887323717 (@Koekeshian) not concatenated into content_text. edit_history_post_ids contains only this post id."
+}
