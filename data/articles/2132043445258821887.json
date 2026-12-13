@@ -1,0 +1,9 @@
+{
+  "post_id": "2132043445258821887",
+  "source_url": "https://x.com/Khazix0918/status/2132043445258821887",
+  "title": "@caravfxaigc 想起了当时影视行业还有个好玩的做法，比如我的拍摄基地是在北京附近的一个地方，后期是在北京做，我一天拍完的素材量比如说是 1 PB，那我最快的速度其实不是用网传，而是直接拉个货车，把我所有的存储直接拉到北京去，这样最快。。。。",
+  "fetched_at": "2026-12-13 20:32 Asia/Shanghai",
+  "content_text": "@caravfxaigc 想起了当时影视行业还有个好玩的做法，比如我的拍摄基地是在北京附近的一个地方，后期是在北京做，我一天拍完的素材量比如说是 1 PB，那我最快的速度其实不是用网传，而是直接拉个货车，把我所有的存储直接拉到北京去，这样最快。。。。",
+  "status": "complete",
+  "reason": "connectors/x getPostsByIds post.fields incl. note_post; used field=text (no long-post field present, text is the whole post). Quoted posts, replied-to posts and thread continuations not concatenated."
+}

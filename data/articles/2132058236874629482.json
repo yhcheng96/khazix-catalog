@@ -1,0 +1,9 @@
+{
+  "post_id": "2132058236874629482",
+  "source_url": "https://x.com/Khazix0918/status/2132058236874629482",
+  "title": "一个是 Agent 的适配性，windows 对 Agent 的适配实在是太屎了，二是几乎都是 Blender，是可以用内存换显存，但是预览和渲染速度都差太多了，Agent 又跟提 PR 一样，在迭代过程中会提无数的渲染预览，极其零碎，所以整体反而直接爆了。综合考虑，我在有一台 RTX Spark 和一台 5080 的情况下，依然选择上了 Mac Studio",
+  "fetched_at": "2026-12-13 20:32 Asia/Shanghai",
+  "content_text": "一个是 Agent 的适配性，windows 对 Agent 的适配实在是太屎了，二是几乎都是 Blender，是可以用内存换显存，但是预览和渲染速度都差太多了，Agent 又跟提 PR 一样，在迭代过程中会提无数的渲染预览，极其零碎，所以整体反而直接爆了。综合考虑，我在有一台 RTX Spark 和一台 5080 的情况下，依然选择上了 Mac Studio",
+  "status": "complete",
+  "reason": "connectors/x getPostsByIds post.fields incl. note_post; used field=note_tweet.text (full long-post text). Quoted posts, replied-to posts and thread continuations not concatenated."
+}

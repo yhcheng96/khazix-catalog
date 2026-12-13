@@ -1,0 +1,9 @@
+{
+  "post_id": "2132038858628096003",
+  "source_url": "https://x.com/Khazix0918/status/2132038858628096003",
+  "title": "这两天真的兴奋到睡不着觉，感觉又回到了 18 年第一次用 C4D 的时光。\n那时候，我自己徒手建模然后本地渲染，做一个不到 10 秒的 3D 片子，全流程都得一个月起步，那时候，我还只有一张 1060Ti 的显卡。\n那也是第一次感受到，创作时硬件的制衡，我一直想，如果有一张 1080 的卡，我肯定会起飞的。\n可也在那时候，是我觉得我是创作欲最爆棚的时候，每天都不想睡觉，每一天都想创作。\n如今，好像又回到了 8 年前，一切都没有变，可好像，一切又都变了。\n真是，伟大的时代。",
+  "fetched_at": "2026-12-13 20:32 Asia/Shanghai",
+  "content_text": "这两天真的兴奋到睡不着觉，感觉又回到了 18 年第一次用 C4D 的时光。\n那时候，我自己徒手建模然后本地渲染，做一个不到 10 秒的 3D 片子，全流程都得一个月起步，那时候，我还只有一张 1060Ti 的显卡。\n那也是第一次感受到，创作时硬件的制衡，我一直想，如果有一张 1080 的卡，我肯定会起飞的。\n可也在那时候，是我觉得我是创作欲最爆棚的时候，每天都不想睡觉，每一天都想创作。\n如今，好像又回到了 8 年前，一切都没有变，可好像，一切又都变了。\n真是，伟大的时代。",
+  "status": "complete",
+  "reason": "connectors/x getPostsByIds post.fields incl. note_post; used field=note_tweet.text (full long-post text). Quoted posts, replied-to posts and thread continuations not concatenated."
+}

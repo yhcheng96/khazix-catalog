@@ -1,0 +1,9 @@
+{
+  "post_id": "2132039919975727147",
+  "source_url": "https://x.com/Khazix0918/status/2132039919975727147",
+  "title": "@Ewinssss38044 那我还不如直接再租两张 5090...5090 一天只需要 70 块 emmm",
+  "fetched_at": "2026-12-13 20:32 Asia/Shanghai",
+  "content_text": "@Ewinssss38044 那我还不如直接再租两张 5090...5090 一天只需要 70 块 emmm",
+  "status": "complete",
+  "reason": "connectors/x getPostsByIds post.fields incl. note_post; used field=text (no long-post field present, text is the whole post). Quoted posts, replied-to posts and thread continuations not concatenated."
+}

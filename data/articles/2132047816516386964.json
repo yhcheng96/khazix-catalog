@@ -1,0 +1,9 @@
+{
+  "post_id": "2132047816516386964",
+  "source_url": "https://x.com/Khazix0918/status/2132047816516386964",
+  "title": "@Mulight 台式机反而有点问题，因为在做 3D 的时候，很多时候卡的是显存。Windows 体系里边的显存都太少了，像我的 5080 只有 16G，是完全不够用的。这个时候反而是 Mac 的统一内存会更香，并且系统也是 Agent 的最优解。",
+  "fetched_at": "2026-12-13 20:32 Asia/Shanghai",
+  "content_text": "@Mulight 台式机反而有点问题，因为在做 3D 的时候，很多时候卡的是显存。Windows 体系里边的显存都太少了，像我的 5080 只有 16G，是完全不够用的。这个时候反而是 Mac 的统一内存会更香，并且系统也是 Agent 的最优解。",
+  "status": "complete",
+  "reason": "connectors/x getPostsByIds post.fields incl. note_post; used field=text (no long-post field present, text is the whole post). Quoted posts, replied-to posts and thread continuations not concatenated."
+}

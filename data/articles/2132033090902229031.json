@@ -1,0 +1,9 @@
+{
+  "post_id": "2132033090902229031",
+  "source_url": "https://x.com/Khazix0918/status/2132033090902229031",
+  "title": "为了给 GPT-6.3 Astra 大人做 3D 和渲染，已经给了这么多卡了，渲染现在勉强能跟上 GPT 大人的进度，但是又卡存储了，被迫又买了 4T 的固态。。。\n很多人问我为啥不用渲染农场，因为根本没法用，GPT 大人用渲染的节点实在太碎了....只能自己搞卡还方便点 https://t.co/qA4YvkepdI",
+  "fetched_at": "2026-12-13 20:32 Asia/Shanghai",
+  "content_text": "为了给 GPT-6.3 Astra 大人做 3D 和渲染，已经给了这么多卡了，渲染现在勉强能跟上 GPT 大人的进度，但是又卡存储了，被迫又买了 4T 的固态。。。\n很多人问我为啥不用渲染农场，因为根本没法用，GPT 大人用渲染的节点实在太碎了....只能自己搞卡还方便点 https://t.co/qA4YvkepdI",
+  "status": "complete",
+  "reason": "connectors/x getPostsByIds post.fields incl. note_post; used field=text (no long-post field present, text is the whole post). Quoted posts, replied-to posts and thread continuations not concatenated."
+}

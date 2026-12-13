@@ -1,0 +1,9 @@
+{
+  "post_id": "2132047335542935632",
+  "source_url": "https://x.com/Khazix0918/status/2132047335542935632",
+  "title": "@dashen_wang 主要是有大量的极速读写需求，所以还是用雷 P5 去搭一个固态，这样方便去调用，后面我打算再搞一个 16T 的机械硬盘，单独拿来存一些低频的备份数据。",
+  "fetched_at": "2026-12-13 20:32 Asia/Shanghai",
+  "content_text": "@dashen_wang 主要是有大量的极速读写需求，所以还是用雷 P5 去搭一个固态，这样方便去调用，后面我打算再搞一个 16T 的机械硬盘，单独拿来存一些低频的备份数据。",
+  "status": "complete",
+  "reason": "connectors/x getPostsByIds post.fields incl. note_post; used field=text (no long-post field present, text is the whole post). Quoted posts, replied-to posts and thread continuations not concatenated."
+}

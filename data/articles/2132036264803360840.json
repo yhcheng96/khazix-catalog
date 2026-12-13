@@ -1,0 +1,9 @@
+{
+  "post_id": "2132036264803360840",
+  "source_url": "https://x.com/Khazix0918/status/2132036264803360840",
+  "title": "@huangtomn 自己写个简单的调度规则啊，然后 GPT 自己扩展然后自主去调用，保证算力使用最优就行了",
+  "fetched_at": "2026-12-13 20:32 Asia/Shanghai",
+  "content_text": "@huangtomn 自己写个简单的调度规则啊，然后 GPT 自己扩展然后自主去调用，保证算力使用最优就行了",
+  "status": "complete",
+  "reason": "connectors/x getPostsByIds post.fields incl. note_post; used field=text (no long-post field present, text is the whole post). Quoted posts, replied-to posts and thread continuations not concatenated."
+}

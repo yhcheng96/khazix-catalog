@@ -1,10 +1,10 @@
 {
   "source": "@Khazix0918",
   "timezone": "Asia/Shanghai",
-  "checked_at": "2026-12-13 08:35",
-  "newest_post_id": "2131743773319475518",
+  "checked_at": "2026-12-13 20:33",
+  "newest_post_id": "2132063544149700741",
   "oldest_post_id": "2010583610324140081",
-  "coverage_note": "覆盖公开接口可见的 @Khazix0918 非转发帖，时间范围 2026-01-12 13:24 至 2026-12-12 21:31（Asia/Shanghai）。共入库 936 条（已合并 80 条同一帖的编辑快照；原始抓取 918 条，此后按例行监控新增 99 条）。账号公开 tweet_count 约 981；对 2026-01-12 之前、以及转发（is:retweet）的搜索与时间线查询均返回空，差额可能来自转发、已删除帖或接口不可见的更早内容，不编造未拉到的帖。2026-01-12 至 2026-11-18 期间按月分页已翻到没有 next_token；用户时间线交叉核对补上了少量搜索遗漏。X Article 均已回填标题、preview 与 article id。2026-11-19 起按例行监控追加新帖。",
+  "coverage_note": "覆盖公开接口可见的 @Khazix0918 非转发帖，时间范围 2026-01-12 13:24 至 2026-12-13 18:42（Asia/Shanghai）。共入库 950 条（已合并 80 条同一帖的编辑快照；原始抓取 918 条，此后按例行监控新增 113 条）。账号公开 tweet_count 约 981；对 2026-01-12 之前、以及转发（is:retweet）的搜索与时间线查询均返回空，差额可能来自转发、已删除帖或接口不可见的更早内容，不编造未拉到的帖。2026-01-12 至 2026-11-18 期间按月分页已翻到没有 next_token；用户时间线交叉核对补上了少量搜索遗漏。X Article 均已回填标题、preview 与 article id。2026-11-19 起按例行监控追加新帖。",
   "taxonomy": {
     "forms": [
       {
@@ -68,37 +68,37 @@
   },
   "counts": {
     "by_form": {
-      "main": 245,
-      "reply": 474,
+      "reply": 485,
+      "main": 248,
       "article": 200,
       "note": 17
     },
     "by_topic": {
-      "creation": 36,
-      "misc": 447,
+      "workflow": 75,
+      "creation": 41,
+      "misc": 454,
       "model-review": 110,
       "tools": 166,
-      "workflow": 73,
       "industry": 93,
       "hiring": 11
     },
     "by_form_topic": {
+      "reply": {
+        "workflow": 20,
+        "creation": 14,
+        "misc": 390,
+        "model-review": 22,
+        "tools": 34,
+        "industry": 5
+      },
       "main": {
-        "creation": 15,
+        "creation": 18,
         "workflow": 18,
         "tools": 67,
         "hiring": 9,
         "model-review": 59,
         "industry": 30,
         "misc": 47
-      },
-      "reply": {
-        "creation": 12,
-        "misc": 383,
-        "model-review": 22,
-        "tools": 34,
-        "workflow": 18,
-        "industry": 5
       },
       "article": {
         "model-review": 29,
@@ -112,12 +112,180 @@
         "misc": 17
       }
     },
-    "total": 936,
+    "total": 950,
     "articles": 200,
     "raw_fetched": 918,
     "edit_snapshots_collapsed": 80
   },
   "items": [
+    {
+      "id": "2132063544149700741",
+      "created_at_shanghai": "2026-12-13 18:42",
+      "form": "reply",
+      "topic": "workflow",
+      "topic_secondary": null,
+      "title": "@Mulight 是的，oc 的质量是无敌的，至今依然是我觉得最牛逼的渲染器。。。这三个片子做完了下一步，我可能就会去探索看看怎么 用 Agent 驱动blender+oc 的工作流了",
+      "summary": "回复 @Mulight：是的，oc 的质量是无敌的，至今依然是我觉得最牛逼的渲染器。。。这三个片子做完了下一步，我可能就会去探索看看怎么 用 Agent 驱动blender+oc 的工作流了",
+      "url": "https://x.com/Khazix0918/status/2132063544149700741",
+      "article_url": null,
+      "likes": 1
+    },
+    {
+      "id": "2132058236874629482",
+      "created_at_shanghai": "2026-12-13 18:21",
+      "form": "reply",
+      "topic": "creation",
+      "topic_secondary": null,
+      "title": "一个是 Agent 的适配性，windows 对 Agent 的适配实在是太屎了，二是几乎都是 Blender，是可以用内存换显存，但是预览和渲染速度都差太多了，Agent 又跟提 PR 一样，在迭代过程中会提无数的渲染预览，极其零碎，所以整体反而直接爆了。综合考虑，我在有一台 RTX Spark 和一台 5080 的情况下，依然选择上了 Mac Studio",
+      "summary": "回复：一个是 Agent 的适配性，windows 对 Agent 的适配实在是太屎了，二是几乎都是 Blender，是可以用内存换显存，但是预览和渲染速度都差太多了，Agent 又跟提 PR 一样，在迭代过程中会提无数的渲染预览，极其零碎，所以整体反而直接爆了。综合考虑，我在有一台 RTX Spark 和一台 5080 的…",
+      "url": "https://x.com/Khazix0918/status/2132058236874629482",
+      "article_url": null,
+      "likes": 1
+    },
+    {
+      "id": "2132052702209425580",
+      "created_at_shanghai": "2026-12-13 17:59",
+      "form": "main",
+      "topic": "creation",
+      "topic_secondary": null,
+      "title": "我用 GPT-6.3 Astra 大人重建圆明园的影片的冰山一角：\n图 1：左边是渲染静帧，右边是实拍。\n图 2： 海晏堂十二铜首。\n我不敢想象最终成片的质量。。。 https://t.co/jwUe0YT0DI",
+      "summary": "我用 GPT-6.3 Astra 大人重建圆明园的影片的冰山一角：\n图 1：左边是渲染静帧，右边是实拍。\n图 2： 海晏堂十二铜首。\n我不敢想象最终成片的质量。。。 https://t.co/jwUe0YT0DI",
+      "url": "https://x.com/Khazix0918/status/2132052702209425580",
+      "article_url": null,
+      "likes": 117
+    },
+    {
+      "id": "2132047816516386964",
+      "created_at_shanghai": "2026-12-13 17:39",
+      "form": "reply",
+      "topic": "misc",
+      "topic_secondary": null,
+      "title": "@Mulight 台式机反而有点问题，因为在做 3D 的时候，很多时候卡的是显存。Windows 体系里边的显存都太少了，像我的 5080 只有 16G，是完全不够用的。这个时候反而是 Mac 的统一内存会更香，并且系统也是 Agent 的最优解。",
+      "summary": "回复 @Mulight：台式机反而有点问题，因为在做 3D 的时候，很多时候卡的是显存。Windows 体系里边的显存都太少了，像我的 5080 只有 16G，是完全不够用的。这个时候反而是 Mac 的统一内存会更香，并且系统也是 Agent 的最优解。",
+      "url": "https://x.com/Khazix0918/status/2132047816516386964",
+      "article_url": null,
+      "likes": 2
+    },
+    {
+      "id": "2132047518678802623",
+      "created_at_shanghai": "2026-12-13 17:38",
+      "form": "reply",
+      "topic": "misc",
+      "topic_secondary": null,
+      "title": "@FuSheng_0306 买的贼开心哈哈哈哈哈哈😂",
+      "summary": "回复 @FuSheng_0306：买的贼开心哈哈哈哈哈哈😂",
+      "url": "https://x.com/Khazix0918/status/2132047518678802623",
+      "article_url": null,
+      "likes": 0
+    },
+    {
+      "id": "2132047335542935632",
+      "created_at_shanghai": "2026-12-13 17:37",
+      "form": "reply",
+      "topic": "misc",
+      "topic_secondary": null,
+      "title": "@dashen_wang 主要是有大量的极速读写需求，所以还是用雷 P5 去搭一个固态，这样方便去调用，后面我打算再搞一个 16T 的机械硬盘，单独拿来存一些低频的备份数据。",
+      "summary": "回复 @dashen_wang：主要是有大量的极速读写需求，所以还是用雷 P5 去搭一个固态，这样方便去调用，后面我打算再搞一个 16T 的机械硬盘，单独拿来存一些低频的备份数据。",
+      "url": "https://x.com/Khazix0918/status/2132047335542935632",
+      "article_url": null,
+      "likes": 2
+    },
+    {
+      "id": "2132043445258821887",
+      "created_at_shanghai": "2026-12-13 17:22",
+      "form": "reply",
+      "topic": "misc",
+      "topic_secondary": "industry",
+      "title": "@caravfxaigc 想起了当时影视行业还有个好玩的做法，比如我的拍摄基地是在北京附近的一个地方，后期是在北京做，我一天拍完的素材量比如说是 1 PB，那我最快的速度其实不是用网传，而是直接拉个货车，把我所有的存储直接拉到北京去，这样最快。。。。",
+      "summary": "回复 @caravfxaigc：想起了当时影视行业还有个好玩的做法，比如我的拍摄基地是在北京附近的一个地方，后期是在北京做，我一天拍完的素材量比如说是 1 PB，那我最快的速度其实不是用网传，而是直接拉个货车，把我所有的存储直接拉到北京去，这样最快。。。。",
+      "url": "https://x.com/Khazix0918/status/2132043445258821887",
+      "article_url": null,
+      "likes": 10
+    },
+    {
+      "id": "2132039919975727147",
+      "created_at_shanghai": "2026-12-13 17:08",
+      "form": "reply",
+      "topic": "misc",
+      "topic_secondary": null,
+      "title": "@Ewinssss38044 那我还不如直接再租两张 5090...5090 一天只需要 70 块 emmm",
+      "summary": "回复 @Ewinssss38044：那我还不如直接再租两张 5090...5090 一天只需要 70 块 emmm",
+      "url": "https://x.com/Khazix0918/status/2132039919975727147",
+      "article_url": null,
+      "likes": 3
+    },
+    {
+      "id": "2132039704891764915",
+      "created_at_shanghai": "2026-12-13 17:07",
+      "form": "reply",
+      "topic": "misc",
+      "topic_secondary": null,
+      "title": "@huangtomn 当然，很简单的事🌚",
+      "summary": "回复 @huangtomn：当然，很简单的事🌚",
+      "url": "https://x.com/Khazix0918/status/2132039704891764915",
+      "article_url": null,
+      "likes": 4
+    },
+    {
+      "id": "2132038858628096003",
+      "created_at_shanghai": "2026-12-13 17:04",
+      "form": "main",
+      "topic": "creation",
+      "topic_secondary": null,
+      "title": "这两天真的兴奋到睡不着觉，感觉又回到了 18 年第一次用 C4D 的时光。\n那时候，我自己徒手建模然后本地渲染，做一个不到 10 秒的 3D 片子，全流程都得一个月起步，那时候，我还只有一张 1060Ti 的显卡。\n那也是第一次感受到，创作时硬件的制衡，我一直想，如果有一张 1080 的卡，我肯定会起飞的。\n可也在那时候，是我觉得我是创作欲最爆棚的时候，每天都不想睡觉，每一天都想创作。\n如今，好像又回到了 8 年前，一切都没有变，可好像，一切又都变了。\n真是，伟大的时代。",
+      "summary": "这两天真的兴奋到睡不着觉，感觉又回到了 18 年第一次用 C4D 的时光。\n那时候，我自己徒手建模然后本地渲染，做一个不到 10 秒的 3D 片子，全流程都得一个月起步，那时候，我还只有一张 1060Ti 的显卡。\n那也是第一次感受到，创作时硬件的制衡，我一直想，如果有一张 1080 的卡，我肯定会起飞的。\n可也在那时…",
+      "url": "https://x.com/Khazix0918/status/2132038858628096003",
+      "article_url": null,
+      "likes": 137
+    },
+    {
+      "id": "2132036744254242920",
+      "created_at_shanghai": "2026-12-13 16:55",
+      "form": "reply",
+      "topic": "misc",
+      "topic_secondary": null,
+      "title": "@Orionsman 云就这个烦，哎。。。",
+      "summary": "回复 @Orionsman：云就这个烦，哎。。。",
+      "url": "https://x.com/Khazix0918/status/2132036744254242920",
+      "article_url": null,
+      "likes": 3
+    },
+    {
+      "id": "2132036405325070540",
+      "created_at_shanghai": "2026-12-13 16:54",
+      "form": "reply",
+      "topic": "creation",
+      "topic_secondary": null,
+      "title": "@Oicai777 不不不，因为我玩 3D，一旦你碰 3D 和渲染，那是真的有多少卡都不够用...",
+      "summary": "回复 @Oicai777：不不不，因为我玩 3D，一旦你碰 3D 和渲染，那是真的有多少卡都不够用...",
+      "url": "https://x.com/Khazix0918/status/2132036405325070540",
+      "article_url": null,
+      "likes": 10
+    },
+    {
+      "id": "2132036264803360840",
+      "created_at_shanghai": "2026-12-13 16:53",
+      "form": "reply",
+      "topic": "workflow",
+      "topic_secondary": null,
+      "title": "@huangtomn 自己写个简单的调度规则啊，然后 GPT 自己扩展然后自主去调用，保证算力使用最优就行了",
+      "summary": "回复 @huangtomn：自己写个简单的调度规则啊，然后 GPT 自己扩展然后自主去调用，保证算力使用最优就行了",
+      "url": "https://x.com/Khazix0918/status/2132036264803360840",
+      "article_url": null,
+      "likes": 4
+    },
+    {
+      "id": "2132033090902229031",
+      "created_at_shanghai": "2026-12-13 16:41",
+      "form": "main",
+      "topic": "creation",
+      "topic_secondary": null,
+      "title": "为了给 GPT-6.3 Astra 大人做 3D 和渲染，已经给了这么多卡了，渲染现在勉强能跟上 GPT 大人的进度，但是又卡存储了，被迫又买了 4T 的固态。。。\n很多人问我为啥不用渲染农场，因为根本没法用，GPT 大人用渲染的节点实在太碎了....只能自己搞卡还方便点 https://t.co/qA4YvkepdI",
+      "summary": "为了给 GPT-6.3 Astra 大人做 3D 和渲染，已经给了这么多卡了，渲染现在勉强能跟上 GPT 大人的进度，但是又卡存储了，被迫又买了 4T 的固态。。。\n很多人问我为啥不用渲染农场，因为根本没法用，GPT 大人用渲染的节点实在太碎了....只能自己搞卡还方便点 https://t.co/qA4YvkepdI",
+      "url": "https://x.com/Khazix0918/status/2132033090902229031",
+      "article_url": null,
+      "likes": 168
+    },
     {
       "id": "2131743773319475518",
       "created_at_shanghai": "2026-12-12 21:31",

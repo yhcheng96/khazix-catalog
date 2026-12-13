@@ -1,0 +1,9 @@
+{
+  "post_id": "2132036405325070540",
+  "source_url": "https://x.com/Khazix0918/status/2132036405325070540",
+  "title": "@Oicai777 不不不，因为我玩 3D，一旦你碰 3D 和渲染，那是真的有多少卡都不够用...",
+  "fetched_at": "2026-12-13 20:32 Asia/Shanghai",
+  "content_text": "@Oicai777 不不不，因为我玩 3D，一旦你碰 3D 和渲染，那是真的有多少卡都不够用...",
+  "status": "complete",
+  "reason": "connectors/x getPostsByIds post.fields incl. note_post; used field=text (no long-post field present, text is the whole post). Quoted posts, replied-to posts and thread continuations not concatenated."
+}

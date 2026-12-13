@@ -1,0 +1,9 @@
+{
+  "post_id": "2132052702209425580",
+  "source_url": "https://x.com/Khazix0918/status/2132052702209425580",
+  "title": "我用 GPT-6.3 Astra 大人重建圆明园的影片的冰山一角：\n图 1：左边是渲染静帧，右边是实拍。\n图 2： 海晏堂十二铜首。\n我不敢想象最终成片的质量。。。 https://t.co/jwUe0YT0DI",
+  "fetched_at": "2026-12-13 20:32 Asia/Shanghai",
+  "content_text": "我用 GPT-6.3 Astra 大人重建圆明园的影片的冰山一角：\n图 1：左边是渲染静帧，右边是实拍。\n图 2： 海晏堂十二铜首。\n我不敢想象最终成片的质量。。。 https://t.co/jwUe0YT0DI",
+  "status": "complete",
+  "reason": "connectors/x getPostsByIds post.fields incl. note_post; used field=text (no long-post field present, text is the whole post). Quoted posts, replied-to posts and thread continuations not concatenated."
+}
