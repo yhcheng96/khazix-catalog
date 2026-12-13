@@ -1,10 +1,10 @@
 {
   "source": "@Khazix0918",
   "timezone": "Asia/Shanghai",
-  "checked_at": "2026-12-12 20:36",
-  "newest_post_id": "2131685787460899138",
+  "checked_at": "2026-12-13 08:35",
+  "newest_post_id": "2131743773319475518",
   "oldest_post_id": "2010583610324140081",
-  "coverage_note": "覆盖公开接口可见的 @Khazix0918 非转发帖，时间范围 2026-01-12 13:24 至 2026-12-12 17:41（Asia/Shanghai）。共入库 933 条（已合并 80 条同一帖的编辑快照；原始抓取 918 条，此后按例行监控新增 96 条）。账号公开 tweet_count 约 981；对 2026-01-12 之前、以及转发（is:retweet）的搜索与时间线查询均返回空，差额可能来自转发、已删除帖或接口不可见的更早内容，不编造未拉到的帖。2026-01-12 至 2026-11-18 期间按月分页已翻到没有 next_token；用户时间线交叉核对补上了少量搜索遗漏。X Article 均已回填标题、preview 与 article id。2026-11-19 起按例行监控追加新帖。",
+  "coverage_note": "覆盖公开接口可见的 @Khazix0918 非转发帖，时间范围 2026-01-12 13:24 至 2026-12-12 21:31（Asia/Shanghai）。共入库 936 条（已合并 80 条同一帖的编辑快照；原始抓取 918 条，此后按例行监控新增 99 条）。账号公开 tweet_count 约 981；对 2026-01-12 之前、以及转发（is:retweet）的搜索与时间线查询均返回空，差额可能来自转发、已删除帖或接口不可见的更早内容，不编造未拉到的帖。2026-01-12 至 2026-11-18 期间按月分页已翻到没有 next_token；用户时间线交叉核对补上了少量搜索遗漏。X Article 均已回填标题、preview 与 article id。2026-11-19 起按例行监控追加新帖。",
   "taxonomy": {
     "forms": [
       {
@@ -68,13 +68,13 @@
   },
   "counts": {
     "by_form": {
-      "reply": 473,
-      "main": 243,
+      "main": 245,
+      "reply": 474,
       "article": 200,
       "note": 17
     },
     "by_topic": {
-      "creation": 33,
+      "creation": 36,
       "misc": 447,
       "model-review": 110,
       "tools": 166,
@@ -83,22 +83,22 @@
       "hiring": 11
     },
     "by_form_topic": {
-      "reply": {
-        "creation": 11,
-        "misc": 383,
-        "model-review": 22,
-        "tools": 34,
-        "workflow": 18,
-        "industry": 5
-      },
       "main": {
-        "creation": 13,
+        "creation": 15,
         "workflow": 18,
         "tools": 67,
         "hiring": 9,
         "model-review": 59,
         "industry": 30,
         "misc": 47
+      },
+      "reply": {
+        "creation": 12,
+        "misc": 383,
+        "model-review": 22,
+        "tools": 34,
+        "workflow": 18,
+        "industry": 5
       },
       "article": {
         "model-review": 29,
@@ -112,12 +112,48 @@
         "misc": 17
       }
     },
-    "total": 933,
+    "total": 936,
     "articles": 200,
     "raw_fetched": 918,
     "edit_snapshots_collapsed": 80
   },
   "items": [
+    {
+      "id": "2131743773319475518",
+      "created_at_shanghai": "2026-12-12 21:31",
+      "form": "main",
+      "topic": "creation",
+      "topic_secondary": "tools",
+      "title": "再分享个可能很多人会漏掉的福利。就是很多人在用GPT-6.3 Astra玩3D和渲染的过程中，可能都发现自己碰到了硬件限制，甚至一个4K的视频要渲染10个小时以上。\n\n这个时候，如果你刚好之前为了Gemini买了Google的100刀或者200刀会员，千万不要忘了里面是有Google Colab的算力权益的，200刀送2000额度，你完全可以让GPT-6.3 Astra大人在渲染的时候，直接调用A100或者Pro 6000来帮你做分布式渲染，每个月200刀大概能用200个小时的96G显存的Pro 6000。\n\n这会大大加速你的渲染时间，让你能最快速度看到你的作品。",
+      "summary": "再分享个可能很多人会漏掉的福利：用GPT-6.3 Astra玩3D和渲染时若碰到硬件限制，之前为Gemini买的Google 100刀或200刀会员里有Google Colab算力权益，可调用A100或Pro 6000做分布式渲染，加快出片。",
+      "url": "https://x.com/Khazix0918/status/2131743773319475518",
+      "article_url": null,
+      "likes": 321
+    },
+    {
+      "id": "2131735175973519817",
+      "created_at_shanghai": "2026-12-12 20:57",
+      "form": "reply",
+      "topic": "creation",
+      "topic_secondary": null,
+      "title": "@bray8den 你可以理解为128G的显存，简直无敌....主要不会爆显存啊",
+      "summary": "回复 @bray8den 问「M5 Mac Studio 也可以做渲染吗？」。他回：你可以理解为128G的显存，简直无敌....主要不会爆显存啊",
+      "url": "https://x.com/Khazix0918/status/2131735175973519817",
+      "article_url": null,
+      "likes": 1
+    },
+    {
+      "id": "2131732895127794016",
+      "created_at_shanghai": "2026-12-12 20:48",
+      "form": "main",
+      "topic": "creation",
+      "topic_secondary": "workflow",
+      "title": "大家在用GPT-6.3 Astra去玩Blender的时候，也可以先用100倍的提示词来让GPT-6.3 Astra去优化一下建模和渲染速度。\n\n比如我目前是M5 Max+128G的MacStudio和AMD R9+5080的Windows并行建模+渲染的。\n\n你就可以说一句：“我现在感觉我们用blender建模和渲染速度太慢了，我们是本机跟另一台5080的电脑一起协同的。有没有办法在保证质量的前提下，把我们的建模速度、渲染速度提升100倍，我们渲染最终的质量提升100倍，成本降低100倍。允许质疑所有现有的协同架构、技术选型和实现方式，甚至可以思考某些工作本身是否还有存在的必要。基于真实的代码和最近的运行数据，寻找这个系统真正的性能极限。”\n就可以得到很多的优化了。\n\n在3D管线中，时间就是金钱我的朋友。",
+      "summary": "用GPT-6.3 Astra玩Blender时，可以先用「100倍」提示词让它在保证质量的前提下优化建模和渲染速度；他目前用M5 Max+128G MacStudio和AMD R9+5080的Windows并行建模+渲染。",
+      "url": "https://x.com/Khazix0918/status/2131732895127794016",
+      "article_url": null,
+      "likes": 423
+    },
     {
       "id": "2131685787460899138",
       "created_at_shanghai": "2026-12-12 17:41",

@@ -1,0 +1,9 @@
+{
+  "post_id": "2131735175973519817",
+  "source_url": "https://x.com/Khazix0918/status/2131735175973519817",
+  "title": "@bray8den 你可以理解为128G的显存，简直无敌....主要不会爆显存啊",
+  "content_text": "@bray8den 你可以理解为128G的显存，简直无敌....主要不会爆显存啊",
+  "fetched_at": "2026-12-13 08:35 Asia/Shanghai",
+  "status": "complete",
+  "reason": "connectors/x getPostsByIds with post.fields including note_post, article and display_text_range. Used field=text. Evidence: note_tweet absent; note_post absent; article absent; text is the complete reply as returned, including the leading mention. Replied-to post 2131734355206963493 (@bray8den) not concatenated into content_text. edit_history contains only this post id."
+}

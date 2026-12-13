@@ -1,0 +1,9 @@
+{
+  "post_id": "2131732895127794016",
+  "source_url": "https://x.com/Khazix0918/status/2131732895127794016",
+  "title": "大家在用GPT-6.3 Astra去玩Blender的时候，也可以先用100倍的提示词来让GPT-6.3 Astra去优化一下建模和渲染速度。\n\n比如我目前是M5 Max+128G的MacStudio和AMD R9+5080的Windows并行建模+渲染的。\n\n你就可以说一句：“我现在感觉我们用blender建模和渲染速度太慢了，我们是本机跟另一台5080的电脑一起协同的。有没有办法在保证质量的前提下，把我们的建模速度、渲染速度提升100倍，我们渲染最终的质量提升100倍，成本降低100倍。允许质疑所有现有的协同架构、技术选型和实现方式，甚至可以思考某些工作本身是否还有存在的必要。基于真实的代码和最近的运行数据，寻找这个系统真正的性能极限。”\n就可以得到很多的优化了。\n\n在3D管线中，时间就是金钱我的朋友。",
+  "content_text": "大家在用GPT-6.3 Astra去玩Blender的时候，也可以先用100倍的提示词来让GPT-6.3 Astra去优化一下建模和渲染速度。\n\n比如我目前是M5 Max+128G的MacStudio和AMD R9+5080的Windows并行建模+渲染的。\n\n你就可以说一句：“我现在感觉我们用blender建模和渲染速度太慢了，我们是本机跟另一台5080的电脑一起协同的。有没有办法在保证质量的前提下，把我们的建模速度、渲染速度提升100倍，我们渲染最终的质量提升100倍，成本降低100倍。允许质疑所有现有的协同架构、技术选型和实现方式，甚至可以思考某些工作本身是否还有存在的必要。基于真实的代码和最近的运行数据，寻找这个系统真正的性能极限。”\n就可以得到很多的优化了。\n\n在3D管线中，时间就是金钱我的朋友。",
+  "fetched_at": "2026-12-13 08:35 Asia/Shanghai",
+  "status": "complete",
+  "reason": "connectors/x getPostsByIds with post.fields including note_post, article and display_text_range. Used field=note_tweet.text (full long-post text); text held only the opening. Evidence: note_tweet present and complete; article absent. Trailing media t.co link appears only in text, not in note_tweet; image content not stored as body. edit_history contains only this post id."
+}

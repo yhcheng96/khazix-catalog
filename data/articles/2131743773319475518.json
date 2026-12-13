@@ -1,0 +1,9 @@
+{
+  "post_id": "2131743773319475518",
+  "source_url": "https://x.com/Khazix0918/status/2131743773319475518",
+  "title": "再分享个可能很多人会漏掉的福利。就是很多人在用GPT-6.3 Astra玩3D和渲染的过程中，可能都发现自己碰到了硬件限制，甚至一个4K的视频要渲染10个小时以上。\n\n这个时候，如果你刚好之前为了Gemini买了Google的100刀或者200刀会员，千万不要忘了里面是有Google Colab的算力权益的，200刀送2000额度，你完全可以让GPT-6.3 Astra大人在渲染的时候，直接调用A100或者Pro 6000来帮你做分布式渲染，每个月200刀大概能用200个小时的96G显存的Pro 6000。\n\n这会大大加速你的渲染时间，让你能最快速度看到你的作品。",
+  "content_text": "再分享个可能很多人会漏掉的福利。就是很多人在用GPT-6.3 Astra玩3D和渲染的过程中，可能都发现自己碰到了硬件限制，甚至一个4K的视频要渲染10个小时以上。\n\n这个时候，如果你刚好之前为了Gemini买了Google的100刀或者200刀会员，千万不要忘了里面是有Google Colab的算力权益的，200刀送2000额度，你完全可以让GPT-6.3 Astra大人在渲染的时候，直接调用A100或者Pro 6000来帮你做分布式渲染，每个月200刀大概能用200个小时的96G显存的Pro 6000。\n\n这会大大加速你的渲染时间，让你能最快速度看到你的作品。",
+  "fetched_at": "2026-12-13 08:35 Asia/Shanghai",
+  "status": "complete",
+  "reason": "connectors/x getPostsByIds with post.fields including note_post, article and display_text_range. Used field=note_tweet.text (full long-post text); text held only the opening. Evidence: note_tweet present and complete; article absent. Quoted own post 2131732895127794016 not concatenated into content_text; relationship: quoted. edit_history contains only this post id."
+}
