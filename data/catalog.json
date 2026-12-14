@@ -1,10 +1,10 @@
 {
   "source": "@Khazix0918",
   "timezone": "Asia/Shanghai",
-  "checked_at": "2026-12-14 08:26",
-  "newest_post_id": "2132265166335303861",
+  "checked_at": "2026-12-14 10:34",
+  "newest_post_id": "2132291944424558742",
   "oldest_post_id": "2010583610324140081",
-  "coverage_note": "覆盖公开接口可见的 @Khazix0918 非转发帖，时间范围 2026-01-12 13:24 至 2026-12-14 08:03（Asia/Shanghai）。共入库 954 条（已合并 80 条同一帖的编辑快照；原始抓取 918 条，此后按例行监控新增 117 条）。账号公开 tweet_count 约 981；对 2026-01-12 之前、以及转发（is:retweet）的搜索与时间线查询均返回空，差额可能来自转发、已删除帖或接口不可见的更早内容，不编造未拉到的帖。2026-01-12 至 2026-11-18 期间按月分页已翻到没有 next_token；用户时间线交叉核对补上了少量搜索遗漏。X Article 均已回填标题、preview 与 article id。2026-11-19 起按例行监控追加新帖。",
+  "coverage_note": "覆盖公开接口可见的 @Khazix0918 非转发帖，时间范围 2026-01-12 13:24 至 2026-12-14 09:49（Asia/Shanghai）。共入库 957 条（已合并 80 条同一帖的编辑快照；原始抓取 918 条，此后按例行监控新增 120 条）。账号公开 tweet_count 约 981；对 2026-01-12 之前、以及转发（is:retweet）的搜索与时间线查询均返回空，差额可能来自转发、已删除帖或接口不可见的更早内容，不编造未拉到的帖。2026-01-12 至 2026-11-18 期间按月分页已翻到没有 next_token；用户时间线交叉核对补上了少量搜索遗漏。X Article 均已回填标题、preview 与 article id。2026-11-19 起按例行监控追加新帖。",
   "taxonomy": {
     "forms": [
       {
@@ -68,21 +68,38 @@
   },
   "counts": {
     "by_form": {
+      "article": 201,
+      "main": 251,
       "reply": 488,
-      "main": 249,
-      "article": 200,
       "note": 17
     },
     "by_topic": {
+      "creation": 45,
       "model-review": 112,
       "misc": 455,
-      "creation": 42,
       "workflow": 75,
       "tools": 166,
       "industry": 93,
       "hiring": 11
     },
     "by_form_topic": {
+      "article": {
+        "creation": 10,
+        "model-review": 29,
+        "tools": 65,
+        "workflow": 37,
+        "industry": 58,
+        "hiring": 2
+      },
+      "main": {
+        "creation": 21,
+        "workflow": 18,
+        "tools": 67,
+        "hiring": 9,
+        "model-review": 59,
+        "industry": 30,
+        "misc": 47
+      },
       "reply": {
         "model-review": 24,
         "misc": 391,
@@ -91,33 +108,52 @@
         "tools": 34,
         "industry": 5
       },
-      "main": {
-        "creation": 19,
-        "workflow": 18,
-        "tools": 67,
-        "hiring": 9,
-        "model-review": 59,
-        "industry": 30,
-        "misc": 47
-      },
-      "article": {
-        "model-review": 29,
-        "tools": 65,
-        "workflow": 37,
-        "industry": 58,
-        "creation": 9,
-        "hiring": 2
-      },
       "note": {
         "misc": 17
       }
     },
-    "total": 954,
-    "articles": 200,
+    "total": 957,
+    "articles": 201,
     "raw_fetched": 918,
     "edit_snapshots_collapsed": 80
   },
   "items": [
+    {
+      "id": "2132291944424558742",
+      "created_at_shanghai": "2026-12-14 09:49",
+      "form": "article",
+      "topic": "creation",
+      "topic_secondary": "model-review",
+      "title": "来感受一下GPT-6.3 Astra迭代持续24小时的视觉盛宴吧。",
+      "summary": "上周六凌晨，GPT-6.3 Astra发布。\n我也发了一篇文章，没想到也小爆了一下，被转发了将近5万次。\n而在文章中，我放了两个当时让我感受到非常震撼的案例，一个《清明上河图》、一个《流浪地球》。\n因为当天时间非常有限，所以当时，在《清明上河图》中，甚至连人都没有，是纯粹的空城。\n \n《流浪地球》的案例也远没有到我心中…",
+      "url": "https://x.com/Khazix0918/status/2132291944424558742",
+      "article_url": "https://x.com/i/article/2132290992267268096",
+      "likes": 54
+    },
+    {
+      "id": "2132283582483996773",
+      "created_at_shanghai": "2026-12-14 09:16",
+      "form": "main",
+      "topic": "creation",
+      "topic_secondary": null,
+      "title": "我用GPT-6.3 Astra，24小时，15亿Token，在三维世界里重建了张择端笔下的《清明上河图》。\n60秒，1440帧，375个角色，带你回到900多年前的北宋汴京。\n从汴河上的往来舟船，到虹桥上的熙攘人群，再到街边刚刚出笼的包子、落入掌心的铜钱。\n我一直很好奇，如果真的能走进《清明上河图》，会是一种什么样的体验？\n这一次，我想试着用AI，给出一个答案。\n一定要戴上耳机，感受一下900多年前的人间烟火。\n希望大家喜欢！",
+      "summary": "我用GPT-6.3 Astra，24小时，15亿Token，在三维世界里重建了张择端笔下的《清明上河图》。\n60秒，1440帧，375个角色，带你回到900多年前的北宋汴京。\n从汴河上的往来舟船，到虹桥上的熙攘人群，再到街边刚刚出笼的包子、落入掌心的铜钱。\n我一直很好奇，如果真的能走进《清明上河图》，会是一种什么样的体…",
+      "url": "https://x.com/Khazix0918/status/2132283582483996773",
+      "article_url": null,
+      "likes": 122
+    },
+    {
+      "id": "2132275712455540912",
+      "created_at_shanghai": "2026-12-14 08:45",
+      "form": "main",
+      "topic": "creation",
+      "topic_secondary": null,
+      "title": "我用GPT-6.3 Astra，24小时，花了30亿Token，参考了300多份历史资料，试着复原了被毁前的圆明园。\n92.5秒，2220帧，原生4K。\n从今天的断壁残垣开始，让时间倒流。\n看大水法重新喷涌，看海晏堂前的十二生肖喷水报时，走进皇帝的书房，再飞越福海，俯瞰曾经的万园之园。\n从清代的建筑图纸、宫廷绘画，到考古发掘报告和学术复原资料，所有画面，都是GPT-6.3 Astra通过代码搭建的三维世界。\n我一直在想，如果能带着一台现代电影摄影机，穿越回圆明园被毁之前，我们究竟能拍到什么？\n这就是我给出的答案。\n一定要开最高画质观看，去看看那座我们再也没有机会亲眼见到的圆明园吧。\n希望大家喜欢！",
+      "summary": "我用GPT-6.3 Astra，24小时，花了30亿Token，参考了300多份历史资料，试着复原了被毁前的圆明园。\n92.5秒，2220帧，原生4K。\n从今天的断壁残垣开始，让时间倒流。\n看大水法重新喷涌，看海晏堂前的十二生肖喷水报时，走进皇帝的书房，再飞越福海，俯瞰曾经的万园之园。\n从清代的建筑图纸、宫廷绘画，到考…",
+      "url": "https://x.com/Khazix0918/status/2132275712455540912",
+      "article_url": null,
+      "likes": 1210
+    },
     {
       "id": "2132265166335303861",
       "created_at_shanghai": "2026-12-14 08:03",

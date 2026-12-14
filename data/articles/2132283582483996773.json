@@ -1,0 +1,9 @@
+{
+  "post_id": "2132283582483996773",
+  "source_url": "https://x.com/Khazix0918/status/2132283582483996773",
+  "title": "我用GPT-6.3 Astra，24小时，15亿Token，在三维世界里重建了张择端笔下的《清明上河图》。\n60秒，1440帧，375个角色，带你回到900多年前的北宋汴京。\n从汴河上的往来舟船，到虹桥上的熙攘人群，再到街边刚刚出笼的包子、落入掌心的铜钱。\n我一直很好奇，如果真的能走进《清明上河图》，会是一种什么样的体验？\n这一次，我想试着用AI，给出一个答案。\n一定要戴上耳机，感受一下900多年前的人间烟火。\n希望大家喜欢！",
+  "fetched_at": "2026-12-14 10:34 Asia/Shanghai",
+  "content_text": "我用GPT-6.3 Astra，24小时，15亿Token，在三维世界里重建了张择端笔下的《清明上河图》。\n60秒，1440帧，375个角色，带你回到900多年前的北宋汴京。\n从汴河上的往来舟船，到虹桥上的熙攘人群，再到街边刚刚出笼的包子、落入掌心的铜钱。\n我一直很好奇，如果真的能走进《清明上河图》，会是一种什么样的体验？\n这一次，我想试着用AI，给出一个答案。\n一定要戴上耳机，感受一下900多年前的人间烟火。\n希望大家喜欢！",
+  "status": "complete",
+  "reason": "connectors/x getPostsByIds post.fields incl. note_post; used field=note_tweet.text (full long-post text). Quoted posts, replied-to posts and thread continuations not concatenated."
+}
