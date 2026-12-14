@@ -1,10 +1,10 @@
 {
   "source": "@Khazix0918",
   "timezone": "Asia/Shanghai",
-  "checked_at": "2026-12-14 10:34",
-  "newest_post_id": "2132291944424558742",
+  "checked_at": "2026-12-14 12:32",
+  "newest_post_id": "2132329229555831278",
   "oldest_post_id": "2010583610324140081",
-  "coverage_note": "覆盖公开接口可见的 @Khazix0918 非转发帖，时间范围 2026-01-12 13:24 至 2026-12-14 09:49（Asia/Shanghai）。共入库 957 条（已合并 80 条同一帖的编辑快照；原始抓取 918 条，此后按例行监控新增 120 条）。账号公开 tweet_count 约 981；对 2026-01-12 之前、以及转发（is:retweet）的搜索与时间线查询均返回空，差额可能来自转发、已删除帖或接口不可见的更早内容，不编造未拉到的帖。2026-01-12 至 2026-11-18 期间按月分页已翻到没有 next_token；用户时间线交叉核对补上了少量搜索遗漏。X Article 均已回填标题、preview 与 article id。2026-11-19 起按例行监控追加新帖。",
+  "coverage_note": "覆盖公开接口可见的 @Khazix0918 非转发帖，时间范围 2026-01-12 13:24 至 2026-12-14 12:17（Asia/Shanghai）。共入库 958 条（已合并 80 条同一帖的编辑快照；原始抓取 918 条，此后按例行监控新增 121 条）。账号公开 tweet_count 约 981；对 2026-01-12 之前、以及转发（is:retweet）的搜索与时间线查询均返回空，差额可能来自转发、已删除帖或接口不可见的更早内容，不编造未拉到的帖。2026-01-12 至 2026-11-18 期间按月分页已翻到没有 next_token；用户时间线交叉核对补上了少量搜索遗漏。X Article 均已回填标题、preview 与 article id。2026-11-19 起按例行监控追加新帖。",
   "taxonomy": {
     "forms": [
       {
@@ -68,14 +68,14 @@
   },
   "counts": {
     "by_form": {
+      "reply": 489,
       "article": 201,
       "main": 251,
-      "reply": 488,
       "note": 17
     },
     "by_topic": {
+      "model-review": 113,
       "creation": 45,
-      "model-review": 112,
       "misc": 455,
       "workflow": 75,
       "tools": 166,
@@ -83,6 +83,14 @@
       "hiring": 11
     },
     "by_form_topic": {
+      "reply": {
+        "model-review": 25,
+        "misc": 391,
+        "workflow": 20,
+        "creation": 14,
+        "tools": 34,
+        "industry": 5
+      },
       "article": {
         "creation": 10,
         "model-review": 29,
@@ -100,24 +108,28 @@
         "industry": 30,
         "misc": 47
       },
-      "reply": {
-        "model-review": 24,
-        "misc": 391,
-        "workflow": 20,
-        "creation": 14,
-        "tools": 34,
-        "industry": 5
-      },
       "note": {
         "misc": 17
       }
     },
-    "total": 957,
+    "total": 958,
     "articles": 201,
     "raw_fetched": 918,
     "edit_snapshots_collapsed": 80
   },
   "items": [
+    {
+      "id": "2132329229555831278",
+      "created_at_shanghai": "2026-12-14 12:17",
+      "form": "reply",
+      "topic": "model-review",
+      "topic_secondary": null,
+      "title": "@FROST_JIANG 你不要看我这个感觉很炫，但是在真正的影视从业者面前，这些东西也只是垃圾而已。只是我自己做得很开心，但我也在学习。关于 AI，现在我依然认为它只能做出 80 分出来，我可以勉强把它发挥到 85 分的水平，但是观众想消费的依然是 100 分的内容。所以依然还要真正的专业者",
+      "summary": "回复 @FROST_JIANG：你不要看我这个感觉很炫，但是在真正的影视从业者面前，这些东西也只是垃圾而已。只是我自己做得很开心，但我也在学习。关于 AI，现在我依然认为它只能做出 80 分出来，我可以勉强把它发挥到 85 分的水平，但是观众想消费的依然是 100 分的内容。所以依然还要真正的专业者",
+      "url": "https://x.com/Khazix0918/status/2132329229555831278",
+      "article_url": null,
+      "likes": 0
+    },
     {
       "id": "2132291944424558742",
       "created_at_shanghai": "2026-12-14 09:49",

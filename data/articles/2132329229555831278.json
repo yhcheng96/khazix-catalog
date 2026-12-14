@@ -1,0 +1,9 @@
+{
+  "post_id": "2132329229555831278",
+  "source_url": "https://x.com/Khazix0918/status/2132329229555831278",
+  "title": "@FROST_JIANG 你不要看我这个感觉很炫，但是在真正的影视从业者面前，这些东西也只是垃圾而已。只是我自己做得很开心，但我也在学习。关于 AI，现在我依然认为它只能做出 80 分出来，我可以勉强把它发挥到 85 分的水平，但是观众想消费的依然是 100 分的内容。所以依然还要真正的专业者",
+  "fetched_at": "2026-12-14 12:32 Asia/Shanghai",
+  "content_text": "@FROST_JIANG 你不要看我这个感觉很炫，但是在真正的影视从业者面前，这些东西也只是垃圾而已。只是我自己做得很开心，但我也在学习。关于 AI，现在我依然认为它只能做出 80 分出来，我可以勉强把它发挥到 85 分的水平，但是观众想消费的依然是 100 分的内容。所以依然还要真正的专业者",
+  "status": "complete",
+  "reason": "connectors/x getPostsByIds post.fields incl. note_post; used field=text (no long-post field present, text is the whole post). Quoted posts, replied-to posts and thread continuations not concatenated."
+}
