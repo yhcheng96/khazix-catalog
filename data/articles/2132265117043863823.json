@@ -1,0 +1,9 @@
+{
+  "post_id": "2132265117043863823",
+  "source_url": "https://x.com/Khazix0918/status/2132265117043863823",
+  "title": "@yezhouc66 当然没有",
+  "fetched_at": "2026-12-14 08:26 Asia/Shanghai",
+  "content_text": "@yezhouc66 当然没有",
+  "status": "complete",
+  "reason": "connectors/x getPostsByIds post.fields incl. note_post; used field=text (no long-post field present, text is the whole post). Quoted posts, replied-to posts and thread continuations not concatenated."
+}

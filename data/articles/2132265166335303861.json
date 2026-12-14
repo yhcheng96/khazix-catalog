@@ -1,0 +1,9 @@
+{
+  "post_id": "2132265166335303861",
+  "source_url": "https://x.com/Khazix0918/status/2132265166335303861",
+  "title": "@starsea1234567 渲染无敌的前提是建模无敌。",
+  "fetched_at": "2026-12-14 08:26 Asia/Shanghai",
+  "content_text": "@starsea1234567 渲染无敌的前提是建模无敌。",
+  "status": "complete",
+  "reason": "connectors/x getPostsByIds post.fields incl. note_post; used field=text (no long-post field present, text is the whole post). Quoted posts, replied-to posts and thread continuations not concatenated."
+}

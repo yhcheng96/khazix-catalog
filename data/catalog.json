@@ -1,10 +1,10 @@
 {
   "source": "@Khazix0918",
   "timezone": "Asia/Shanghai",
-  "checked_at": "2026-12-13 20:33",
-  "newest_post_id": "2132063544149700741",
+  "checked_at": "2026-12-14 08:26",
+  "newest_post_id": "2132265166335303861",
   "oldest_post_id": "2010583610324140081",
-  "coverage_note": "覆盖公开接口可见的 @Khazix0918 非转发帖，时间范围 2026-01-12 13:24 至 2026-12-13 18:42（Asia/Shanghai）。共入库 950 条（已合并 80 条同一帖的编辑快照；原始抓取 918 条，此后按例行监控新增 113 条）。账号公开 tweet_count 约 981；对 2026-01-12 之前、以及转发（is:retweet）的搜索与时间线查询均返回空，差额可能来自转发、已删除帖或接口不可见的更早内容，不编造未拉到的帖。2026-01-12 至 2026-11-18 期间按月分页已翻到没有 next_token；用户时间线交叉核对补上了少量搜索遗漏。X Article 均已回填标题、preview 与 article id。2026-11-19 起按例行监控追加新帖。",
+  "coverage_note": "覆盖公开接口可见的 @Khazix0918 非转发帖，时间范围 2026-01-12 13:24 至 2026-12-14 08:03（Asia/Shanghai）。共入库 954 条（已合并 80 条同一帖的编辑快照；原始抓取 918 条，此后按例行监控新增 117 条）。账号公开 tweet_count 约 981；对 2026-01-12 之前、以及转发（is:retweet）的搜索与时间线查询均返回空，差额可能来自转发、已删除帖或接口不可见的更早内容，不编造未拉到的帖。2026-01-12 至 2026-11-18 期间按月分页已翻到没有 next_token；用户时间线交叉核对补上了少量搜索遗漏。X Article 均已回填标题、preview 与 article id。2026-11-19 起按例行监控追加新帖。",
   "taxonomy": {
     "forms": [
       {
@@ -68,31 +68,31 @@
   },
   "counts": {
     "by_form": {
-      "reply": 485,
-      "main": 248,
+      "reply": 488,
+      "main": 249,
       "article": 200,
       "note": 17
     },
     "by_topic": {
+      "model-review": 112,
+      "misc": 455,
+      "creation": 42,
       "workflow": 75,
-      "creation": 41,
-      "misc": 454,
-      "model-review": 110,
       "tools": 166,
       "industry": 93,
       "hiring": 11
     },
     "by_form_topic": {
       "reply": {
+        "model-review": 24,
+        "misc": 391,
         "workflow": 20,
         "creation": 14,
-        "misc": 390,
-        "model-review": 22,
         "tools": 34,
         "industry": 5
       },
       "main": {
-        "creation": 18,
+        "creation": 19,
         "workflow": 18,
         "tools": 67,
         "hiring": 9,
@@ -112,12 +112,60 @@
         "misc": 17
       }
     },
-    "total": 950,
+    "total": 954,
     "articles": 200,
     "raw_fetched": 918,
     "edit_snapshots_collapsed": 80
   },
   "items": [
+    {
+      "id": "2132265166335303861",
+      "created_at_shanghai": "2026-12-14 08:03",
+      "form": "reply",
+      "topic": "model-review",
+      "topic_secondary": null,
+      "title": "@starsea1234567 渲染无敌的前提是建模无敌。",
+      "summary": "回复 @starsea1234567：渲染无敌的前提是建模无敌。",
+      "url": "https://x.com/Khazix0918/status/2132265166335303861",
+      "article_url": null,
+      "likes": 2
+    },
+    {
+      "id": "2132265117043863823",
+      "created_at_shanghai": "2026-12-14 08:03",
+      "form": "reply",
+      "topic": "misc",
+      "topic_secondary": null,
+      "title": "@yezhouc66 当然没有",
+      "summary": "回复 @yezhouc66：当然没有",
+      "url": "https://x.com/Khazix0918/status/2132265117043863823",
+      "article_url": null,
+      "likes": 0
+    },
+    {
+      "id": "2132265068184420405",
+      "created_at_shanghai": "2026-12-14 08:03",
+      "form": "reply",
+      "topic": "model-review",
+      "topic_secondary": "creation",
+      "title": "@Thintarman 现在24帧，渲不动了...卡都冒烟了...",
+      "summary": "回复 @Thintarman：现在24帧，渲不动了...卡都冒烟了...",
+      "url": "https://x.com/Khazix0918/status/2132265068184420405",
+      "article_url": null,
+      "likes": 0
+    },
+    {
+      "id": "2132261867829821913",
+      "created_at_shanghai": "2026-12-14 07:50",
+      "form": "main",
+      "topic": "creation",
+      "topic_secondary": null,
+      "title": "我用GPT-6.3 Astra花了24小时，14亿Token，复刻了《流浪地球2》的太空电梯。\n150秒，3600帧，原生4K，一镜到底。\n从地面到太空，从穿越云层到深入空间站。\n所有画面，都是GPT-6.3 Astra通过代码搭建的三维世界。\n一定要开最高画质观看，感受渲染的魅力吧。\n希望大家喜欢！ https://t.co/suo6i06itF",
+      "summary": "我用GPT-6.3 Astra花了24小时，14亿Token，复刻了《流浪地球2》的太空电梯。\n150秒，3600帧，原生4K，一镜到底。\n从地面到太空，从穿越云层到深入空间站。\n所有画面，都是GPT-6.3 Astra通过代码搭建的三维世界。\n一定要开最高画质观看，感受渲染的魅力吧。\n希望大家喜欢！ https://…",
+      "url": "https://x.com/Khazix0918/status/2132261867829821913",
+      "article_url": null,
+      "likes": 142
+    },
     {
       "id": "2132063544149700741",
       "created_at_shanghai": "2026-12-13 18:42",

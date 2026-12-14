@@ -1,0 +1,9 @@
+{
+  "post_id": "2132261867829821913",
+  "source_url": "https://x.com/Khazix0918/status/2132261867829821913",
+  "title": "我用GPT-6.3 Astra花了24小时，14亿Token，复刻了《流浪地球2》的太空电梯。\n150秒，3600帧，原生4K，一镜到底。\n从地面到太空，从穿越云层到深入空间站。\n所有画面，都是GPT-6.3 Astra通过代码搭建的三维世界。\n一定要开最高画质观看，感受渲染的魅力吧。\n希望大家喜欢！ https://t.co/suo6i06itF",
+  "fetched_at": "2026-12-14 08:26 Asia/Shanghai",
+  "content_text": "我用GPT-6.3 Astra花了24小时，14亿Token，复刻了《流浪地球2》的太空电梯。\n150秒，3600帧，原生4K，一镜到底。\n从地面到太空，从穿越云层到深入空间站。\n所有画面，都是GPT-6.3 Astra通过代码搭建的三维世界。\n一定要开最高画质观看，感受渲染的魅力吧。\n希望大家喜欢！ https://t.co/suo6i06itF",
+  "status": "complete",
+  "reason": "connectors/x getPostsByIds post.fields incl. note_post; used field=text (no long-post field present, text is the whole post). Quoted posts, replied-to posts and thread continuations not concatenated."
+}
