@@ -1,0 +1,9 @@
+{
+  "post_id": "2132374793999790576",
+  "source_url": "https://x.com/Khazix0918/status/2132374793999790576",
+  "title": "人生成就+1。\n造了一条微博热搜第一。。。\n有的时候就是这样，你只顾去创作，这个世界总会在不经意间，在某个时刻，会奖励你的。\n感谢大佬们的喜欢和支持！泪目了😭 https://t.co/3LYuCruzcy https://t.co/GVJJZJup46",
+  "fetched_at": "2026-12-14 16:33 Asia/Shanghai",
+  "content_text": "人生成就+1。\n造了一条微博热搜第一。。。\n有的时候就是这样，你只顾去创作，这个世界总会在不经意间，在某个时刻，会奖励你的。\n感谢大佬们的喜欢和支持！泪目了😭 https://t.co/3LYuCruzcy https://t.co/GVJJZJup46",
+  "status": "complete",
+  "reason": "connectors/x getPostsByIds post.fields incl. note_post; used field=text (no long-post field present, text is the whole post). Quoted posts, replied-to posts and thread continuations not concatenated."
+}

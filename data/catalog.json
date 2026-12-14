@@ -1,10 +1,10 @@
 {
   "source": "@Khazix0918",
   "timezone": "Asia/Shanghai",
-  "checked_at": "2026-12-14 12:32",
-  "newest_post_id": "2132329229555831278",
+  "checked_at": "2026-12-14 16:33",
+  "newest_post_id": "2132386424901251102",
   "oldest_post_id": "2010583610324140081",
-  "coverage_note": "覆盖公开接口可见的 @Khazix0918 非转发帖，时间范围 2026-01-12 13:24 至 2026-12-14 12:17（Asia/Shanghai）。共入库 958 条（已合并 80 条同一帖的编辑快照；原始抓取 918 条，此后按例行监控新增 121 条）。账号公开 tweet_count 约 981；对 2026-01-12 之前、以及转发（is:retweet）的搜索与时间线查询均返回空，差额可能来自转发、已删除帖或接口不可见的更早内容，不编造未拉到的帖。2026-01-12 至 2026-11-18 期间按月分页已翻到没有 next_token；用户时间线交叉核对补上了少量搜索遗漏。X Article 均已回填标题、preview 与 article id。2026-11-19 起按例行监控追加新帖。",
+  "coverage_note": "覆盖公开接口可见的 @Khazix0918 非转发帖，时间范围 2026-01-12 13:24 至 2026-12-14 16:05（Asia/Shanghai）。共入库 961 条（已合并 80 条同一帖的编辑快照；原始抓取 918 条，此后按例行监控新增 124 条）。账号公开 tweet_count 约 981；对 2026-01-12 之前、以及转发（is:retweet）的搜索与时间线查询均返回空，差额可能来自转发、已删除帖或接口不可见的更早内容，不编造未拉到的帖。2026-01-12 至 2026-11-18 期间按月分页已翻到没有 next_token；用户时间线交叉核对补上了少量搜索遗漏。X Article 均已回填标题、preview 与 article id。2026-11-19 起按例行监控追加新帖。",
   "taxonomy": {
     "forms": [
       {
@@ -68,15 +68,15 @@
   },
   "counts": {
     "by_form": {
-      "reply": 489,
+      "reply": 491,
+      "main": 252,
       "article": 201,
-      "main": 251,
       "note": 17
     },
     "by_topic": {
+      "misc": 457,
+      "creation": 46,
       "model-review": 113,
-      "creation": 45,
-      "misc": 455,
       "workflow": 75,
       "tools": 166,
       "industry": 93,
@@ -84,12 +84,21 @@
     },
     "by_form_topic": {
       "reply": {
+        "misc": 392,
+        "creation": 15,
         "model-review": 25,
-        "misc": 391,
         "workflow": 20,
-        "creation": 14,
         "tools": 34,
         "industry": 5
+      },
+      "main": {
+        "misc": 48,
+        "creation": 21,
+        "workflow": 18,
+        "tools": 67,
+        "hiring": 9,
+        "model-review": 59,
+        "industry": 30
       },
       "article": {
         "creation": 10,
@@ -99,25 +108,52 @@
         "industry": 58,
         "hiring": 2
       },
-      "main": {
-        "creation": 21,
-        "workflow": 18,
-        "tools": 67,
-        "hiring": 9,
-        "model-review": 59,
-        "industry": 30,
-        "misc": 47
-      },
       "note": {
         "misc": 17
       }
     },
-    "total": 958,
+    "total": 961,
     "articles": 201,
     "raw_fetched": 918,
     "edit_snapshots_collapsed": 80
   },
   "items": [
+    {
+      "id": "2132386424901251102",
+      "created_at_shanghai": "2026-12-14 16:05",
+      "form": "reply",
+      "topic": "misc",
+      "topic_secondary": null,
+      "title": "@cj3214567667 谢谢大佬！",
+      "summary": "回复 @cj3214567667：谢谢大佬！",
+      "url": "https://x.com/Khazix0918/status/2132386424901251102",
+      "article_url": null,
+      "likes": 0
+    },
+    {
+      "id": "2132384582892913000",
+      "created_at_shanghai": "2026-12-14 15:57",
+      "form": "reply",
+      "topic": "creation",
+      "topic_secondary": "workflow",
+      "title": "@Mulight 这个反求太牛逼了，学习了，给了我新的灵感！！！",
+      "summary": "回复 @Mulight：这个反求太牛逼了，学习了，给了我新的灵感！！！",
+      "url": "https://x.com/Khazix0918/status/2132384582892913000",
+      "article_url": null,
+      "likes": 3
+    },
+    {
+      "id": "2132374793999790576",
+      "created_at_shanghai": "2026-12-14 15:19",
+      "form": "main",
+      "topic": "misc",
+      "topic_secondary": "creation",
+      "title": "人生成就+1。\n造了一条微博热搜第一。。。\n有的时候就是这样，你只顾去创作，这个世界总会在不经意间，在某个时刻，会奖励你的。\n感谢大佬们的喜欢和支持！泪目了😭 https://t.co/3LYuCruzcy https://t.co/GVJJZJup46",
+      "summary": "人生成就+1。\n造了一条微博热搜第一。。。\n有的时候就是这样，你只顾去创作，这个世界总会在不经意间，在某个时刻，会奖励你的。\n感谢大佬们的喜欢和支持！泪目了😭 https://t.co/3LYuCruzcy https://t.co/GVJJZJup46",
+      "url": "https://x.com/Khazix0918/status/2132374793999790576",
+      "article_url": null,
+      "likes": 409
+    },
     {
       "id": "2132329229555831278",
       "created_at_shanghai": "2026-12-14 12:17",

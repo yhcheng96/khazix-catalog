@@ -1,0 +1,9 @@
+{
+  "post_id": "2132384582892913000",
+  "source_url": "https://x.com/Khazix0918/status/2132384582892913000",
+  "title": "@Mulight 这个反求太牛逼了，学习了，给了我新的灵感！！！",
+  "fetched_at": "2026-12-14 16:33 Asia/Shanghai",
+  "content_text": "@Mulight 这个反求太牛逼了，学习了，给了我新的灵感！！！",
+  "status": "complete",
+  "reason": "connectors/x getPostsByIds post.fields incl. note_post; used field=text (no long-post field present, text is the whole post). Quoted posts, replied-to posts and thread continuations not concatenated."
+}
