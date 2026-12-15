@@ -1,0 +1,9 @@
+{
+  "post_id": "2132708661575446605",
+  "source_url": "https://x.com/Khazix0918/status/2132708661575446605",
+  "title": "@yanbai118 我其实本来也觉得很违和，甚至觉得这是模型的幻觉。然后我自己去验证了一下，查了很多资料，发现还真的是吐水。。。",
+  "fetched_at": "2026-12-15 14:30 Asia/Shanghai",
+  "content_text": "@yanbai118 我其实本来也觉得很违和，甚至觉得这是模型的幻觉。然后我自己去验证了一下，查了很多资料，发现还真的是吐水。。。",
+  "status": "complete",
+  "reason": "connectors/x getPostsByIds post.fields incl. note_post; used field=text (no long-post field present, text is the whole post). Quoted posts, replied-to posts and thread continuations not concatenated."
+}

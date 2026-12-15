@@ -1,0 +1,9 @@
+{
+  "post_id": "2132708501223047503",
+  "source_url": "https://x.com/Khazix0918/status/2132708501223047503",
+  "title": "今天在我公众号评论区看到的最现实的一句话：\n“天才就是 1% 的灵感加 99% 的 Token”\n先生，时代真的变了。 https://t.co/Mvw9hUWjxg",
+  "fetched_at": "2026-12-15 14:30 Asia/Shanghai",
+  "content_text": "今天在我公众号评论区看到的最现实的一句话：\n“天才就是 1% 的灵感加 99% 的 Token”\n先生，时代真的变了。 https://t.co/Mvw9hUWjxg",
+  "status": "complete",
+  "reason": "connectors/x getPostsByIds post.fields incl. note_post; used field=text (no long-post field present, text is the whole post). Quoted posts, replied-to posts and thread continuations not concatenated."
+}

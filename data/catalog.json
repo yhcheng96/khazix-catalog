@@ -1,10 +1,10 @@
 {
   "source": "@Khazix0918",
   "timezone": "Asia/Shanghai",
-  "checked_at": "2026-12-15 12:32",
-  "newest_post_id": "2132687416939204944",
+  "checked_at": "2026-12-15 14:30",
+  "newest_post_id": "2132708661575446605",
   "oldest_post_id": "2010583610324140081",
-  "coverage_note": "覆盖公开接口可见的 @Khazix0918 非转发帖，时间范围 2026-01-12 13:24 至 2026-12-15 12:01（Asia/Shanghai）。共入库 963 条（已合并 80 条同一帖的编辑快照；原始抓取 918 条，此后按例行监控新增 126 条）。账号公开 tweet_count 约 981；对 2026-01-12 之前、以及转发（is:retweet）的搜索与时间线查询均返回空，差额可能来自转发、已删除帖或接口不可见的更早内容，不编造未拉到的帖。2026-01-12 至 2026-11-18 期间按月分页已翻到没有 next_token；用户时间线交叉核对补上了少量搜索遗漏。X Article 均已回填标题、preview 与 article id。2026-11-19 起按例行监控追加新帖。",
+  "coverage_note": "覆盖公开接口可见的 @Khazix0918 非转发帖，时间范围 2026-01-12 13:24 至 2026-12-15 13:25（Asia/Shanghai）。共入库 965 条（已合并 80 条同一帖的编辑快照；原始抓取 918 条，此后按例行监控新增 128 条）。账号公开 tweet_count 约 981；对 2026-01-12 之前、以及转发（is:retweet）的搜索与时间线查询均返回空，差额可能来自转发、已删除帖或接口不可见的更早内容，不编造未拉到的帖。2026-01-12 至 2026-11-18 期间按月分页已翻到没有 next_token；用户时间线交叉核对补上了少量搜索遗漏。X Article 均已回填标题、preview 与 article id。2026-11-19 起按例行监控追加新帖。",
   "taxonomy": {
     "forms": [
       {
@@ -68,14 +68,14 @@
   },
   "counts": {
     "by_form": {
+      "reply": 493,
+      "main": 253,
       "article": 202,
-      "reply": 492,
-      "main": 252,
       "note": 17
     },
     "by_topic": {
-      "model-review": 115,
-      "misc": 457,
+      "model-review": 116,
+      "misc": 458,
       "creation": 46,
       "workflow": 75,
       "tools": 166,
@@ -83,6 +83,23 @@
       "hiring": 11
     },
     "by_form_topic": {
+      "reply": {
+        "model-review": 27,
+        "misc": 392,
+        "creation": 15,
+        "workflow": 20,
+        "tools": 34,
+        "industry": 5
+      },
+      "main": {
+        "misc": 49,
+        "creation": 21,
+        "workflow": 18,
+        "tools": 67,
+        "hiring": 9,
+        "model-review": 59,
+        "industry": 30
+      },
       "article": {
         "model-review": 30,
         "creation": 10,
@@ -91,33 +108,40 @@
         "industry": 58,
         "hiring": 2
       },
-      "reply": {
-        "model-review": 26,
-        "misc": 392,
-        "creation": 15,
-        "workflow": 20,
-        "tools": 34,
-        "industry": 5
-      },
-      "main": {
-        "misc": 48,
-        "creation": 21,
-        "workflow": 18,
-        "tools": 67,
-        "hiring": 9,
-        "model-review": 59,
-        "industry": 30
-      },
       "note": {
         "misc": 17
       }
     },
-    "total": 963,
+    "total": 965,
     "articles": 202,
     "raw_fetched": 918,
     "edit_snapshots_collapsed": 80
   },
   "items": [
+    {
+      "id": "2132708661575446605",
+      "created_at_shanghai": "2026-12-15 13:25",
+      "form": "reply",
+      "topic": "model-review",
+      "topic_secondary": null,
+      "title": "@yanbai118 我其实本来也觉得很违和，甚至觉得这是模型的幻觉。然后我自己去验证了一下，查了很多资料，发现还真的是吐水。。。",
+      "summary": "回复 @yanbai118：我其实本来也觉得很违和，甚至觉得这是模型的幻觉。然后我自己去验证了一下，查了很多资料，发现还真的是吐水。。。",
+      "url": "https://x.com/Khazix0918/status/2132708661575446605",
+      "article_url": null,
+      "likes": 0
+    },
+    {
+      "id": "2132708501223047503",
+      "created_at_shanghai": "2026-12-15 13:25",
+      "form": "main",
+      "topic": "misc",
+      "topic_secondary": null,
+      "title": "今天在我公众号评论区看到的最现实的一句话：\n“天才就是 1% 的灵感加 99% 的 Token”\n先生，时代真的变了。 https://t.co/Mvw9hUWjxg",
+      "summary": "今天在我公众号评论区看到的最现实的一句话：\n“天才就是 1% 的灵感加 99% 的 Token”\n先生，时代真的变了。 https://t.co/Mvw9hUWjxg",
+      "url": "https://x.com/Khazix0918/status/2132708501223047503",
+      "article_url": null,
+      "likes": 309
+    },
     {
       "id": "2132687416939204944",
       "created_at_shanghai": "2026-12-15 12:01",
