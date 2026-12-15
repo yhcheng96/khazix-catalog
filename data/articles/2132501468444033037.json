@@ -1,0 +1,9 @@
+{
+  "post_id": "2132501468444033037",
+  "source_url": "https://x.com/Khazix0918/status/2132501468444033037",
+  "title": "@lanshu 好完整，好全面...学习了😭目前看到的最严谨的...",
+  "fetched_at": "2026-12-15 08:35 Asia/Shanghai",
+  "content_text": "@lanshu 好完整，好全面...学习了😭目前看到的最严谨的...",
+  "status": "complete",
+  "reason": "connectors/x getPostsByIds post.fields incl. note_post; used field=text (no long-post field present, text is the whole post). Quoted posts, replied-to posts and thread continuations not concatenated."
+}
