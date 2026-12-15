@@ -1,10 +1,10 @@
 {
   "source": "@Khazix0918",
   "timezone": "Asia/Shanghai",
-  "checked_at": "2026-12-15 08:36",
-  "newest_post_id": "2132501468444033037",
+  "checked_at": "2026-12-15 12:32",
+  "newest_post_id": "2132687416939204944",
   "oldest_post_id": "2010583610324140081",
-  "coverage_note": "覆盖公开接口可见的 @Khazix0918 非转发帖，时间范围 2026-01-12 13:24 至 2026-12-14 23:42（Asia/Shanghai）。共入库 962 条（已合并 80 条同一帖的编辑快照；原始抓取 918 条，此后按例行监控新增 125 条）。账号公开 tweet_count 约 981；对 2026-01-12 之前、以及转发（is:retweet）的搜索与时间线查询均返回空，差额可能来自转发、已删除帖或接口不可见的更早内容，不编造未拉到的帖。2026-01-12 至 2026-11-18 期间按月分页已翻到没有 next_token；用户时间线交叉核对补上了少量搜索遗漏。X Article 均已回填标题、preview 与 article id。2026-11-19 起按例行监控追加新帖。",
+  "coverage_note": "覆盖公开接口可见的 @Khazix0918 非转发帖，时间范围 2026-01-12 13:24 至 2026-12-15 12:01（Asia/Shanghai）。共入库 963 条（已合并 80 条同一帖的编辑快照；原始抓取 918 条，此后按例行监控新增 126 条）。账号公开 tweet_count 约 981；对 2026-01-12 之前、以及转发（is:retweet）的搜索与时间线查询均返回空，差额可能来自转发、已删除帖或接口不可见的更早内容，不编造未拉到的帖。2026-01-12 至 2026-11-18 期间按月分页已翻到没有 next_token；用户时间线交叉核对补上了少量搜索遗漏。X Article 均已回填标题、preview 与 article id。2026-11-19 起按例行监控追加新帖。",
   "taxonomy": {
     "forms": [
       {
@@ -68,13 +68,13 @@
   },
   "counts": {
     "by_form": {
+      "article": 202,
       "reply": 492,
       "main": 252,
-      "article": 201,
       "note": 17
     },
     "by_topic": {
-      "model-review": 114,
+      "model-review": 115,
       "misc": 457,
       "creation": 46,
       "workflow": 75,
@@ -83,6 +83,14 @@
       "hiring": 11
     },
     "by_form_topic": {
+      "article": {
+        "model-review": 30,
+        "creation": 10,
+        "tools": 65,
+        "workflow": 37,
+        "industry": 58,
+        "hiring": 2
+      },
       "reply": {
         "model-review": 26,
         "misc": 392,
@@ -100,24 +108,28 @@
         "model-review": 59,
         "industry": 30
       },
-      "article": {
-        "creation": 10,
-        "model-review": 29,
-        "tools": 65,
-        "workflow": 37,
-        "industry": 58,
-        "hiring": 2
-      },
       "note": {
         "misc": 17
       }
     },
-    "total": 962,
-    "articles": 201,
+    "total": 963,
+    "articles": 202,
     "raw_fetched": 918,
     "edit_snapshots_collapsed": 80
   },
   "items": [
+    {
+      "id": "2132687416939204944",
+      "created_at_shanghai": "2026-12-15 12:01",
+      "form": "article",
+      "topic": "model-review",
+      "topic_secondary": "creation",
+      "title": "聊聊为何我如此喜欢GPT-6.3 Astra。",
+      "summary": "过去这三天，我真的过得非常非常开心。\n久违的感受到了，创作的乐趣。\n做出了一些被人喜欢的作品，一个周末，就扔出来了3个视频，单视频号，就被这么多人看过，特别开心。\n \n也解锁了一个人生新成就，靠作品，拿下了微博热搜第一。\n \n我已经很久没有这么强烈的创作欲了。\n其实这三年多，我玩过的大模型已经非常多了，也经历过无数次所…",
+      "url": "https://x.com/Khazix0918/status/2132687416939204944",
+      "article_url": "https://x.com/i/article/2132685141642510336",
+      "likes": 66
+    },
     {
       "id": "2132501468444033037",
       "created_at_shanghai": "2026-12-14 23:42",
