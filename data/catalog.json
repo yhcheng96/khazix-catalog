@@ -1,10 +1,10 @@
 {
   "source": "@Khazix0918",
   "timezone": "Asia/Shanghai",
-  "checked_at": "2026-12-15 14:30",
-  "newest_post_id": "2132708661575446605",
+  "checked_at": "2026-12-16 10:29",
+  "newest_post_id": "2132999229400572065",
   "oldest_post_id": "2010583610324140081",
-  "coverage_note": "覆盖公开接口可见的 @Khazix0918 非转发帖，时间范围 2026-01-12 13:24 至 2026-12-15 13:25（Asia/Shanghai）。共入库 965 条（已合并 80 条同一帖的编辑快照；原始抓取 918 条，此后按例行监控新增 128 条）。账号公开 tweet_count 约 981；对 2026-01-12 之前、以及转发（is:retweet）的搜索与时间线查询均返回空，差额可能来自转发、已删除帖或接口不可见的更早内容，不编造未拉到的帖。2026-01-12 至 2026-11-18 期间按月分页已翻到没有 next_token；用户时间线交叉核对补上了少量搜索遗漏。X Article 均已回填标题、preview 与 article id。2026-11-19 起按例行监控追加新帖。",
+  "coverage_note": "覆盖公开接口可见的 @Khazix0918 非转发帖，时间范围 2026-01-12 13:24 至 2026-12-16 08:40（Asia/Shanghai）。共入库 966 条（已合并 80 条同一帖的编辑快照；原始抓取 918 条，此后按例行监控新增 129 条）。账号公开 tweet_count 约 981；对 2026-01-12 之前、以及转发（is:retweet）的搜索与时间线查询均返回空，差额可能来自转发、已删除帖或接口不可见的更早内容，不编造未拉到的帖。2026-01-12 至 2026-11-18 期间按月分页已翻到没有 next_token；用户时间线交叉核对补上了少量搜索遗漏。X Article 均已回填标题、preview 与 article id。2026-11-19 起按例行监控追加新帖。",
   "taxonomy": {
     "forms": [
       {
@@ -68,13 +68,13 @@
   },
   "counts": {
     "by_form": {
+      "article": 203,
       "reply": 493,
       "main": 253,
-      "article": 202,
       "note": 17
     },
     "by_topic": {
-      "model-review": 116,
+      "model-review": 117,
       "misc": 458,
       "creation": 46,
       "workflow": 75,
@@ -83,6 +83,14 @@
       "hiring": 11
     },
     "by_form_topic": {
+      "article": {
+        "model-review": 31,
+        "creation": 10,
+        "tools": 65,
+        "workflow": 37,
+        "industry": 58,
+        "hiring": 2
+      },
       "reply": {
         "model-review": 27,
         "misc": 392,
@@ -100,24 +108,28 @@
         "model-review": 59,
         "industry": 30
       },
-      "article": {
-        "model-review": 30,
-        "creation": 10,
-        "tools": 65,
-        "workflow": 37,
-        "industry": 58,
-        "hiring": 2
-      },
       "note": {
         "misc": 17
       }
     },
-    "total": 965,
-    "articles": 202,
+    "total": 966,
+    "articles": 203,
     "raw_fetched": 918,
     "edit_snapshots_collapsed": 80
   },
   "items": [
+    {
+      "id": "2132999229400572065",
+      "created_at_shanghai": "2026-12-16 08:40",
+      "form": "article",
+      "topic": "model-review",
+      "topic_secondary": null,
+      "title": "分享5种GPT-6.3 Astra的多模态神级玩法，我愿称之为当代赛博魔法。",
+      "summary": "这次GPT-6.3 Astra在3D能力上的巨幅进步之外，其实还有一个强到夸张的能力，就是多模态的能力。\n这一次，GPT-6.3 Astra原生支持视频和音频的理解了，再配合上这玩意科研级的推理能力，于是，各种各样的奇妙但离谱的玩法，逐渐被大家开发和解锁了出来。\n比如有人让GPT通过视频里人物眼睛的倒影，推理他在看什么…",
+      "url": "https://x.com/Khazix0918/status/2132999229400572065",
+      "article_url": "https://x.com/i/article/2132994820260159488",
+      "likes": 162
+    },
     {
       "id": "2132708661575446605",
       "created_at_shanghai": "2026-12-15 13:25",
