@@ -1,10 +1,10 @@
 {
   "source": "@Khazix0918",
   "timezone": "Asia/Shanghai",
-  "checked_at": "2026-12-17 08:37",
-  "newest_post_id": "2133357909954416938",
+  "checked_at": "2026-12-17 12:28",
+  "newest_post_id": "2133414006497169918",
   "oldest_post_id": "2010583610324140081",
-  "coverage_note": "覆盖公开接口可见的 @Khazix0918 非转发帖，时间范围 2026-01-12 13:24 至 2026-12-17 08:25（Asia/Shanghai）。共入库 967 条（已合并 80 条同一帖的编辑快照；原始抓取 918 条，此后按例行监控新增 130 条）。账号公开 tweet_count 约 981；对 2026-01-12 之前、以及转发（is:retweet）的搜索与时间线查询均返回空，差额可能来自转发、已删除帖或接口不可见的更早内容，不编造未拉到的帖。2026-01-12 至 2026-11-18 期间按月分页已翻到没有 next_token；用户时间线交叉核对补上了少量搜索遗漏。X Article 均已回填标题、preview 与 article id。2026-11-19 起按例行监控追加新帖。",
+  "coverage_note": "覆盖公开接口可见的 @Khazix0918 非转发帖，时间范围 2026-01-12 13:24 至 2026-12-17 12:08（Asia/Shanghai）。共入库 969 条（已合并 80 条同一帖的编辑快照；原始抓取 918 条，此后按例行监控新增 132 条）。账号公开 tweet_count 约 981；对 2026-01-12 之前、以及转发（is:retweet）的搜索与时间线查询均返回空，差额可能来自转发、已删除帖或接口不可见的更早内容，不编造未拉到的帖。2026-01-12 至 2026-11-18 期间按月分页已翻到没有 next_token；用户时间线交叉核对补上了少量搜索遗漏。X Article 均已回填标题、preview 与 article id。2026-11-19 起按例行监控追加新帖。",
   "taxonomy": {
     "forms": [
       {
@@ -68,13 +68,13 @@
   },
   "counts": {
     "by_form": {
+      "reply": 494,
+      "main": 254,
       "article": 204,
-      "reply": 493,
-      "main": 253,
       "note": 17
     },
     "by_topic": {
-      "model-review": 118,
+      "model-review": 120,
       "misc": 458,
       "creation": 46,
       "workflow": 75,
@@ -83,6 +83,23 @@
       "hiring": 11
     },
     "by_form_topic": {
+      "reply": {
+        "model-review": 28,
+        "misc": 392,
+        "creation": 15,
+        "workflow": 20,
+        "tools": 34,
+        "industry": 5
+      },
+      "main": {
+        "model-review": 60,
+        "misc": 49,
+        "creation": 21,
+        "workflow": 18,
+        "tools": 67,
+        "hiring": 9,
+        "industry": 30
+      },
       "article": {
         "model-review": 32,
         "creation": 10,
@@ -91,33 +108,40 @@
         "industry": 58,
         "hiring": 2
       },
-      "reply": {
-        "model-review": 27,
-        "misc": 392,
-        "creation": 15,
-        "workflow": 20,
-        "tools": 34,
-        "industry": 5
-      },
-      "main": {
-        "misc": 49,
-        "creation": 21,
-        "workflow": 18,
-        "tools": 67,
-        "hiring": 9,
-        "model-review": 59,
-        "industry": 30
-      },
       "note": {
         "misc": 17
       }
     },
-    "total": 967,
+    "total": 969,
     "articles": 204,
     "raw_fetched": 918,
     "edit_snapshots_collapsed": 80
   },
   "items": [
+    {
+      "id": "2133414006497169918",
+      "created_at_shanghai": "2026-12-17 12:08",
+      "form": "reply",
+      "topic": "model-review",
+      "topic_secondary": null,
+      "title": "@tosdeso29616 开持续模式，很多时候并不是破解不了，是 GPT-6.3 Astra 偷懒，喜欢过早的结束任务。",
+      "summary": "回复 @tosdeso29616：开持续模式，很多时候并不是破解不了，是 GPT-6.3 Astra 偷懒，喜欢过早的结束任务。",
+      "url": "https://x.com/Khazix0918/status/2133414006497169918",
+      "article_url": null,
+      "likes": 0
+    },
+    {
+      "id": "2133413657392656410",
+      "created_at_shanghai": "2026-12-17 12:07",
+      "form": "main",
+      "topic": "model-review",
+      "topic_secondary": null,
+      "title": "很多人说开 Max 推理深度破解不了之类的问题，一般我建议都是开持续模式，很多时候并不是破解不了，是 GPT-6.3 Astra 偷懒，喜欢过早的结束任务。 https://t.co/WUIAiSdBwo",
+      "summary": "很多人说开 Max 推理深度破解不了之类的问题，一般我建议都是开持续模式，很多时候并不是破解不了，是 GPT-6.3 Astra 偷懒，喜欢过早的结束任务。 https://t.co/WUIAiSdBwo",
+      "url": "https://x.com/Khazix0918/status/2133413657392656410",
+      "article_url": null,
+      "likes": 11
+    },
     {
       "id": "2133357909954416938",
       "created_at_shanghai": "2026-12-17 08:25",

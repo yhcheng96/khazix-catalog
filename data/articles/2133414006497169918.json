@@ -1,0 +1,9 @@
+{
+  "post_id": "2133414006497169918",
+  "source_url": "https://x.com/Khazix0918/status/2133414006497169918",
+  "title": "@tosdeso29616 开持续模式，很多时候并不是破解不了，是 GPT-6.3 Astra 偷懒，喜欢过早的结束任务。",
+  "fetched_at": "2026-12-17 12:28 Asia/Shanghai",
+  "content_text": "@tosdeso29616 开持续模式，很多时候并不是破解不了，是 GPT-6.3 Astra 偷懒，喜欢过早的结束任务。",
+  "status": "complete",
+  "reason": "connectors/x getPostsByIds post.fields incl. note_post; used field=text (no long-post field present, text is the whole post). Quoted posts, replied-to posts and thread continuations not concatenated."
+}
