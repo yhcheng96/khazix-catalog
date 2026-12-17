@@ -1,10 +1,10 @@
 {
   "source": "@Khazix0918",
   "timezone": "Asia/Shanghai",
-  "checked_at": "2026-12-16 10:29",
-  "newest_post_id": "2132999229400572065",
+  "checked_at": "2026-12-17 08:37",
+  "newest_post_id": "2133357909954416938",
   "oldest_post_id": "2010583610324140081",
-  "coverage_note": "覆盖公开接口可见的 @Khazix0918 非转发帖，时间范围 2026-01-12 13:24 至 2026-12-16 08:40（Asia/Shanghai）。共入库 966 条（已合并 80 条同一帖的编辑快照；原始抓取 918 条，此后按例行监控新增 129 条）。账号公开 tweet_count 约 981；对 2026-01-12 之前、以及转发（is:retweet）的搜索与时间线查询均返回空，差额可能来自转发、已删除帖或接口不可见的更早内容，不编造未拉到的帖。2026-01-12 至 2026-11-18 期间按月分页已翻到没有 next_token；用户时间线交叉核对补上了少量搜索遗漏。X Article 均已回填标题、preview 与 article id。2026-11-19 起按例行监控追加新帖。",
+  "coverage_note": "覆盖公开接口可见的 @Khazix0918 非转发帖，时间范围 2026-01-12 13:24 至 2026-12-17 08:25（Asia/Shanghai）。共入库 967 条（已合并 80 条同一帖的编辑快照；原始抓取 918 条，此后按例行监控新增 130 条）。账号公开 tweet_count 约 981；对 2026-01-12 之前、以及转发（is:retweet）的搜索与时间线查询均返回空，差额可能来自转发、已删除帖或接口不可见的更早内容，不编造未拉到的帖。2026-01-12 至 2026-11-18 期间按月分页已翻到没有 next_token；用户时间线交叉核对补上了少量搜索遗漏。X Article 均已回填标题、preview 与 article id。2026-11-19 起按例行监控追加新帖。",
   "taxonomy": {
     "forms": [
       {
@@ -68,13 +68,13 @@
   },
   "counts": {
     "by_form": {
-      "article": 203,
+      "article": 204,
       "reply": 493,
       "main": 253,
       "note": 17
     },
     "by_topic": {
-      "model-review": 117,
+      "model-review": 118,
       "misc": 458,
       "creation": 46,
       "workflow": 75,
@@ -84,7 +84,7 @@
     },
     "by_form_topic": {
       "article": {
-        "model-review": 31,
+        "model-review": 32,
         "creation": 10,
         "tools": 65,
         "workflow": 37,
@@ -112,12 +112,24 @@
         "misc": 17
       }
     },
-    "total": 966,
-    "articles": 203,
+    "total": 967,
+    "articles": 204,
     "raw_fetched": 918,
     "edit_snapshots_collapsed": 80
   },
   "items": [
+    {
+      "id": "2133357909954416938",
+      "created_at_shanghai": "2026-12-17 08:25",
+      "form": "article",
+      "topic": "model-review",
+      "topic_secondary": null,
+      "title": "GPT-6.3 Astra让打码这件事，从此再无意义。",
+      "summary": "GPT-6.3 Astra大人的新能力，还在涌现，还在被人们逐渐发掘，并且越来越离谱，越来越让人冒冷汗。\n比如，昨天文章发出来以后，评论区有个朋友提到了另外一个极其离谱的用法。\n拿GPT-6.3 Astra来解马赛克。\n \n你可能还没有理解这个事有多离谱，我来给大家举个实际的例子。\n就比如说，我随手让我们小伙伴在没有我…",
+      "url": "https://x.com/Khazix0918/status/2133357909954416938",
+      "article_url": "https://x.com/i/article/2133356820085579776",
+      "likes": 14
+    },
     {
       "id": "2132999229400572065",
       "created_at_shanghai": "2026-12-16 08:40",
