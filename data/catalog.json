@@ -1,10 +1,10 @@
 {
   "source": "@Khazix0918",
   "timezone": "Asia/Shanghai",
-  "checked_at": "2026-12-17 12:28",
-  "newest_post_id": "2133414006497169918",
+  "checked_at": "2026-12-17 16:31",
+  "newest_post_id": "2133449464522367407",
   "oldest_post_id": "2010583610324140081",
-  "coverage_note": "覆盖公开接口可见的 @Khazix0918 非转发帖，时间范围 2026-01-12 13:24 至 2026-12-17 12:08（Asia/Shanghai）。共入库 969 条（已合并 80 条同一帖的编辑快照；原始抓取 918 条，此后按例行监控新增 132 条）。账号公开 tweet_count 约 981；对 2026-01-12 之前、以及转发（is:retweet）的搜索与时间线查询均返回空，差额可能来自转发、已删除帖或接口不可见的更早内容，不编造未拉到的帖。2026-01-12 至 2026-11-18 期间按月分页已翻到没有 next_token；用户时间线交叉核对补上了少量搜索遗漏。X Article 均已回填标题、preview 与 article id。2026-11-19 起按例行监控追加新帖。",
+  "coverage_note": "覆盖公开接口可见的 @Khazix0918 非转发帖，时间范围 2026-01-12 13:24 至 2026-12-17 14:29（Asia/Shanghai）。共入库 970 条（已合并 80 条同一帖的编辑快照；原始抓取 918 条，此后按例行监控新增 133 条）。账号公开 tweet_count 约 981；对 2026-01-12 之前、以及转发（is:retweet）的搜索与时间线查询均返回空，差额可能来自转发、已删除帖或接口不可见的更早内容，不编造未拉到的帖。2026-01-12 至 2026-11-18 期间按月分页已翻到没有 next_token；用户时间线交叉核对补上了少量搜索遗漏。X Article 均已回填标题、preview 与 article id。2026-11-19 起按例行监控追加新帖。",
   "taxonomy": {
     "forms": [
       {
@@ -68,26 +68,26 @@
   },
   "counts": {
     "by_form": {
-      "reply": 494,
+      "reply": 495,
       "main": 254,
       "article": 204,
       "note": 17
     },
     "by_topic": {
+      "workflow": 76,
       "model-review": 120,
       "misc": 458,
       "creation": 46,
-      "workflow": 75,
       "tools": 166,
       "industry": 93,
       "hiring": 11
     },
     "by_form_topic": {
       "reply": {
+        "workflow": 21,
         "model-review": 28,
         "misc": 392,
         "creation": 15,
-        "workflow": 20,
         "tools": 34,
         "industry": 5
       },
@@ -112,12 +112,24 @@
         "misc": 17
       }
     },
-    "total": 969,
+    "total": 970,
     "articles": 204,
     "raw_fetched": 918,
     "edit_snapshots_collapsed": 80
   },
   "items": [
+    {
+      "id": "2133449464522367407",
+      "created_at_shanghai": "2026-12-17 14:29",
+      "form": "reply",
+      "topic": "workflow",
+      "topic_secondary": null,
+      "title": "@momoai_daily 我没有骗你们...",
+      "summary": "回复 @momoai_daily：我没有骗你们...",
+      "url": "https://x.com/Khazix0918/status/2133449464522367407",
+      "article_url": null,
+      "likes": 10
+    },
     {
       "id": "2133414006497169918",
       "created_at_shanghai": "2026-12-17 12:08",

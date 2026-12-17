@@ -1,0 +1,9 @@
+{
+  "post_id": "2133449464522367407",
+  "source_url": "https://x.com/Khazix0918/status/2133449464522367407",
+  "title": "@momoai_daily 我没有骗你们...",
+  "fetched_at": "2026-12-17 16:31 Asia/Shanghai",
+  "content_text": "@momoai_daily 我没有骗你们...",
+  "status": "complete",
+  "reason": "connectors/x getPostsByIds post.fields incl. note_post; used field=text (no long-post field present, text is the whole post). Quoted posts, replied-to posts and thread continuations not concatenated."
+}
