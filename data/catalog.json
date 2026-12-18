@@ -1,10 +1,10 @@
 {
   "source": "@Khazix0918",
   "timezone": "Asia/Shanghai",
-  "checked_at": "2026-12-17 16:31",
-  "newest_post_id": "2133449464522367407",
+  "checked_at": "2026-12-18 12:34",
+  "newest_post_id": "2133770464149623120",
   "oldest_post_id": "2010583610324140081",
-  "coverage_note": "覆盖公开接口可见的 @Khazix0918 非转发帖，时间范围 2026-01-12 13:24 至 2026-12-17 14:29（Asia/Shanghai）。共入库 970 条（已合并 80 条同一帖的编辑快照；原始抓取 918 条，此后按例行监控新增 133 条）。账号公开 tweet_count 约 981；对 2026-01-12 之前、以及转发（is:retweet）的搜索与时间线查询均返回空，差额可能来自转发、已删除帖或接口不可见的更早内容，不编造未拉到的帖。2026-01-12 至 2026-11-18 期间按月分页已翻到没有 next_token；用户时间线交叉核对补上了少量搜索遗漏。X Article 均已回填标题、preview 与 article id。2026-11-19 起按例行监控追加新帖。",
+  "coverage_note": "覆盖公开接口可见的 @Khazix0918 非转发帖，时间范围 2026-01-12 13:24 至 2026-12-18 11:44（Asia/Shanghai）。共入库 971 条（已合并 80 条同一帖的编辑快照；原始抓取 918 条，此后按例行监控新增 134 条）。账号公开 tweet_count 约 981；对 2026-01-12 之前、以及转发（is:retweet）的搜索与时间线查询均返回空，差额可能来自转发、已删除帖或接口不可见的更早内容，不编造未拉到的帖。2026-01-12 至 2026-11-18 期间按月分页已翻到没有 next_token；用户时间线交叉核对补上了少量搜索遗漏。X Article 均已回填标题、preview 与 article id。2026-11-19 起按例行监控追加新帖。",
   "taxonomy": {
     "forms": [
       {
@@ -68,13 +68,13 @@
   },
   "counts": {
     "by_form": {
+      "article": 205,
       "reply": 495,
       "main": 254,
-      "article": 204,
       "note": 17
     },
     "by_topic": {
-      "workflow": 76,
+      "workflow": 77,
       "model-review": 120,
       "misc": 458,
       "creation": 46,
@@ -83,6 +83,14 @@
       "hiring": 11
     },
     "by_form_topic": {
+      "article": {
+        "workflow": 38,
+        "model-review": 32,
+        "creation": 10,
+        "tools": 65,
+        "industry": 58,
+        "hiring": 2
+      },
       "reply": {
         "workflow": 21,
         "model-review": 28,
@@ -100,24 +108,28 @@
         "hiring": 9,
         "industry": 30
       },
-      "article": {
-        "model-review": 32,
-        "creation": 10,
-        "tools": 65,
-        "workflow": 37,
-        "industry": 58,
-        "hiring": 2
-      },
       "note": {
         "misc": 17
       }
     },
-    "total": 970,
-    "articles": 204,
+    "total": 971,
+    "articles": 205,
     "raw_fetched": 918,
     "edit_snapshots_collapsed": 80
   },
   "items": [
+    {
+      "id": "2133770464149623120",
+      "created_at_shanghai": "2026-12-18 11:44",
+      "form": "article",
+      "topic": "workflow",
+      "topic_secondary": null,
+      "title": "毫无保留地分享一下，我用GPT-6.3 Astra复原圆明园的完整工作流。",
+      "summary": "我也完全没想到，我上周末的用GPT-6.3 Astra通过3D建模复刻圆明园的视频，会在网上传播的如此之广...\n \n更是登上了微博热搜第一。\n \n也非常荣幸，被各大媒体报道...真的是诚惶诚恐...\n然后也有非常多的网友，希望我分享一下工作流，到底是怎么使用GPT-6.3 Astra来配合3D建模和渲染的，甚至当时来…",
+      "url": "https://x.com/Khazix0918/status/2133770464149623120",
+      "article_url": "https://x.com/i/article/2133769243854557184",
+      "likes": 221
+    },
     {
       "id": "2133449464522367407",
       "created_at_shanghai": "2026-12-17 14:29",
