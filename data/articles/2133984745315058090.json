@@ -1,0 +1,9 @@
+{
+  "post_id": "2133984745315058090",
+  "source_url": "https://x.com/Khazix0918/status/2133984745315058090",
+  "title": "@zaizhi1112 有点吓人了...",
+  "fetched_at": "2026-12-19 08:32 Asia/Shanghai",
+  "content_text": "@zaizhi1112 有点吓人了...",
+  "status": "complete",
+  "reason": "connectors/x getUsersPosts post.fields incl. note_post and article; used field=text (no long-post field present, text is the whole post). Quoted posts, replied-to posts and thread continuations not concatenated."
+}

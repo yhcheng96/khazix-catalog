@@ -1,10 +1,10 @@
 {
   "source": "@Khazix0918",
   "timezone": "Asia/Shanghai",
-  "checked_at": "2026-12-18 12:34",
-  "newest_post_id": "2133770464149623120",
+  "checked_at": "2026-12-19 08:32",
+  "newest_post_id": "2133984745315058090",
   "oldest_post_id": "2010583610324140081",
-  "coverage_note": "覆盖公开接口可见的 @Khazix0918 非转发帖，时间范围 2026-01-12 13:24 至 2026-12-18 11:44（Asia/Shanghai）。共入库 971 条（已合并 80 条同一帖的编辑快照；原始抓取 918 条，此后按例行监控新增 134 条）。账号公开 tweet_count 约 981；对 2026-01-12 之前、以及转发（is:retweet）的搜索与时间线查询均返回空，差额可能来自转发、已删除帖或接口不可见的更早内容，不编造未拉到的帖。2026-01-12 至 2026-11-18 期间按月分页已翻到没有 next_token；用户时间线交叉核对补上了少量搜索遗漏。X Article 均已回填标题、preview 与 article id。2026-11-19 起按例行监控追加新帖。",
+  "coverage_note": "覆盖公开接口可见的 @Khazix0918 非转发帖，时间范围 2026-01-12 13:24 至 2026-12-19 01:56（Asia/Shanghai）。共入库 974 条（已合并 80 条同一帖的编辑快照；原始抓取 918 条，此后按例行监控新增 137 条）。账号公开 tweet_count 约 981；对 2026-01-12 之前、以及转发（is:retweet）的搜索与时间线查询均返回空，差额可能来自转发、已删除帖或接口不可见的更早内容，不编造未拉到的帖。2026-01-12 至 2026-11-18 期间按月分页已翻到没有 next_token；用户时间线交叉核对补上了少量搜索遗漏。X Article 均已回填标题、preview 与 article id。2026-11-19 起按例行监控追加新帖。",
   "taxonomy": {
     "forms": [
       {
@@ -68,21 +68,38 @@
   },
   "counts": {
     "by_form": {
+      "reply": 497,
+      "main": 255,
       "article": 205,
-      "reply": 495,
-      "main": 254,
       "note": 17
     },
     "by_topic": {
+      "misc": 460,
+      "hiring": 12,
       "workflow": 77,
       "model-review": 120,
-      "misc": 458,
       "creation": 46,
       "tools": 166,
-      "industry": 93,
-      "hiring": 11
+      "industry": 93
     },
     "by_form_topic": {
+      "reply": {
+        "misc": 394,
+        "workflow": 21,
+        "model-review": 28,
+        "creation": 15,
+        "tools": 34,
+        "industry": 5
+      },
+      "main": {
+        "hiring": 10,
+        "model-review": 60,
+        "misc": 49,
+        "creation": 21,
+        "workflow": 18,
+        "tools": 67,
+        "industry": 30
+      },
       "article": {
         "workflow": 38,
         "model-review": 32,
@@ -91,33 +108,52 @@
         "industry": 58,
         "hiring": 2
       },
-      "reply": {
-        "workflow": 21,
-        "model-review": 28,
-        "misc": 392,
-        "creation": 15,
-        "tools": 34,
-        "industry": 5
-      },
-      "main": {
-        "model-review": 60,
-        "misc": 49,
-        "creation": 21,
-        "workflow": 18,
-        "tools": 67,
-        "hiring": 9,
-        "industry": 30
-      },
       "note": {
         "misc": 17
       }
     },
-    "total": 971,
+    "total": 974,
     "articles": 205,
     "raw_fetched": 918,
     "edit_snapshots_collapsed": 80
   },
   "items": [
+    {
+      "id": "2133984745315058090",
+      "created_at_shanghai": "2026-12-19 01:56",
+      "form": "reply",
+      "topic": "misc",
+      "topic_secondary": null,
+      "title": "@zaizhi1112 有点吓人了...",
+      "summary": "回复 @zaizhi1112：有点吓人了...",
+      "url": "https://x.com/Khazix0918/status/2133984745315058090",
+      "article_url": null,
+      "likes": 6
+    },
+    {
+      "id": "2133969809318838358",
+      "created_at_shanghai": "2026-12-19 00:57",
+      "form": "reply",
+      "topic": "misc",
+      "topic_secondary": null,
+      "title": "@akVvgKK 哇！！！真老粉了，泪目！谢谢你这三年的关注😭",
+      "summary": "回复 @akVvgKK：哇！！！真老粉了，泪目！谢谢你这三年的关注😭",
+      "url": "https://x.com/Khazix0918/status/2133969809318838358",
+      "article_url": null,
+      "likes": 1
+    },
+    {
+      "id": "2133960805859328155",
+      "created_at_shanghai": "2026-12-19 00:21",
+      "form": "main",
+      "topic": "hiring",
+      "topic_secondary": null,
+      "title": "来 X 一年了，然后忘了一直一直没开 X 的创作者流量激励，然后这次做出了几个小爆款内容，朋友提醒才想起来才开了一下，然后今天一看.....\n不是，这是对的？？？？？？\n第一次感受到了好好做内容，也是可以挺直腰杆子挣钱的感觉...\n太凶残了... https://t.co/YrlYkvhGfw",
+      "summary": "来 X 一年了，然后忘了一直一直没开 X 的创作者流量激励，然后这次做出了几个小爆款内容，朋友提醒才想起来才开了一下，然后今天一看.....\n不是，这是对的？？？？？？\n第一次感受到了好好做内容，也是可以挺直腰杆子挣钱的感觉...\n太凶残了... https://t.co/YrlYkvhGfw",
+      "url": "https://x.com/Khazix0918/status/2133960805859328155",
+      "article_url": null,
+      "likes": 1608
+    },
     {
       "id": "2133770464149623120",
       "created_at_shanghai": "2026-12-18 11:44",
