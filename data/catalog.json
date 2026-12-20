@@ -1,10 +1,10 @@
 {
   "source": "@Khazix0918",
   "timezone": "Asia/Shanghai",
-  "checked_at": "2026-12-19 08:32",
-  "newest_post_id": "2133984745315058090",
+  "checked_at": "2026-12-20 12:35",
+  "newest_post_id": "2134492850587087014",
   "oldest_post_id": "2010583610324140081",
-  "coverage_note": "覆盖公开接口可见的 @Khazix0918 非转发帖，时间范围 2026-01-12 13:24 至 2026-12-19 01:56（Asia/Shanghai）。共入库 974 条（已合并 80 条同一帖的编辑快照；原始抓取 918 条，此后按例行监控新增 137 条）。账号公开 tweet_count 约 981；对 2026-01-12 之前、以及转发（is:retweet）的搜索与时间线查询均返回空，差额可能来自转发、已删除帖或接口不可见的更早内容，不编造未拉到的帖。2026-01-12 至 2026-11-18 期间按月分页已翻到没有 next_token；用户时间线交叉核对补上了少量搜索遗漏。X Article 均已回填标题、preview 与 article id。2026-11-19 起按例行监控追加新帖。",
+  "coverage_note": "覆盖公开接口可见的 @Khazix0918 非转发帖，时间范围 2026-01-12 13:24 至 2026-12-20 11:35（Asia/Shanghai）。共入库 975 条（已合并 80 条同一帖的编辑快照；原始抓取 918 条，此后按例行监控新增 138 条）。账号公开 tweet_count 约 981；对 2026-01-12 之前、以及转发（is:retweet）的搜索与时间线查询均返回空，差额可能来自转发、已删除帖或接口不可见的更早内容，不编造未拉到的帖。2026-01-12 至 2026-11-18 期间按月分页已翻到没有 next_token；用户时间线交叉核对补上了少量搜索遗漏。X Article 均已回填标题、preview 与 article id。2026-11-19 起按例行监控追加新帖。",
   "taxonomy": {
     "forms": [
       {
@@ -68,13 +68,13 @@
   },
   "counts": {
     "by_form": {
+      "main": 256,
       "reply": 497,
-      "main": 255,
       "article": 205,
       "note": 17
     },
     "by_topic": {
-      "misc": 460,
+      "misc": 461,
       "hiring": 12,
       "workflow": 77,
       "model-review": 120,
@@ -83,6 +83,15 @@
       "industry": 93
     },
     "by_form_topic": {
+      "main": {
+        "misc": 50,
+        "hiring": 10,
+        "model-review": 60,
+        "creation": 21,
+        "workflow": 18,
+        "tools": 67,
+        "industry": 30
+      },
       "reply": {
         "misc": 394,
         "workflow": 21,
@@ -90,15 +99,6 @@
         "creation": 15,
         "tools": 34,
         "industry": 5
-      },
-      "main": {
-        "hiring": 10,
-        "model-review": 60,
-        "misc": 49,
-        "creation": 21,
-        "workflow": 18,
-        "tools": 67,
-        "industry": 30
       },
       "article": {
         "workflow": 38,
@@ -112,12 +112,24 @@
         "misc": 17
       }
     },
-    "total": 974,
+    "total": 975,
     "articles": 205,
     "raw_fetched": 918,
     "edit_snapshots_collapsed": 80
   },
   "items": [
+    {
+      "id": "2134492850587087014",
+      "created_at_shanghai": "2026-12-20 11:35",
+      "form": "main",
+      "topic": "misc",
+      "topic_secondary": "creation",
+      "title": "这下真出息了...\n也是可以出一份小小的力，以中国创作者的身份，让世界看到我们的文化！ https://t.co/7H0FNnqZIA",
+      "summary": "这下真出息了...\n也是可以出一份小小的力，以中国创作者的身份，让世界看到我们的文化！ https://t.co/7H0FNnqZIA",
+      "url": "https://x.com/Khazix0918/status/2134492850587087014",
+      "article_url": null,
+      "likes": 420
+    },
     {
       "id": "2133984745315058090",
       "created_at_shanghai": "2026-12-19 01:56",
