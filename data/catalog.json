@@ -1,10 +1,10 @@
 {
   "source": "@Khazix0918",
   "timezone": "Asia/Shanghai",
-  "checked_at": "2026-12-20 12:35",
-  "newest_post_id": "2134492850587087014",
+  "checked_at": "2026-12-21 12:35",
+  "newest_post_id": "2134865018617532562",
   "oldest_post_id": "2010583610324140081",
-  "coverage_note": "覆盖公开接口可见的 @Khazix0918 非转发帖，时间范围 2026-01-12 13:24 至 2026-12-20 11:35（Asia/Shanghai）。共入库 975 条（已合并 80 条同一帖的编辑快照；原始抓取 918 条，此后按例行监控新增 138 条）。账号公开 tweet_count 约 981；对 2026-01-12 之前、以及转发（is:retweet）的搜索与时间线查询均返回空，差额可能来自转发、已删除帖或接口不可见的更早内容，不编造未拉到的帖。2026-01-12 至 2026-11-18 期间按月分页已翻到没有 next_token；用户时间线交叉核对补上了少量搜索遗漏。X Article 均已回填标题、preview 与 article id。2026-11-19 起按例行监控追加新帖。",
+  "coverage_note": "覆盖公开接口可见的 @Khazix0918 非转发帖，时间范围 2026-01-12 13:24 至 2026-12-21 12:14（Asia/Shanghai）。共入库 976 条（已合并 80 条同一帖的编辑快照；原始抓取 918 条，此后按例行监控新增 139 条）。账号公开 tweet_count 约 981；对 2026-01-12 之前、以及转发（is:retweet）的搜索与时间线查询均返回空，差额可能来自转发、已删除帖或接口不可见的更早内容，不编造未拉到的帖。2026-01-12 至 2026-11-18 期间按月分页已翻到没有 next_token；用户时间线交叉核对补上了少量搜索遗漏。X Article 均已回填标题、preview 与 article id。2026-11-19 起按例行监控追加新帖。",
   "taxonomy": {
     "forms": [
       {
@@ -70,7 +70,7 @@
     "by_form": {
       "main": 256,
       "reply": 497,
-      "article": 205,
+      "article": 206,
       "note": 17
     },
     "by_topic": {
@@ -80,7 +80,7 @@
       "model-review": 120,
       "creation": 46,
       "tools": 166,
-      "industry": 93
+      "industry": 94
     },
     "by_form_topic": {
       "main": {
@@ -101,23 +101,35 @@
         "industry": 5
       },
       "article": {
+        "industry": 59,
         "workflow": 38,
         "model-review": 32,
         "creation": 10,
         "tools": 65,
-        "industry": 58,
         "hiring": 2
       },
       "note": {
         "misc": 17
       }
     },
-    "total": 975,
-    "articles": 205,
+    "total": 976,
+    "articles": 206,
     "raw_fetched": 918,
     "edit_snapshots_collapsed": 80
   },
   "items": [
+    {
+      "id": "2134865018617532562",
+      "created_at_shanghai": "2026-12-21 12:14",
+      "form": "article",
+      "topic": "industry",
+      "topic_secondary": null,
+      "title": "AI正在校园里，制造一种新的不公平。",
+      "summary": "前段时间，我们在网上，经常能刷到不少大学生吐槽自己给AI花钱的帖子。\n比如这样的。\n \n当时感觉还没啥。\n直到，我们看到了这篇帖子。\n《我从未如此讨厌AI》。",
+      "url": "https://x.com/Khazix0918/status/2134865018617532562",
+      "article_url": "https://x.com/i/article/2134864520728440832",
+      "likes": 64
+    },
     {
       "id": "2134492850587087014",
       "created_at_shanghai": "2026-12-20 11:35",
