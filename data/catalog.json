@@ -1,10 +1,10 @@
 {
   "source": "@Khazix0918",
   "timezone": "Asia/Shanghai",
-  "checked_at": "2026-12-21 12:35",
-  "newest_post_id": "2134865018617532562",
+  "checked_at": "2026-12-22 08:32",
+  "newest_post_id": "2135162942467527099",
   "oldest_post_id": "2010583610324140081",
-  "coverage_note": "覆盖公开接口可见的 @Khazix0918 非转发帖，时间范围 2026-01-12 13:24 至 2026-12-21 12:14（Asia/Shanghai）。共入库 976 条（已合并 80 条同一帖的编辑快照；原始抓取 918 条，此后按例行监控新增 139 条）。账号公开 tweet_count 约 981；对 2026-01-12 之前、以及转发（is:retweet）的搜索与时间线查询均返回空，差额可能来自转发、已删除帖或接口不可见的更早内容，不编造未拉到的帖。2026-01-12 至 2026-11-18 期间按月分页已翻到没有 next_token；用户时间线交叉核对补上了少量搜索遗漏。X Article 均已回填标题、preview 与 article id。2026-11-19 起按例行监控追加新帖。",
+  "coverage_note": "覆盖公开接口可见的 @Khazix0918 非转发帖，时间范围 2026-01-12 13:24 至 2026-12-22 07:58（Asia/Shanghai）。共入库 977 条（已合并 80 条同一帖的编辑快照；原始抓取 918 条，此后按例行监控新增 140 条）。账号公开 tweet_count 约 981；对 2026-01-12 之前、以及转发（is:retweet）的搜索与时间线查询均返回空，差额可能来自转发、已删除帖或接口不可见的更早内容，不编造未拉到的帖。2026-01-12 至 2026-11-18 期间按月分页已翻到没有 next_token；用户时间线交叉核对补上了少量搜索遗漏。X Article 均已回填标题、preview 与 article id。2026-11-19 起按例行监控追加新帖。",
   "taxonomy": {
     "forms": [
       {
@@ -68,32 +68,23 @@
   },
   "counts": {
     "by_form": {
-      "main": 256,
-      "reply": 497,
+      "reply": 498,
       "article": 206,
+      "main": 256,
       "note": 17
     },
     "by_topic": {
-      "misc": 461,
+      "misc": 462,
+      "industry": 94,
       "hiring": 12,
       "workflow": 77,
       "model-review": 120,
       "creation": 46,
-      "tools": 166,
-      "industry": 94
+      "tools": 166
     },
     "by_form_topic": {
-      "main": {
-        "misc": 50,
-        "hiring": 10,
-        "model-review": 60,
-        "creation": 21,
-        "workflow": 18,
-        "tools": 67,
-        "industry": 30
-      },
       "reply": {
-        "misc": 394,
+        "misc": 395,
         "workflow": 21,
         "model-review": 28,
         "creation": 15,
@@ -108,16 +99,37 @@
         "tools": 65,
         "hiring": 2
       },
+      "main": {
+        "misc": 50,
+        "hiring": 10,
+        "model-review": 60,
+        "creation": 21,
+        "workflow": 18,
+        "tools": 67,
+        "industry": 30
+      },
       "note": {
         "misc": 17
       }
     },
-    "total": 976,
+    "total": 977,
     "articles": 206,
     "raw_fetched": 918,
     "edit_snapshots_collapsed": 80
   },
   "items": [
+    {
+      "id": "2135162942467527099",
+      "created_at_shanghai": "2026-12-22 07:58",
+      "form": "reply",
+      "topic": "misc",
+      "topic_secondary": null,
+      "title": "@Nenlyonis +10086，维护才是真的糟心事...太糟心了...",
+      "summary": "回复 @Nenlyonis 谈用AI做游戏的开发者很少讨论优化、游戏做出来只是0→1而后续维护和修复是1→正无穷。他回：+10086，维护才是真的糟心事...太糟心了...",
+      "url": "https://x.com/Khazix0918/status/2135162942467527099",
+      "article_url": null,
+      "likes": 1
+    },
     {
       "id": "2134865018617532562",
       "created_at_shanghai": "2026-12-21 12:14",
