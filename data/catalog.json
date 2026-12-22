@@ -1,10 +1,10 @@
 {
   "source": "@Khazix0918",
   "timezone": "Asia/Shanghai",
-  "checked_at": "2026-12-22 08:32",
-  "newest_post_id": "2135162942467527099",
+  "checked_at": "2026-12-22 12:31",
+  "newest_post_id": "2135202142826975414",
   "oldest_post_id": "2010583610324140081",
-  "coverage_note": "覆盖公开接口可见的 @Khazix0918 非转发帖，时间范围 2026-01-12 13:24 至 2026-12-22 07:58（Asia/Shanghai）。共入库 977 条（已合并 80 条同一帖的编辑快照；原始抓取 918 条，此后按例行监控新增 140 条）。账号公开 tweet_count 约 981；对 2026-01-12 之前、以及转发（is:retweet）的搜索与时间线查询均返回空，差额可能来自转发、已删除帖或接口不可见的更早内容，不编造未拉到的帖。2026-01-12 至 2026-11-18 期间按月分页已翻到没有 next_token；用户时间线交叉核对补上了少量搜索遗漏。X Article 均已回填标题、preview 与 article id。2026-11-19 起按例行监控追加新帖。",
+  "coverage_note": "覆盖公开接口可见的 @Khazix0918 非转发帖，时间范围 2026-01-12 13:24 至 2026-12-22 10:33（Asia/Shanghai）。共入库 978 条（已合并 80 条同一帖的编辑快照；原始抓取 918 条，此后按例行监控新增 141 条）。账号公开 tweet_count 约 981；对 2026-01-12 之前、以及转发（is:retweet）的搜索与时间线查询均返回空，差额可能来自转发、已删除帖或接口不可见的更早内容，不编造未拉到的帖。2026-01-12 至 2026-11-18 期间按月分页已翻到没有 next_token；用户时间线交叉核对补上了少量搜索遗漏。X Article 均已回填标题、preview 与 article id。2026-11-19 起按例行监控追加新帖。",
   "taxonomy": {
     "forms": [
       {
@@ -68,14 +68,14 @@
   },
   "counts": {
     "by_form": {
+      "article": 207,
       "reply": 498,
-      "article": 206,
       "main": 256,
       "note": 17
     },
     "by_topic": {
+      "industry": 95,
       "misc": 462,
-      "industry": 94,
       "hiring": 12,
       "workflow": 77,
       "model-review": 120,
@@ -83,6 +83,14 @@
       "tools": 166
     },
     "by_form_topic": {
+      "article": {
+        "industry": 60,
+        "workflow": 38,
+        "model-review": 32,
+        "creation": 10,
+        "tools": 65,
+        "hiring": 2
+      },
       "reply": {
         "misc": 395,
         "workflow": 21,
@@ -90,14 +98,6 @@
         "creation": 15,
         "tools": 34,
         "industry": 5
-      },
-      "article": {
-        "industry": 59,
-        "workflow": 38,
-        "model-review": 32,
-        "creation": 10,
-        "tools": 65,
-        "hiring": 2
       },
       "main": {
         "misc": 50,
@@ -112,12 +112,24 @@
         "misc": 17
       }
     },
-    "total": 977,
-    "articles": 206,
+    "total": 978,
+    "articles": 207,
     "raw_fetched": 918,
     "edit_snapshots_collapsed": 80
   },
   "items": [
+    {
+      "id": "2135202142826975414",
+      "created_at_shanghai": "2026-12-22 10:33",
+      "form": "article",
+      "topic": "industry",
+      "topic_secondary": "model-review",
+      "title": "OpenAI发布最强模型GPT-Ada，只是这一次，它不再属于所有人了。",
+      "summary": "距离GPT-6.3 Astra发布仅仅才过去十来天。\nOpenAI就又发布了一款新模型，GPT-Ada。\n \n只是悲哀的是，这次的新智能，并不属于所有人。\n起因是OpenAI推出了一款全新的计划，叫OpenAI Voyager，翻译过来就是“旅行者”。",
+      "url": "https://x.com/Khazix0918/status/2135202142826975414",
+      "article_url": "https://x.com/i/article/2135199709212065792",
+      "likes": 223
+    },
     {
       "id": "2135162942467527099",
       "created_at_shanghai": "2026-12-22 07:58",
