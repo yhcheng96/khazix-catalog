@@ -1,10 +1,10 @@
 {
   "source": "@Khazix0918",
   "timezone": "Asia/Shanghai",
-  "checked_at": "2026-12-22 12:31",
-  "newest_post_id": "2135202142826975414",
+  "checked_at": "2026-12-23 08:28",
+  "newest_post_id": "2135438346986160298",
   "oldest_post_id": "2010583610324140081",
-  "coverage_note": "覆盖公开接口可见的 @Khazix0918 非转发帖，时间范围 2026-01-12 13:24 至 2026-12-22 10:33（Asia/Shanghai）。共入库 978 条（已合并 80 条同一帖的编辑快照；原始抓取 918 条，此后按例行监控新增 141 条）。账号公开 tweet_count 约 981；对 2026-01-12 之前、以及转发（is:retweet）的搜索与时间线查询均返回空，差额可能来自转发、已删除帖或接口不可见的更早内容，不编造未拉到的帖。2026-01-12 至 2026-11-18 期间按月分页已翻到没有 next_token；用户时间线交叉核对补上了少量搜索遗漏。X Article 均已回填标题、preview 与 article id。2026-11-19 起按例行监控追加新帖。",
+  "coverage_note": "覆盖公开接口可见的 @Khazix0918 非转发帖，时间范围 2026-01-12 13:24 至 2026-12-23 02:12（Asia/Shanghai）。共入库 982 条（已合并 80 条同一帖的编辑快照；原始抓取 918 条，此后按例行监控新增 145 条）。账号公开 tweet_count 约 981；对 2026-01-12 之前、以及转发（is:retweet）的搜索与时间线查询均返回空，差额可能来自转发、已删除帖或接口不可见的更早内容，不编造未拉到的帖。2026-01-12 至 2026-11-18 期间按月分页已翻到没有 next_token；用户时间线交叉核对补上了少量搜索遗漏。X Article 均已回填标题、preview 与 article id。2026-11-19 起按例行监控追加新帖。",
   "taxonomy": {
     "forms": [
       {
@@ -68,21 +68,38 @@
   },
   "counts": {
     "by_form": {
+      "reply": 501,
+      "main": 257,
       "article": 207,
-      "reply": 498,
-      "main": 256,
       "note": 17
     },
     "by_topic": {
+      "misc": 464,
+      "model-review": 122,
       "industry": 95,
-      "misc": 462,
       "hiring": 12,
       "workflow": 77,
-      "model-review": 120,
       "creation": 46,
       "tools": 166
     },
     "by_form_topic": {
+      "reply": {
+        "misc": 397,
+        "model-review": 29,
+        "workflow": 21,
+        "creation": 15,
+        "tools": 34,
+        "industry": 5
+      },
+      "main": {
+        "model-review": 61,
+        "misc": 50,
+        "hiring": 10,
+        "creation": 21,
+        "workflow": 18,
+        "tools": 67,
+        "industry": 30
+      },
       "article": {
         "industry": 60,
         "workflow": 38,
@@ -91,33 +108,64 @@
         "tools": 65,
         "hiring": 2
       },
-      "reply": {
-        "misc": 395,
-        "workflow": 21,
-        "model-review": 28,
-        "creation": 15,
-        "tools": 34,
-        "industry": 5
-      },
-      "main": {
-        "misc": 50,
-        "hiring": 10,
-        "model-review": 60,
-        "creation": 21,
-        "workflow": 18,
-        "tools": 67,
-        "industry": 30
-      },
       "note": {
         "misc": 17
       }
     },
-    "total": 978,
+    "total": 982,
     "articles": 207,
     "raw_fetched": 918,
     "edit_snapshots_collapsed": 80
   },
   "items": [
+    {
+      "id": "2135438346986160298",
+      "created_at_shanghai": "2026-12-23 02:12",
+      "form": "reply",
+      "topic": "misc",
+      "topic_secondary": null,
+      "title": "@sanger90792309 我是 200 刀的 Ultra",
+      "summary": "回复 @sanger90792309：我是 200 刀的 Ultra",
+      "url": "https://x.com/Khazix0918/status/2135438346986160298",
+      "article_url": null,
+      "likes": 0
+    },
+    {
+      "id": "2135420893665124579",
+      "created_at_shanghai": "2026-12-23 01:03",
+      "form": "reply",
+      "topic": "misc",
+      "topic_secondary": null,
+      "title": "@sanger90792309 我擦，你牛逼，我一周了，一张H100都没抢到过，气昏了...",
+      "summary": "回复 @sanger90792309：我擦，你牛逼，我一周了，一张H100都没抢到过，气昏了...",
+      "url": "https://x.com/Khazix0918/status/2135420893665124579",
+      "article_url": null,
+      "likes": 1
+    },
+    {
+      "id": "2135419882896506936",
+      "created_at_shanghai": "2026-12-23 00:59",
+      "form": "reply",
+      "topic": "model-review",
+      "topic_secondary": null,
+      "title": "@ActronixLi 同，沟通起来太舒服了，而且不像GPT和Claude那么有道德感，真的啥玩意都敢给你做啊，超级舒服",
+      "summary": "回复 @ActronixLi：同，沟通起来太舒服了，而且不像GPT和Claude那么有道德感，真的啥玩意都敢给你做啊，超级舒服",
+      "url": "https://x.com/Khazix0918/status/2135419882896506936",
+      "article_url": null,
+      "likes": 10
+    },
+    {
+      "id": "2135415491078570178",
+      "created_at_shanghai": "2026-12-23 00:41",
+      "form": "main",
+      "topic": "model-review",
+      "topic_secondary": null,
+      "title": "“一根毛都没抢到”\n我还是太喜欢Gemini的人味了...抛开能力不谈，这个人味真是Claude和GPT一直都学不会的...\n太像一个一直在你旁边添油加醋的奸臣了。 https://t.co/d8CD6ElrZl",
+      "summary": "“一根毛都没抢到”\n我还是太喜欢Gemini的人味了...抛开能力不谈，这个人味真是Claude和GPT一直都学不会的...\n太像一个一直在你旁边添油加醋的奸臣了。 https://t.co/d8CD6ElrZl",
+      "url": "https://x.com/Khazix0918/status/2135415491078570178",
+      "article_url": null,
+      "likes": 159
+    },
     {
       "id": "2135202142826975414",
       "created_at_shanghai": "2026-12-22 10:33",

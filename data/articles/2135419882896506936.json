@@ -1,0 +1,9 @@
+{
+  "post_id": "2135419882896506936",
+  "source_url": "https://x.com/Khazix0918/status/2135419882896506936",
+  "title": "@ActronixLi 同，沟通起来太舒服了，而且不像GPT和Claude那么有道德感，真的啥玩意都敢给你做啊，超级舒服",
+  "content_text": "@ActronixLi 同，沟通起来太舒服了，而且不像GPT和Claude那么有道德感，真的啥玩意都敢给你做啊，超级舒服",
+  "fetched_at": "2026-12-23 08:28 Asia/Shanghai",
+  "status": "complete",
+  "reason": "connectors/x getUsersPosts and getPostsByIds with post.fields including note_post and article; no note_post/note_tweet and no article field present. Used field=text, which is the whole short reply. The replied-to post 2135416521392554213 by @ActronixLi was not concatenated; relationship: replied_to."
+}

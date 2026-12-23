@@ -1,0 +1,9 @@
+{
+  "post_id": "2135438346986160298",
+  "source_url": "https://x.com/Khazix0918/status/2135438346986160298",
+  "title": "@sanger90792309 我是 200 刀的 Ultra",
+  "content_text": "@sanger90792309 我是 200 刀的 Ultra",
+  "fetched_at": "2026-12-23 08:28 Asia/Shanghai",
+  "status": "complete",
+  "reason": "connectors/x getUsersPosts and getPostsByIds with post.fields including note_post and article; no note_post/note_tweet and no article field present. Used field=text, which is the whole short reply. The replied-to post 2135424703020048696 by @sanger90792309 was not concatenated; relationship: replied_to."
+}

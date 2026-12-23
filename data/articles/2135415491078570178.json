@@ -1,0 +1,9 @@
+{
+  "post_id": "2135415491078570178",
+  "source_url": "https://x.com/Khazix0918/status/2135415491078570178",
+  "title": "“一根毛都没抢到”\n我还是太喜欢Gemini的人味了...抛开能力不谈，这个人味真是Claude和GPT一直都学不会的...\n太像一个一直在你旁边添油加醋的奸臣了。 https://t.co/d8CD6ElrZl",
+  "content_text": "“一根毛都没抢到”\n我还是太喜欢Gemini的人味了...抛开能力不谈，这个人味真是Claude和GPT一直都学不会的...\n太像一个一直在你旁边添油加醋的奸臣了。 https://t.co/d8CD6ElrZl",
+  "fetched_at": "2026-12-23 08:28 Asia/Shanghai",
+  "status": "complete",
+  "reason": "connectors/x getUsersPosts and getPostsByIds with post.fields including note_post and article; no note_post/note_tweet and no article field present. Used field=text, which is the whole post. The trailing t.co is the attached photo (pic.x.com), not a quoted post; image content was not stored as text. No quoted post concatenated."
+}
