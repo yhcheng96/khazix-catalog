@@ -1,0 +1,9 @@
+{
+  "post_id": "2135563881527583200",
+  "source_url": "https://x.com/Khazix0918/status/2135563881527583200",
+  "title": "以前的推荐算法，都在不断满足你已有的兴趣。\n\n但有了 AI 以后，我们其实可以拥有一种新的个性化推荐：去发现那些自己尚未形成的兴趣。\n\n这个 Prompt 我已经连续用了 20 天，每天早上都会收到一篇关于自己认知盲区的文章，还挺享受这个过程的。\n\n把完整版 Prompt 放在这里，方便大家复制⬇️。 https://t.co/aSFlK8pCzJ",
+  "content_text": "以前的推荐算法，都在不断满足你已有的兴趣。\n\n但有了 AI 以后，我们其实可以拥有一种新的个性化推荐：去发现那些自己尚未形成的兴趣。\n\n这个 Prompt 我已经连续用了 20 天，每天早上都会收到一篇关于自己认知盲区的文章，还挺享受这个过程的。\n\n把完整版 Prompt 放在这里，方便大家复制⬇️。 https://t.co/aSFlK8pCzJ",
+  "fetched_at": "2026-12-23 10:34 Asia/Shanghai",
+  "status": "complete",
+  "reason": "connectors/x getUsersPosts with post.fields including note_post and article; no note_post/note_tweet and no article field present. Used field=text, which is the whole post. The trailing t.co is the quote link to own article 2135563695250092493; the quoted article was not concatenated; relationship: quoted. No replacement characters."
+}
