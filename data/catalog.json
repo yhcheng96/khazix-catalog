@@ -1,10 +1,10 @@
 {
   "source": "@Khazix0918",
   "timezone": "Asia/Shanghai",
-  "checked_at": "2026-12-23 10:34",
-  "newest_post_id": "2135563881527583200",
+  "checked_at": "2026-12-25 12:31",
+  "newest_post_id": "2136307479030149436",
   "oldest_post_id": "2010583610324140081",
-  "coverage_note": "覆盖公开接口可见的 @Khazix0918 非转发帖，时间范围 2026-01-12 13:24 至 2026-12-23 10:31（Asia/Shanghai）。共入库 984 条（已合并 80 条同一帖的编辑快照；原始抓取 918 条，此后按例行监控新增 147 条）。账号公开 tweet_count 约 981；对 2026-01-12 之前、以及转发（is:retweet）的搜索与时间线查询均返回空，差额可能来自转发、已删除帖或接口不可见的更早内容，不编造未拉到的帖。2026-01-12 至 2026-11-18 期间按月分页已翻到没有 next_token；用户时间线交叉核对补上了少量搜索遗漏。X Article 均已回填标题、preview 与 article id。2026-11-19 起按例行监控追加新帖。",
+  "coverage_note": "覆盖公开接口可见的 @Khazix0918 非转发帖，时间范围 2026-01-12 13:24 至 2026-12-25 11:46（Asia/Shanghai）。共入库 985 条（已合并 80 条同一帖的编辑快照；原始抓取 918 条，此后按例行监控新增 148 条）。账号公开 tweet_count 约 981；对 2026-01-12 之前、以及转发（is:retweet）的搜索与时间线查询均返回空，差额可能来自转发、已删除帖或接口不可见的更早内容，不编造未拉到的帖。2026-01-12 至 2026-11-18 期间按月分页已翻到没有 next_token；用户时间线交叉核对补上了少量搜索遗漏。X Article 均已回填标题、preview 与 article id。2026-11-19 起按例行监控追加新帖。",
   "taxonomy": {
     "forms": [
       {
@@ -69,7 +69,7 @@
   "counts": {
     "by_form": {
       "main": 258,
-      "article": 208,
+      "article": 209,
       "reply": 501,
       "note": 17
     },
@@ -77,7 +77,7 @@
       "workflow": 79,
       "misc": 464,
       "model-review": 122,
-      "industry": 95,
+      "industry": 96,
       "hiring": 12,
       "creation": 46,
       "tools": 166
@@ -94,7 +94,7 @@
       },
       "article": {
         "workflow": 39,
-        "industry": 60,
+        "industry": 61,
         "model-review": 32,
         "creation": 10,
         "tools": 65,
@@ -112,12 +112,24 @@
         "misc": 17
       }
     },
-    "total": 984,
-    "articles": 208,
+    "total": 985,
+    "articles": 209,
     "raw_fetched": 918,
     "edit_snapshots_collapsed": 80
   },
   "items": [
+    {
+      "id": "2136307479030149436",
+      "created_at_shanghai": "2026-12-25 11:46",
+      "form": "article",
+      "topic": "industry",
+      "topic_secondary": null,
+      "title": "聊聊大睡理论，和那些终将过时的创造。",
+      "summary": "最近，整个世界都有一个特别火的说法，叫大睡理论。\n大概意思就是，因为AI进步的速度实在是太快了，很多今天想破脑袋都解决不了的问题，睡一觉，等下一个模型出来，所有的困难你就会发现，就全给你解决了。",
+      "url": "https://x.com/Khazix0918/status/2136307479030149436",
+      "article_url": "https://x.com/i/article/2136306601317539840",
+      "likes": 86
+    },
     {
       "id": "2135563881527583200",
       "created_at_shanghai": "2026-12-23 10:31",
