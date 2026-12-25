@@ -2,8 +2,8 @@
   "post_id": "2135563881527583200",
   "source_url": "https://x.com/Khazix0918/status/2135563881527583200",
   "title": "以前的推荐算法，都在不断满足你已有的兴趣。\n\n但有了 AI 以后，我们其实可以拥有一种新的个性化推荐：去发现那些自己尚未形成的兴趣。\n\n这个 Prompt 我已经连续用了 20 天，每天早上都会收到一篇关于自己认知盲区的文章，还挺享受这个过程的。\n\n把完整版 Prompt 放在这里，方便大家复制⬇️。 https://t.co/aSFlK8pCzJ",
-  "content_text": "以前的推荐算法，都在不断满足你已有的兴趣。\n\n但有了 AI 以后，我们其实可以拥有一种新的个性化推荐：去发现那些自己尚未形成的兴趣。\n\n这个 Prompt 我已经连续用了 20 天，每天早上都会收到一篇关于自己认知盲区的文章，还挺享受这个过程的。\n\n把完整版 Prompt 放在这里，方便大家复制⬇️。 https://t.co/aSFlK8pCzJ",
-  "fetched_at": "2026-12-23 10:34 Asia/Shanghai",
+  "content_text": "以前的推荐算法，都在不断满足你已有的兴趣。\n\n但有了 AI 以后，我们其实可以拥有一种新的个性化推荐：去发现那些自己尚未形成的兴趣。\n\n这个 Prompt 我已经连续用了 20 天，每天早上都会收到一篇关于自己认知盲区的文章，还挺享受这个过程的。\n\n把完整版 Prompt 放在这里，方便大家复制⬇️。\n\n请基于你对我的了解，结合维果茨基的「最近发展区」理论，每天为我写一篇拓展我认知边界的文章。主动探索那些我尚未掌握、但经过适当引导和独立思考就能理解的知识，动态调整学习难度，通过案例、反问和跨学科联想，引导我深入思考，真正理解和内化知识，不断拓展我的认知边界。请为文章中的关键知识和观点附上真实、可核实的参考来源及链接。并参考以往的学习记录，避免重复推荐已经分享过的内容。最后，提出三个具体、可回答且非开放性的问题，检验我是否真正理解了所学知识的核心原理。",
+  "fetched_at": "2026-12-25 16:30 Asia/Shanghai",
   "status": "complete",
-  "reason": "connectors/x getUsersPosts with post.fields including note_post and article; no note_post/note_tweet and no article field present. Used field=text, which is the whole post. The trailing t.co is the quote link to own article 2135563695250092493; the quoted article was not concatenated; relationship: quoted. No replacement characters."
+  "reason": "connectors/x getPostsById and getUsersPosts with post.fields including note_tweet. The text field holds only the opening and ends with the quote t.co link; note_tweet.text is the full long-post body, including the prompt that follows「把完整版 Prompt 放在这里，方便大家复制⬇️。」. Used note_tweet.text, not the truncated text field. The quoted article 2135563695250092493 was not concatenated; relationship: quoted. edit_history_tweet_ids is only this post id, so the source was not edited; the previous file was marked complete from text because an earlier fetch did not expose note_tweet. No replacement characters."
 }
