@@ -5,3 +5,6 @@ Thumbs.db
 *.log
 .venv/
 node_modules/
+# Private voice clips and import packs must stay out of Pages.
+/audio/local/
+方舟样音包*.json

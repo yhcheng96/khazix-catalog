@@ -12,7 +12,7 @@
   <link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png?v=20261206">
   <meta name="apple-mobile-web-app-title" content="卡兹克">
   <script>try{var t=localStorage.getItem('khazix-catalog.theme');if(t==='dark'||t==='light')document.documentElement.dataset.theme=t;}catch(e){}</script>
-  <link rel="stylesheet" href="css/app.css?v=20261206-mobile-focus1">
+  <link rel="stylesheet" href="css/app.css?v=20261227-voices2">
 </head>
 <body>
   <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -36,6 +36,10 @@
     <symbol id="i-sort" viewBox="0 0 24 24"><path d="M7 4v16M3 16l4 4 4-4M17 20V4M13 8l4-4 4 4"/></symbol>
     <symbol id="i-scope" viewBox="0 0 24 24"><path d="M4 6h16M4 12h10M4 18h6"/></symbol>
     <symbol id="i-gear" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.6 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.6-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></symbol>
+    <symbol id="i-wave" viewBox="0 0 24 24"><path d="M2 10v4m4-8v12m4-15v18m4-13v8m4-11v14m4-9v4" stroke-width="2.3"/></symbol>
+    <symbol id="i-tune" viewBox="0 0 24 24"><path d="M3 7h3m5 0h10M3 17h10m5 0h3"/><circle cx="8.5" cy="7" r="2.5"/><circle cx="15.5" cy="17" r="2.5"/></symbol>
+    <symbol id="i-voice-check" viewBox="0 0 24 24"><path d="m5 12 4.5 4.5L19 7" stroke-width="2.8"/></symbol>
+    <symbol id="i-voice-play" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6.6 5.9c0-1.6 1.6-2.4 2.9-1.6l10 6.1c1.2.8 1.2 2.4 0 3.2l-10 6.1c-1.3.8-2.9 0-2.9-1.6z"/></symbol>
     <symbol id="i-volume" viewBox="0 0 24 24"><path d="M11 5 6.5 9H3v6h3.5l4.5 4zM15 9a4 4 0 0 1 0 6M18 6a8 8 0 0 1 0 12"/></symbol>
     <symbol id="i-play" viewBox="0 0 24 24"><path d="m8 5 11 7-11 7z"/></symbol>
     <symbol id="i-pause" viewBox="0 0 24 24"><path d="M9 5v14M15 5v14"/></symbol>
@@ -79,8 +83,9 @@
         <button type="button" id="ai-global-settings" class="icon-btn has-dot" data-tip="AI 设置" aria-label="AI 设置" disabled>
           <svg class="ic"><use href="#i-sparkles"/></svg><span id="ai-config-state" class="sr-only"> · 未配置</span>
         </button>
-        <button type="button" id="speech-global-settings" class="icon-btn has-dot" data-tip="语音朗读设置" aria-label="语音朗读设置" disabled>
-          <svg class="ic"><use href="#i-volume"/></svg><span id="speech-config-state" class="sr-only"> · 未配置</span>
+        <button type="button" id="speech-global-settings" class="voice-switch" aria-label="选择朗读音色" aria-haspopup="dialog" aria-controls="speech-settings-dialog" disabled>
+          <svg class="ic voice-glyph" aria-hidden="true"><use href="#i-wave"/></svg>
+          <span class="voice-caption"></span><svg class="ic voice-caret" aria-hidden="true"><use href="#i-chev-down"/></svg>
         </button>
         <button type="button" id="theme-toggle" class="icon-btn theme-btn" data-tip="切换外观" aria-label="切换浅色 / 深色外观">
           <svg class="ic sun"><use href="#i-sun"/></svg><svg class="ic moon"><use href="#i-moon"/></svg>
@@ -180,7 +185,16 @@
     <h3 id="ai-article-title"></h3>
     <div class="ai-reading-meta">
       <span class="meta-with-icon"><svg class="ic"><use href="#i-book"/></svg><span id="ai-source-note">将读取已抓取的原文</span></span>
-      <div class="reading-links"><button type="button" id="ai-summary-speak" class="speech-btn" data-label="朗读总结" aria-label="朗读总结" hidden><svg class="ic"><use href="#i-volume"/></svg></button><a id="ai-original-link" target="_blank" rel="noopener noreferrer">阅读原文<svg class="ic"><use href="#i-arrow-out"/></svg></a></div>
+      <div class="reading-links">
+        <div class="voice-transport">
+          <button type="button" id="ai-summary-speak" class="speech-btn" data-label="朗读总结" aria-label="朗读总结" hidden><svg class="ic"><use href="#i-voice-play"/></svg></button>
+          <button type="button" id="speech-quick-voice" class="voice-switch" aria-label="切换朗读音色" aria-haspopup="dialog" aria-controls="speech-settings-dialog">
+            <svg class="ic voice-glyph" aria-hidden="true"><use href="#i-wave"/></svg>
+            <span class="voice-caption"></span><svg class="ic voice-caret" aria-hidden="true"><use href="#i-chev-down"/></svg>
+          </button>
+        </div>
+        <a id="ai-original-link" target="_blank" rel="noopener noreferrer">阅读原文<svg class="ic"><use href="#i-arrow-out"/></svg></a>
+      </div>
     </div>
     <p id="ai-status" role="status" aria-live="polite"></p>
     <p id="ai-timing" class="ai-hint"></p>
@@ -238,37 +252,58 @@
       <p id="ai-settings-status" role="status" aria-live="polite"></p>
     </form>
   </dialog>
-  <dialog class="ai-dialog ai-config-dialog" id="speech-settings-dialog" aria-labelledby="speech-settings-heading">
-    <div class="ai-dialog-header">
-      <div><p class="eyebrow small">字节跳动 · 豆包语音</p><h2 id="speech-settings-heading">语音朗读设置</h2></div>
-      <button type="button" id="speech-settings-close" class="icon-btn ai-close" aria-label="关闭语音朗读设置"><svg class="ic"><use href="#i-x"/></svg></button>
+  <dialog class="ai-dialog voice-panel" id="speech-settings-dialog" aria-labelledby="speech-settings-heading">
+    <div class="voice-head">
+      <button type="button" class="icon-btn" id="speech-back" aria-label="返回音色列表" hidden><svg class="ic"><use href="#i-chev-left"/></svg></button>
+      <h2 id="speech-settings-heading" tabindex="-1" autofocus>朗读音色</h2>
+      <button type="button" id="speech-connections" class="voice-link"><svg class="ic"><use href="#i-tune"/></svg>连接设置</button>
+      <button type="button" class="icon-btn" id="speech-settings-close" aria-label="关闭音色面板"><svg class="ic"><use href="#i-x"/></svg></button>
     </div>
-    <form id="speech-settings-form">
+    <div id="speech-picker">
+      <div class="voice-groups">
+        <section aria-labelledby="ark-heading">
+          <div class="voice-section-title">
+            <h3 id="ark-heading">火山方舟 <span>Seed-Audio 1.5</span></h3>
+            <button id="voice-import" type="button" class="voice-link" aria-describedby="speech-note">导入样音</button>
+            <input id="voice-file" type="file" accept=".json,application/json" hidden>
+          </div>
+          <div id="ark-voices"></div>
+        </section>
+        <section aria-labelledby="doubao-heading">
+          <h3 id="doubao-heading">豆包语音 <span>TTS 2.0</span></h3>
+          <div id="doubao-voices"></div>
+        </section>
+      </div>
+      <div class="voice-speed">
+        <span id="speed-label">语速</span>
+        <div id="speech-rate" role="group" aria-labelledby="speed-label"></div>
+      </div>
+      <p id="speech-note"></p>
+      <button type="button" id="speech-generate" class="voice-link" hidden>生成试听（按账户计费）</button>
+    </div>
+    <form id="speech-settings-form" hidden>
       <div class="ai-settings">
-        <label for="speech-key"><svg class="ic"><use href="#i-key"/></svg>火山引擎 API Key</label>
-        <input id="speech-key" type="password" autocomplete="off" spellcheck="false" placeholder="输入火山引擎 API Key" required>
-        <label for="speech-proxy"><svg class="ic"><use href="#t-industry"/></svg>Cloudflare Worker 地址</label>
-        <input id="speech-proxy" type="url" autocomplete="off" spellcheck="false" placeholder="https://your-worker.workers.dev" required>
-        <label for="speech-model"><svg class="ic"><use href="#i-volume"/></svg>语音模型</label>
-        <input id="speech-model" type="text" value="豆包语音合成 2.0" readonly aria-describedby="speech-model-help">
-        <label for="speech-voice"><svg class="ic"><use href="#i-volume"/></svg>固定音色</label>
-        <select id="speech-voice">
-          <option value="zh_female_vv_uranus_bigtts">Vivi 2.0 · 自然清晰（推荐）</option>
-          <option value="zh_female_qingxinnvsheng_uranus_bigtts">清新女声 2.0 · 清爽自然</option>
-          <option value="zh_female_wenroushunv_uranus_bigtts">温柔淑女 2.0 · 柔和舒缓</option>
-          <option value="zh_female_cancan_uranus_bigtts">知性灿灿 2.0 · 沉稳知性</option>
-        </select>
-        <p class="ai-hint" id="speech-model-help">使用 seed-tts-2.0 与固定女声，分段播放仍保持同一音色。仅在你点击朗读图标后生成语音。</p>
+        <label for="speech-ark-key">火山方舟 API Key</label>
+        <input id="speech-ark-key" type="password" autocomplete="off" spellcheck="false" placeholder="用于家常、爽朗、方舟 Vivi 和初代旁白">
+        <label class="speech-remember"><input id="speech-remember-ark" type="checkbox">在此浏览器记住方舟密钥</label>
+        <p class="ai-hint">直连方舟。家常和爽朗默认按风格朗读，有样音时会把对应人声随每段正文发给方舟。</p>
+        <label for="speech-key">豆包语音 API Key</label>
+        <input id="speech-key" type="password" autocomplete="off" spellcheck="false" placeholder="用于豆包 Vivi 和小何">
+        <label class="speech-remember"><input id="speech-remember" type="checkbox">在此浏览器记住豆包密钥</label>
+        <label for="speech-proxy">Cloudflare Worker 地址</label>
+        <input id="speech-proxy" type="url" autocomplete="off" spellcheck="false" placeholder="https://your-worker.workers.dev">
+        <p class="ai-hint">豆包密钥和朗读文本会经此地址转发。仅填写你信任的 HTTPS 地址。</p>
       </div>
-      <p class="ai-hint privacy"><svg class="ic"><use href="#i-info"/></svg><span>密钥仅保存在本机浏览器，通过你自己的 Cloudflare Worker 转发至豆包语音服务，Worker 不保存密钥。费用由密钥所属账户承担，你需要先开通豆包语音合成 2.0。</span></p>
+      <p class="ai-hint">只需配置想用的服务。在线合成按各自账户计费。</p>
       <div class="ai-actions">
-        <button type="button" id="speech-forget" class="btn-ghost danger"><svg class="ic"><use href="#i-trash"/></svg>清除配置</button>
-        <button type="submit" class="btn-primary ai-primary" id="speech-save-settings">保存设置</button>
+        <button type="button" id="speech-forget" class="btn-ghost danger">清除配置</button>
+        <button type="submit" class="btn-primary ai-primary" id="speech-save-settings">保存连接</button>
       </div>
-      <p id="speech-settings-status" role="status" aria-live="polite"></p>
     </form>
+    <p id="speech-settings-status" role="status" aria-live="polite"></p>
   </dialog>
   <noscript><p class="error">请启用 JavaScript 以加载和筛选目录。</p></noscript>
-  <script src="js/app.js?v=20261206-mobile-focus1"></script>
+  <script src="js/speech.js?v=20261227-voices2"></script>
+  <script src="js/app.js?v=20261227-voices2"></script>
 </body>
 </html>
