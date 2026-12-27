@@ -4,15 +4,16 @@
 function createSpeechPlayer({$,icon,status}) {
   const arkUrl = 'https://ark.cn-beijing.volces.com/api/v3/contents/generations';
   const doubaoVivi = 'zh_female_vv_uranus_bigtts';
+  const xiaohe = 'zh_female_xiaohe_uranus_bigtts';
   const voices = {
-    'ark-home': {name:'家常',tone:'自然松弛',clip:'home',wave:'211288d60a9accec805bf8875003babccfd961',color:'apricot',
-      style:'用放松的北方普通话，像和朋友分享刚刚发生的事。中音偏低，温厚，轻声带笑，自然停连。'},
-    'ark-bright': {name:'爽朗',tone:'利落明快',clip:'bright',wave:'1210277f700aafbbba07ae97810099debecc84',color:'azure',
-      style:'用北方普通话，中低声区带一点沙，像跟熟人聊天，口吻爽朗，语速轻快，重点清楚。'},
-    'ark-vivi': {name:'Vivi',tone:'明亮亲切',clip:'vivi',wave:'499f10c8cb9b980111fc9ab911c9dcdbaaa672',color:'orchid',speaker:doubaoVivi},
-    'ark-classic': {name:'初代旁白',tone:'原站提示词 · 声线可变',color:'slate'},
-    [doubaoVivi]: {name:'Vivi',tone:'清晰舒缓',sample:'vv',wave:'bfbb67becbfcb81aaceacda62dcbb6ebddee61',color:'jade'},
-    zh_female_xiaohe_uranus_bigtts: {name:'小何',tone:'轻快交谈',sample:'xiaohe',wave:'feba2aacaaeab81cabcbba963d691b7c9ac961',color:'rose'},
+    'ark-home': {name:'家常',tone:'温柔松弛的女声',speaker:xiaohe,clip:'home',wave:'211288d60a9accec805bf8875003babccfd961',color:'apricot',
+      style:'温柔、松弛的普通话女声，像在家和朋友聊天，轻声带笑，自然停连。'},
+    'ark-bright': {name:'爽朗',tone:'清亮明快的女声',speaker:'zh_female_cancan_uranus_bigtts',clip:'bright',wave:'1210277f700aafbbba07ae97810099debecc84',color:'azure',
+      style:'清亮、有活力的普通话女声，像跟熟人聊天，口吻爽朗，语速轻快，重点清楚。'},
+    'ark-vivi': {name:'Vivi',tone:'明亮亲切的女声',clip:'vivi',wave:'499f10c8cb9b980111fc9ab911c9dcdbaaa672',color:'orchid',speaker:doubaoVivi},
+    'ark-classic': {name:'初代旁白',tone:'自然亲切的女旁白',color:'slate'},
+    [doubaoVivi]: {name:'Vivi',tone:'清晰舒缓的女声',sample:'vv',wave:'bfbb67becbfcb81aaceacda62dcbb6ebddee61',color:'jade'},
+    [xiaohe]: {name:'小何',tone:'轻快交谈的女声',sample:'xiaohe',wave:'feba2aacaaeab81cabcbba963d691b7c9ac961',color:'rose'},
   };
   const rates = [0.9,1,1.1,1.25,1.5];
   const isArk = id => id.startsWith('ark-');
@@ -90,14 +91,17 @@ function createSpeechPlayer({$,icon,status}) {
   }
   function stopAudio(playback) {
     clearTimeout(playback.timeout);
+    clearTimeout(playback.slowTimer);
+    playback.detachStream?.();
     playback.controller.abort();
-    if (playback.audio) {
-      playback.audio.onended = null;
-      playback.audio.onerror = null;
-      playback.audio.ontimeupdate = null;
-      playback.audio.pause();
-      playback.audio.removeAttribute('src');
-      playback.audio.load();
+    for (const audio of [playback.audio,playback.preloaded]) {
+      if (!audio) continue;
+      audio.onended = null;
+      audio.onerror = null;
+      audio.ontimeupdate = null;
+      audio.pause();
+      audio.removeAttribute('src');
+      audio.load();
     }
   }
   function resetSpeech() {
@@ -129,38 +133,40 @@ function createSpeechPlayer({$,icon,status}) {
       .trim();
     return Array.from(text).slice(0,9500).join('');
   }
-  function splitSpeechText(text) {
-    const chunks = [];
-    let current = '';
-    const size = (value) => Array.from(value).length;
-    const limit = () => chunks.length ? 220 : 150;
-    const flush = () => {if (current.trim()) chunks.push(current.trim());current = '';};
-    for (const raw of text.split(/\n+/)) {
-      let rest = raw.trim();
-      if (!rest) continue;
-      if (current && size(current)+size(rest)+1 > limit()) flush();
-      while (size(rest) > limit()) {
-        if (current) flush();
-        const characters = Array.from(rest);
-        const maximum = limit();
-        let cut = maximum;
-        for (let i = maximum;i >= Math.floor(maximum*.55);i--) {
-          if (/[。！？!?；;]/.test(characters[i-1])) {cut = i;break;}
-        }
-        if (cut === maximum && !/[。！？!?；;]/.test(characters[maximum-1])) {
-          for (let i = maximum;i >= Math.floor(maximum*.7);i--) {
-            if (/[，,、]/.test(characters[i-1])) {cut = i;break;}
-          }
-        }
-        chunks.push(characters.slice(0,cut).join('').trim());
-        rest = characters.slice(cut).join('').trim();
+  // Commit only stable prefixes while the summary is arriving. Use the same cuts
+  // for a finished summary, so switching narrators never changes the text offset.
+  function splitSpeechText(text,complete = true) {
+    const chars = Array.from(text), chunks = [];
+    let start = 0;
+    while (start < chars.length) {
+      const limit = [34,68,116][chunks.length] || 220;
+      const end = Math.min(chars.length,start+limit);
+      const min = start + (chunks.length ? Math.floor(limit*.55) : 12);
+      let boundary = 0, soft = 0;
+      for (let i = min-1; i < end; i++) {
+        if (/[。！？!?；;\n]/.test(chars[i])) {
+          boundary = i+1;
+          if (!chunks.length) break;
+        } else if (/[，,：:、]/.test(chars[i])) soft = i+1;
       }
-      if (rest) current = current ? `${current}\n${rest}` : rest;
+      const tail = end === chars.length && (chunks.length > 0 || !boundary);
+      if (tail && !complete) break;
+      let cut = tail ? end : boundary || soft || end;
+      // Keep quotes with the preceding sentence, and avoid splitting Latin words and numbers.
+      while (cut < chars.length && /[”’」』）】]/.test(chars[cut])) cut++;
+      if (cut === end && cut < chars.length && /[A-Za-z0-9]/.test(chars[cut])) {
+        let word = cut;
+        while (word > start && /[A-Za-z0-9._%+-]/.test(chars[word-1])) word--;
+        if (word > start+6) cut = word;
+      }
+      const value = chars.slice(start,cut).join('').trim();
+      if (value) chunks.push(value);
+      start = cut;
+      while (start < chars.length && /\s/.test(chars[start])) start++;
     }
-    flush();
     return chunks;
   }
-  async function readDoubaoAudio(response) {
+  async function readDoubaoAudio(response,onBytes) {
     if (!response.body) throw new Error('浏览器无法读取豆包语音流。');
     const reader = response.body.getReader();
     const decoder = new TextDecoder();
@@ -179,7 +185,7 @@ function createSpeechPlayer({$,icon,status}) {
           const binary = atob(message.data);
           const bytes = new Uint8Array(binary.length);
           for (let i = 0;i < binary.length;i++) bytes[i] = binary.charCodeAt(i);
-          parts.push(bytes);
+          if (bytes.length) {parts.push(bytes);onBytes?.(bytes);}
         }
       }
     };
@@ -208,21 +214,19 @@ function createSpeechPlayer({$,icon,status}) {
   function arkBody(session,text) {
     const voice = voices[session.config.voice];
     const content = [];
-    if (voice.style || voice.speaker) {
-      const url = voice.speaker ? 'speaker://' + voice.speaker :
-        pack && 'data:audio/mp3;base64,' + pack[voice.clip];
+    if (voice.speaker) {
+      const url = pack && voice.style ? 'data:audio/mp3;base64,' + pack[voice.clip] : 'speaker://' + voice.speaker;
       const style = voice.style || '用亲切、明亮的普通话，像和朋友分享自己的见闻，语气有轻重。';
-      const binding = url ? '音色绑定 @音频1。' : '由一位成年男性朗读。';
-      content.push({type:'text',text:`只要一位说话人的清晰干声。${binding}${style} 不要音乐、环境声、音效或评论。只逐字朗读以下正文一次，不要增减或改写：\n\n${text}`});
-      if (url) content.push({type:'audio_url',audio_url:{url},role:'reference_audio'});
+      content.push({type:'text',text:`只要一位成年女性的清晰干声，音色绑定 @音频1。${style} 不要音乐、环境声、音效或评论。只逐字朗读以下正文一次，不要增减或改写：\n\n${text}`});
+      content.push({type:'audio_url',audio_url:{url},role:'reference_audio'});
     } else {
-      // Original site narration (24649c9) did not specify a speaker.
-      content.push({type:'text',text:`一位语气自然、清晰、亲切的成年中文旁白，以中等语速朗读以下内容。不要添加背景音乐、音效、评论或额外内容：\n\n${text}`});
+      // Keep the original narration style with the requested female voice.
+      content.push({type:'text',text:`一位语气自然、清晰、亲切的成年女性中文旁白，以中等语速朗读以下内容。不要添加背景音乐、音效、评论或额外内容：\n\n${text}`});
     }
     return {model:'doubao-seed-audio-1-5-261128',content,output_format:'mp3',
       audio_config:{sample_rate:44100,speech_rate:0,loudness_rate:0,pitch_rate:0}};
   }
-  async function requestSpeechChunk(session,text) {
+  async function requestSpeechChunk(session,text,onBytes) {
     const {voice,key,arkKey,proxy} = session.config;
     const ark = isArk(voice);
     const provider = ark ? '火山方舟' : '豆包语音';
@@ -242,15 +246,139 @@ function createSpeechPlayer({$,icon,status}) {
         const errors = {400:'请求未被接受，请检查模型和音色。',401:'密钥无效或已过期，请检查连接设置。',403:'没有使用权限，请确认模型已开通。',404:'服务或模型不存在，请检查连接设置。',429:'额度不足或请求过于频繁，请稍后重试。'};
         throw new Error(provider + (errors[response.status] || `暂时不可用（HTTP ${response.status}）。`));
       }
-      if (!ark) return await readDoubaoAudio(response);
+      if (!ark) return await readDoubaoAudio(response,onBytes);
       const tracks = (await response.json())?.content?.audios;
       const url = (Array.isArray(tracks) ? tracks[0] : tracks)?.url;
       if (!isSecureUrl(url)) throw new Error('方舟未返回可播放的 HTTPS 音频地址。');
       return url;
     } finally {clearTimeout(session.timeout);}
   }
+  const summaryButton = $('ai-summary-speak');
+  let draft = null, draftLength = 0;
+  const live = playback => playback.button === summaryButton && draft !== null;
+  function reportPlaying(playback) {
+    const count = live(playback) ? ' 段 · 总结生成中' : ' / ' + playback.chunks.length + ' 段';
+    status(`${voiceTitle(playback.config.voice)} 正在朗读 · 第 ${playback.index+1}${count} · 首声 ${playback.firstSound}s`);
+  }
+  function updateSummary(text,complete) {
+    const current = speechPlayback;
+    if (complete && !draft) return false;
+    // The first phrase is time sensitive. Batch subsequent deltas.
+    if (!complete && draft?.length && text.length < draftLength+20) return false;
+    draftLength = text.length;
+    const chunks = splitSpeechText(toSpeechText(text),complete);
+    draft = complete ? null : chunks;
+    summaryButton.hidden = !chunks.length;
+    if (current?.button !== summaryButton) return false;
+    const committed = current.index + (current.waiting ? 0 : current.next ? 2 : 1);
+    // A closing quote can arrive in a separate delta after the sentence terminator.
+    const spoken = chunk => chunk?.replace(/[”’」』）】]+$/u,'');
+    if (current.chunks.slice(0,committed).some((chunk,i) => spoken(chunks[i]) !== spoken(chunk))) {
+      resetSpeech();
+      status('总结内容已调整，点击播放可朗读最新版本。');
+      return true;
+    }
+    current.chunks = chunks;
+    if (current.waiting) {
+      if (current.index < chunks.length) playSpeech(current);
+      else if (complete) {resetSpeech();status('');}
+    } else if (current.state === 'playing') {
+      if (complete) reportPlaying(current);
+      prefetch(current);
+    }
+    return true;
+  }
+  function cancelSummary() {
+    draft = null;
+    resetSpeech();
+  }
+  function prefetch(playback) {
+    if (speechPlayback !== playback || playback.streaming || playback.next || playback.state !== 'playing') return;
+    const text = playback.chunks[playback.index+1];
+    if (!text) return;
+    playback.next = requestSpeechChunk(playback,text).then(result => {
+      // Ark returns a URL. Download it during this segment, then reuse the
+      // same audio element when advancing. No credentials go to the media host.
+      if (typeof result === 'string' && speechPlayback === playback) {
+        const audio = playback.preloaded = new Audio();
+        audio.preload = 'auto';
+        audio.src = result;
+      }
+      return result;
+    }).catch(error => error);
+  }
+  function failSpeech(playback,error) {
+    if (speechPlayback !== playback) return;
+    resetSpeech();
+    status(speechError(error,playback),true);
+  }
+  // Feed MP3 frames to the browser as SSE data arrives. The same response also
+  // provides a Blob for browsers that fail to open the stream. Never re-bill.
+  function streamFirstChunk(playback,audio,text) {
+    const source = new MediaSource(), queue = [];
+    let buffer, finished = false, fallback = false;
+    const active = () => speechPlayback === playback && playback.audio === audio && !fallback;
+    function detach() {
+      queue.length = 0;
+      source.removeEventListener('sourceopen',open);
+      buffer?.removeEventListener('updateend',pump);
+      buffer?.removeEventListener('error',recover);
+      playback.detachStream = null;
+    }
+    function recover() {
+      if (!active()) return;
+      fallback = true;
+      detach();
+      if (playback.firstSound && audio.currentTime > 0) {
+        failSpeech(playback,new Error('音频流中断，请重新播放。'));
+        return;
+      }
+      audio.onerror = null;
+      request.then(blob => {
+        if (!blob || speechPlayback !== playback || playback.audio !== audio) return;
+        releaseUrl(playback.url);
+        playback.url = URL.createObjectURL(blob);
+        audio.onerror = () => failSpeech(playback,new Error('音频加载失败，请稍后重试。'));
+        audio.src = playback.url;
+        if (playback.state !== 'paused') playSpeech(playback);
+      });
+    }
+    function pump() {
+      if (!active() || !buffer || buffer.updating || source.readyState !== 'open') return;
+      try {
+        if (queue.length) buffer.appendBuffer(queue.shift());
+        else if (finished) {source.endOfStream();detach();}
+      } catch {recover();}
+    }
+    function open() {
+      try {
+        buffer = source.addSourceBuffer('audio/mpeg');
+        buffer.addEventListener('updateend',pump);
+        buffer.addEventListener('error',recover);
+        pump();
+      } catch {recover();}
+    }
+    playback.detachStream = detach;
+    source.addEventListener('sourceopen',open,{once:true});
+    playback.streaming = true;
+    const request = requestSpeechChunk(playback,text,bytes => {
+      if (active()) {queue.push(bytes);pump();}
+    }).then(blob => {
+      playback.streaming = false;
+      finished = true;
+      pump();
+      prefetch(playback);
+      return blob;
+    },error => failSpeech(playback,error));
+    audio.onerror = recover;
+    playback.url = URL.createObjectURL(source);
+    audio.src = playback.url;
+    // If attaching the stream fails, the Blob path will own the next play().
+    return () => fallback;
+  }
   function pauseSpeech(playback) {
     playback.state = 'paused';
+    clearTimeout(playback.slowTimer);
     playback.audio?.pause();
     setSpeechButton(playback.button,'paused');
     status('已暂停朗读。');
@@ -259,48 +387,70 @@ function createSpeechPlayer({$,icon,status}) {
     const {button,chunks,index} = playback;
     playback.state = 'loading';
     setSpeechButton(button,'loading');
+    playback.waiting = index >= chunks.length;
+    if (playback.waiting) {
+      if (live(playback)) status('正在等下一句总结…');
+      else {resetSpeech();status('');}
+      return;
+    }
+    let recovering;
     try {
       if (!playback.audio) {
-        status(`正在准备第 ${index+1}/${chunks.length} 段…`);
-        const result = await (playback.next || requestSpeechChunk(playback,chunks[index]));
-        if (speechPlayback !== playback) return;
-        playback.next = null;
-        if (result instanceof Error) throw result;
-        const audio = playback.audio = new Audio();
-        playback.url = typeof result === 'string' ? result : URL.createObjectURL(result);
-        audio.src = playback.url;
-        audio.onended = () => {
+        const ark = isArk(playback.config.voice);
+        if (!playback.firstSound) {
+          playback.started = performance.now();
+          status(ark ? '正在合成首句…' : '正在连接豆包语音…');
+          if (ark) playback.slowTimer = setTimeout(() => {
+            if (speechPlayback === playback && playback.state === 'loading') status('方舟正在生成首句。想更快开口，可切换到豆包 Vivi 或小何。');
+          },4500);
+        } else status(`正在准备第 ${index+1} 段…`);
+        // Warm segments have already been downloaded from the SSE endpoint.
+        const progressive = !ark && !playback.next && window.MediaSource?.isTypeSupported?.('audio/mpeg');
+        let result;
+        if (!progressive) {
+          result = await (playback.next || requestSpeechChunk(playback,chunks[index]));
           if (speechPlayback !== playback) return;
+          playback.next = null;
+          if (result instanceof Error) throw result;
+        }
+        const warm = playback.preloaded;
+        playback.preloaded = null;
+        const audio = playback.audio = warm || new Audio();
+        audio.onended = () => {
+          if (speechPlayback !== playback || playback.audio !== audio) return;
+          playback.detachStream?.();
           releaseUrl(playback.url);
           playback.url = null;
           playback.audio = null;
           playback.index++;
-          if (playback.index === chunks.length) {resetSpeech();status('');}
-          else playSpeech(playback);
+          playSpeech(playback);
         };
-        audio.onerror = () => {
-          if (speechPlayback !== playback) return;
-          resetSpeech();
-          status('音频加载失败，请稍后重试。',true);
-        };
+        if (progressive) recovering = streamFirstChunk(playback,audio,chunks[index]);
+        else {
+          audio.onerror = () => {
+            if (playback.audio === audio) failSpeech(playback,new Error('音频加载失败，请稍后重试。'));
+          };
+          playback.url = typeof result === 'string' ? result : URL.createObjectURL(result);
+          if (!warm || warm.error) audio.src = playback.url;
+        }
       }
-      if (panel.open) {held = playback; pauseSpeech(playback);return;}
+      if (panel.open) {held = playback;pauseSpeech(playback);return;}
       const audio = playback.audio;
       audio.playbackRate = speechConfig.rate;
       await audio.play();
-      if (speechPlayback !== playback || playback.audio !== audio || playback.state === 'paused') return;
+      if (speechPlayback !== playback || playback.audio !== audio || playback.state === 'paused' || recovering?.()) return;
+      clearTimeout(playback.slowTimer);
+      playback.firstSound ??= ((performance.now()-playback.started)/1000).toFixed(1);
       playback.state = 'playing';
       setSpeechButton(button,'playing');
-      status(`${voiceTitle(speechConfig.voice)} 正在朗读 · 第 ${index+1} / ${chunks.length} 段`);
-      // Only prefetch one segment. Keep a failure until that segment is needed.
-      if (!playback.next && index+1 < chunks.length) {
-        playback.next = requestSpeechChunk(playback,chunks[index+1]).catch(error => error);
-      }
+      reportPlaying(playback);
+      prefetch(playback);
     } catch (error) {
-      if (speechPlayback !== playback || playback.state === 'paused') return;
-      if (error.name === 'NotAllowedError' && playback.audio) pauseSpeech(playback);
-      else resetSpeech();
-      status(speechError(error,playback),true);
+      if (speechPlayback !== playback || playback.state === 'paused' || recovering?.()) return;
+      if (error.name === 'NotAllowedError' && playback.audio) {
+        pauseSpeech(playback);
+        status(speechError(error,playback),true);
+      } else failSpeech(playback,error);
     }
   }
   function startSpeech(button,chunks,index = 0,paused = false) {
@@ -320,7 +470,7 @@ function createSpeechPlayer({$,icon,status}) {
       return;
     }
     if (!ready(speechConfig)) {openPicker(true);return;}
-    const chunks = splitSpeechText(toSpeechText(text));
+    const chunks = button === summaryButton && draft ? draft : splitSpeechText(toSpeechText(text));
     if (chunks.length) startSpeech(button,chunks);
   }
 
@@ -372,7 +522,7 @@ function createSpeechPlayer({$,icon,status}) {
     if (stop) return;
     const voice = voices[id];
     if (!samplePath(id) && !confirmed) {
-      const detail = voice.style ? '按风格朗读，声线可能变化。' : voice.speaker ? '使用预置音色。' : '沿用原站提示词，声线可能变化。';
+      const detail = voice.speaker ? '使用预置女声。' : '保留原站旁白风格，使用女声。';
       notice(voiceTitle(id) + ' · ' + detail + (speechConfig.arkKey ? '确认后将试读一句短文。' : '在线试读需在连接设置中填写方舟密钥。'));
       generate.value = id;
       generate.hidden = !speechConfig.arkKey;
@@ -436,7 +586,7 @@ function createSpeechPlayer({$,icon,status}) {
       <button type="button" class="voice-choice" value="${id}" aria-label="选择${voiceTitle(id)}">
         <span class="voice-text"><strong>${name}</strong><span>${voice.tone}</span></span>
         <span class="voice-wave" aria-hidden="true">${waveform}</span>
-        <span class="voice-source" hidden>${voice.style ? '风格朗读' : '预置音色'}</span>
+        <span class="voice-source" hidden>${voice.style ? '风格女声' : '预置女声'}</span>
         <span class="voice-tick">${icon('i-voice-check')}</span>
       </button>`;
     rows.set(id,row);
@@ -489,7 +639,7 @@ function createSpeechPlayer({$,icon,status}) {
     changeSamples(null);
     try {
       localStorage.removeItem(packKey);
-      notice('已移除浏览器中的样音，家常和爽朗改用风格朗读。');
+      notice('已移除浏览器中的样音，家常和爽朗改用预置女声朗读。');
     } catch {notice('已在本页移除样音，请在浏览器中清除本站数据。',true);}
   });
   fileInput.addEventListener('change',async () => {
@@ -620,5 +770,5 @@ function createSpeechPlayer({$,icon,status}) {
   refresh();
   $('ai-summary-speak').addEventListener('click',event => speak($('ai-output').textContent,event.currentTarget));
   if (location.hash === '#voices') openPicker();
-  return {speak,setSpeechButton,resetSpeech};
+  return {speak,setSpeechButton,resetSpeech,updateSummary,cancelSummary};
 }

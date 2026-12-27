@@ -12,7 +12,7 @@
   <link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png?v=20261206">
   <meta name="apple-mobile-web-app-title" content="卡兹克">
   <script>try{var t=localStorage.getItem('khazix-catalog.theme');if(t==='dark'||t==='light')document.documentElement.dataset.theme=t;}catch(e){}</script>
-  <link rel="stylesheet" href="css/app.css?v=20261227-voices2">
+  <link rel="stylesheet" href="css/app.css?v=20261227-fast3">
 </head>
 <body>
   <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -263,14 +263,14 @@
       <div class="voice-groups">
         <section aria-labelledby="ark-heading">
           <div class="voice-section-title">
-            <h3 id="ark-heading">火山方舟 <span>Seed-Audio 1.5</span></h3>
+            <h3 id="ark-heading">火山方舟 <span>Seed-Audio 1.5 · 分段</span></h3>
             <button id="voice-import" type="button" class="voice-link" aria-describedby="speech-note">导入样音</button>
             <input id="voice-file" type="file" accept=".json,application/json" hidden>
           </div>
           <div id="ark-voices"></div>
         </section>
         <section aria-labelledby="doubao-heading">
-          <h3 id="doubao-heading">豆包语音 <span>TTS 2.0</span></h3>
+          <h3 id="doubao-heading">豆包语音 <span>TTS 2.0 · 快速朗读</span></h3>
           <div id="doubao-voices"></div>
         </section>
       </div>
@@ -286,7 +286,7 @@
         <label for="speech-ark-key">火山方舟 API Key</label>
         <input id="speech-ark-key" type="password" autocomplete="off" spellcheck="false" placeholder="用于家常、爽朗、方舟 Vivi 和初代旁白">
         <label class="speech-remember"><input id="speech-remember-ark" type="checkbox">在此浏览器记住方舟密钥</label>
-        <p class="ai-hint">直连方舟。家常和爽朗默认按风格朗读，有样音时会把对应人声随每段正文发给方舟。</p>
+        <p class="ai-hint">直连方舟。家常和爽朗使用预置女声，导入样音后会把对应人声随每段正文发给方舟。</p>
         <label for="speech-key">豆包语音 API Key</label>
         <input id="speech-key" type="password" autocomplete="off" spellcheck="false" placeholder="用于豆包 Vivi 和小何">
         <label class="speech-remember"><input id="speech-remember" type="checkbox">在此浏览器记住豆包密钥</label>
@@ -303,7 +303,7 @@
     <p id="speech-settings-status" role="status" aria-live="polite"></p>
   </dialog>
   <noscript><p class="error">请启用 JavaScript 以加载和筛选目录。</p></noscript>
-  <script src="js/speech.js?v=20261227-voices2"></script>
-  <script src="js/app.js?v=20261227-voices2"></script>
+  <script src="js/speech.js?v=20261227-fast3"></script>
+  <script src="js/app.js?v=20261227-fast3"></script>
 </body>
 </html>

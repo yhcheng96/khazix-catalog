@@ -288,12 +288,12 @@
       $('ai-status').textContent = message;
       $('ai-status').dataset.error = String(error);
     }
-    const {speak,setSpeechButton,resetSpeech} = createSpeechPlayer({$,icon,status});
+    const {speak,setSpeechButton,resetSpeech,updateSummary,cancelSummary} = createSpeechPlayer({$,icon,status});
     function updateFollowupSend() {
       $('ai-followup-send').disabled = Boolean(pending) || !$('ai-followup-input').value.trim();
     }
     function resetFollowup() {
-      resetSpeech();
+      cancelSummary();
       chatMessages = [];
       $('ai-chat-messages').replaceChildren();
       $('ai-followup').hidden = true;
@@ -387,6 +387,7 @@
     }
     function cancel(message) {
       if (!pending) return;
+      if (pending.kind === 'summary') cancelSummary();
       pending.renderer.flush();
       pending.renderer.stop();
       pending.controller.abort();
@@ -413,7 +414,7 @@
       let headersAt, loadedAt, firstAt;
       function timing() {
         const seconds = (point) => ((point-started)/1000).toFixed(1)+'s';
-        return [loadedAt ? '正文 '+seconds(loadedAt) : '',headersAt ? '连接 '+seconds(headersAt) : '',firstAt ? '首字 '+seconds(firstAt) : '', '总用时 '+seconds(performance.now())].filter(Boolean).join(' · ');
+        return [loadedAt ? '正文 '+seconds(loadedAt) : '',headersAt ? '连接 '+seconds(headersAt) : '',firstAt ? '首字 '+seconds(firstAt) : '', '总结用时 '+seconds(performance.now())].filter(Boolean).join(' · ');
       }
       function receive(text) {
         if (pending !== request) return;
@@ -422,6 +423,7 @@
           status('正在生成…');
         }
         request.renderer.update(text);
+        updateSummary(text,false);
       }
       pending = request;
       let timeout;
@@ -471,10 +473,11 @@
         cache.set(cacheKey,saved);
         if (cache.size > 20) cache.delete(cache.keys().next().value);
         showResult(saved);
-        status('');
+        if (!updateSummary(text,true)) status('');
       } catch (error) {
         if (pending !== request) return;
         request.renderer.flush();
+        cancelSummary();
         if (!loadedAt) $('ai-source-note').textContent = '完整正文暂不可用';
         $('ai-timing').textContent = timing();
         status(request.timedOut ? '90 秒未收到新内容，已停止等待，请重试。' : error.name === 'AbortError' ? '已停止生成。' : error instanceof TypeError ? (loadedAt ? '无法连接 OpenAI，请检查网络及浏览器的跨域访问限制。' : '无法加载正文文件，请检查网络后重试。') : error.message,true);
