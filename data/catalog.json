@@ -1,10 +1,10 @@
 {
   "source": "@Khazix0918",
   "timezone": "Asia/Shanghai",
-  "checked_at": "2026-12-25 12:31",
-  "newest_post_id": "2136307479030149436",
+  "checked_at": "2026-12-28 12:31",
+  "newest_post_id": "2137396383787466846",
   "oldest_post_id": "2010583610324140081",
-  "coverage_note": "覆盖公开接口可见的 @Khazix0918 非转发帖，时间范围 2026-01-12 13:24 至 2026-12-25 11:46（Asia/Shanghai）。共入库 985 条（已合并 80 条同一帖的编辑快照；原始抓取 918 条，此后按例行监控新增 148 条）。账号公开 tweet_count 约 981；对 2026-01-12 之前、以及转发（is:retweet）的搜索与时间线查询均返回空，差额可能来自转发、已删除帖或接口不可见的更早内容，不编造未拉到的帖。2026-01-12 至 2026-11-18 期间按月分页已翻到没有 next_token；用户时间线交叉核对补上了少量搜索遗漏。X Article 均已回填标题、preview 与 article id。2026-11-19 起按例行监控追加新帖。",
+  "coverage_note": "覆盖公开接口可见的 @Khazix0918 非转发帖，时间范围 2026-01-12 13:24 至 2026-12-28 11:53（Asia/Shanghai）。共入库 986 条（已合并 80 条同一帖的编辑快照；原始抓取 918 条，此后按例行监控新增 149 条）。账号公开 tweet_count 约 981；对 2026-01-12 之前、以及转发（is:retweet）的搜索与时间线查询均返回空，差额可能来自转发、已删除帖或接口不可见的更早内容，不编造未拉到的帖。2026-01-12 至 2026-11-18 期间按月分页已翻到没有 next_token；用户时间线交叉核对补上了少量搜索遗漏。X Article 均已回填标题、preview 与 article id。2026-11-19 起按例行监控追加新帖。",
   "taxonomy": {
     "forms": [
       {
@@ -68,21 +68,29 @@
   },
   "counts": {
     "by_form": {
+      "article": 210,
       "main": 258,
-      "article": 209,
       "reply": 501,
       "note": 17
     },
     "by_topic": {
+      "industry": 97,
       "workflow": 79,
       "misc": 464,
       "model-review": 122,
-      "industry": 96,
       "hiring": 12,
       "creation": 46,
       "tools": 166
     },
     "by_form_topic": {
+      "article": {
+        "industry": 62,
+        "workflow": 39,
+        "model-review": 32,
+        "creation": 10,
+        "tools": 65,
+        "hiring": 2
+      },
       "main": {
         "workflow": 19,
         "model-review": 61,
@@ -91,14 +99,6 @@
         "creation": 21,
         "tools": 67,
         "industry": 30
-      },
-      "article": {
-        "workflow": 39,
-        "industry": 61,
-        "model-review": 32,
-        "creation": 10,
-        "tools": 65,
-        "hiring": 2
       },
       "reply": {
         "misc": 397,
@@ -112,12 +112,24 @@
         "misc": 17
       }
     },
-    "total": 985,
-    "articles": 209,
+    "total": 986,
+    "articles": 210,
     "raw_fetched": 918,
     "edit_snapshots_collapsed": 80
   },
   "items": [
+    {
+      "id": "2137396383787466846",
+      "created_at_shanghai": "2026-12-28 11:53",
+      "form": "article",
+      "topic": "industry",
+      "topic_secondary": "creation",
+      "title": "2027年的AI影视创作，我看到了三种不同的未来。",
+      "summary": "最近两周，我跟不少做影视的朋友聊了一圈，不止原生AI影像的朋友，也有传统影视的朋友，也看了不少非常有意思的技术和作品。\n很有意思的点是，两边感觉都在齐头并进，用自己的方式，迈向那个交汇点。",
+      "url": "https://x.com/Khazix0918/status/2137396383787466846",
+      "article_url": "https://x.com/i/article/2137388936398045184",
+      "likes": 54
+    },
     {
       "id": "2136307479030149436",
       "created_at_shanghai": "2026-12-25 11:46",
