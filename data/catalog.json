@@ -1,10 +1,10 @@
 {
   "source": "@Khazix0918",
   "timezone": "Asia/Shanghai",
-  "checked_at": "2026-12-28 12:31",
-  "newest_post_id": "2137396383787466846",
+  "checked_at": "2026-12-29 14:36",
+  "newest_post_id": "2137783884465201645",
   "oldest_post_id": "2010583610324140081",
-  "coverage_note": "覆盖公开接口可见的 @Khazix0918 非转发帖，时间范围 2026-01-12 13:24 至 2026-12-28 11:53（Asia/Shanghai）。共入库 986 条（已合并 80 条同一帖的编辑快照；原始抓取 918 条，此后按例行监控新增 149 条）。账号公开 tweet_count 约 981；对 2026-01-12 之前、以及转发（is:retweet）的搜索与时间线查询均返回空，差额可能来自转发、已删除帖或接口不可见的更早内容，不编造未拉到的帖。2026-01-12 至 2026-11-18 期间按月分页已翻到没有 next_token；用户时间线交叉核对补上了少量搜索遗漏。X Article 均已回填标题、preview 与 article id。2026-11-19 起按例行监控追加新帖。",
+  "coverage_note": "覆盖公开接口可见的 @Khazix0918 非转发帖，时间范围 2026-01-12 13:24 至 2026-12-29 13:32（Asia/Shanghai）。共入库 987 条（已合并 80 条同一帖的编辑快照；原始抓取 918 条，此后按例行监控新增 150 条）。账号公开 tweet_count 约 981；对 2026-01-12 之前、以及转发（is:retweet）的搜索与时间线查询均返回空，差额可能来自转发、已删除帖或接口不可见的更早内容，不编造未拉到的帖。2026-01-12 至 2026-11-18 期间按月分页已翻到没有 next_token；用户时间线交叉核对补上了少量搜索遗漏。X Article 均已回填标题、preview 与 article id。2026-11-19 起按例行监控追加新帖。",
   "taxonomy": {
     "forms": [
       {
@@ -68,14 +68,14 @@
   },
   "counts": {
     "by_form": {
-      "article": 210,
+      "article": 211,
       "main": 258,
       "reply": 501,
       "note": 17
     },
     "by_topic": {
       "industry": 97,
-      "workflow": 79,
+      "workflow": 80,
       "misc": 464,
       "model-review": 122,
       "hiring": 12,
@@ -85,7 +85,7 @@
     "by_form_topic": {
       "article": {
         "industry": 62,
-        "workflow": 39,
+        "workflow": 40,
         "model-review": 32,
         "creation": 10,
         "tools": 65,
@@ -112,12 +112,24 @@
         "misc": 17
       }
     },
-    "total": 986,
-    "articles": 210,
+    "total": 987,
+    "articles": 211,
     "raw_fetched": 918,
     "edit_snapshots_collapsed": 80
   },
   "items": [
+    {
+      "id": "2137783884465201645",
+      "created_at_shanghai": "2026-12-29 13:32",
+      "form": "article",
+      "topic": "workflow",
+      "topic_secondary": "creation",
+      "title": "毫无保留地分享一下，我们折腾了一整年的AI+短视频的全套工作流。",
+      "summary": "最近，有很多小伙伴在我们短视频下面问，我们的视频到底是怎么做出来的。\n \n讲道理...我知道我的短视频一直做的不是很好，但每次视频下面没有多少人关注主题，然后都一堆人问怎么制作的我实在有点绷不住= =",
+      "url": "https://x.com/Khazix0918/status/2137783884465201645",
+      "article_url": "https://x.com/i/article/2137760546988654592",
+      "likes": 272
+    },
     {
       "id": "2137396383787466846",
       "created_at_shanghai": "2026-12-28 11:53",
