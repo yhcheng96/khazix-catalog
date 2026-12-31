@@ -1,0 +1,9 @@
+{
+  "post_id": "2138563618853552341",
+  "source_url": "https://x.com/Khazix0918/status/2138563618853552341",
+  "title": "@Greata1616 其实从制作难度上来说，这个要比清明上河图难太多了，因为涉及到角色动画，一旦涉及到角色动画，你就开始有角色设定，要有表演，要有情绪，光角色设定，我就出了不下10版，最后定的这个。然后还要涉及到建模，鹈鹕不是人类，所以鹈鹕的骨骼绑定跟人类是不一样的，但是你又要做拟人化，而且中间还有羽毛的设定，那这又有很多的麻烦的点。\n那相比一下，清明上河图是纯静态建筑，然后有运镜在里面动，那其实是一个非常简单的事，而且不涉及到叙事，就是你的镜头想怎么动就怎么动，无所谓，反正最后拼起来就行了。但是这个里面其实就涉及到剧本分镜和叙事了，我做的也并不好，我也在慢慢学习，但是讲道理，它比那个东西难多了。而且你需要非常的清楚你想要表达什么。\n所以这个片子我将近是做了5天的时间，清明上河图那个我只需要24个小时，这其实是完全不一样的。",
+  "content_text": "其实从制作难度上来说，这个要比清明上河图难太多了，因为涉及到角色动画，一旦涉及到角色动画，你就开始有角色设定，要有表演，要有情绪，光角色设定，我就出了不下10版，最后定的这个。然后还要涉及到建模，鹈鹕不是人类，所以鹈鹕的骨骼绑定跟人类是不一样的，但是你又要做拟人化，而且中间还有羽毛的设定，那这又有很多的麻烦的点。\n那相比一下，清明上河图是纯静态建筑，然后有运镜在里面动，那其实是一个非常简单的事，而且不涉及到叙事，就是你的镜头想怎么动就怎么动，无所谓，反正最后拼起来就行了。但是这个里面其实就涉及到剧本分镜和叙事了，我做的也并不好，我也在慢慢学习，但是讲道理，它比那个东西难多了。而且你需要非常的清楚你想要表达什么。\n所以这个片子我将近是做了5天的时间，清明上河图那个我只需要24个小时，这其实是完全不一样的。",
+  "fetched_at": "2026-12-31 20:30 Asia/Shanghai",
+  "status": "complete",
+  "reason": "connectors/x getUsersPosts since_id=2138549042108084612 with post.fields including note_post; the interface auto-added note_tweet. The text field is truncated and ends mid-sentence at 「而且中间还有羽毛」. note_tweet.text is the full long-post body and continues through 「这其实是完全不一样的。」 Used note_tweet.text, not the truncated text field. note_tweet.text does not include the leading reply mention @Greata1616, which appears only on the truncated text field; the mention was not prepended, so content_text is the expanded field verbatim. No article field. The replied-to post 2138553791322710364 by @Greata1616 was not concatenated; relationship: replied_to. Image OCR and video transcripts were not stored. edit_history_tweet_ids is only this post id, so the source was not edited. Completeness judged from note_tweet being the expanded long-post field and ending at the post's closing sentence, not from character count."
+}
