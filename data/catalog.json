@@ -1,10 +1,10 @@
 {
   "source": "@Khazix0918",
   "timezone": "Asia/Shanghai",
-  "checked_at": "2026-12-29 14:36",
-  "newest_post_id": "2137783884465201645",
+  "checked_at": "2026-12-31 12:35",
+  "newest_post_id": "2138483403771240897",
   "oldest_post_id": "2010583610324140081",
-  "coverage_note": "覆盖公开接口可见的 @Khazix0918 非转发帖，时间范围 2026-01-12 13:24 至 2026-12-29 13:32（Asia/Shanghai）。共入库 987 条（已合并 80 条同一帖的编辑快照；原始抓取 918 条，此后按例行监控新增 150 条）。账号公开 tweet_count 约 981；对 2026-01-12 之前、以及转发（is:retweet）的搜索与时间线查询均返回空，差额可能来自转发、已删除帖或接口不可见的更早内容，不编造未拉到的帖。2026-01-12 至 2026-11-18 期间按月分页已翻到没有 next_token；用户时间线交叉核对补上了少量搜索遗漏。X Article 均已回填标题、preview 与 article id。2026-11-19 起按例行监控追加新帖。",
+  "coverage_note": "覆盖公开接口可见的 @Khazix0918 非转发帖，时间范围 2026-01-12 13:24 至 2026-12-31 11:52（Asia/Shanghai）。共入库 988 条（已合并 80 条同一帖的编辑快照；原始抓取 918 条，此后按例行监控新增 151 条）。账号公开 tweet_count 约 981；对 2026-01-12 之前、以及转发（is:retweet）的搜索与时间线查询均返回空，差额可能来自转发、已删除帖或接口不可见的更早内容，不编造未拉到的帖。2026-01-12 至 2026-11-18 期间按月分页已翻到没有 next_token；用户时间线交叉核对补上了少量搜索遗漏。X Article 均已回填标题、preview 与 article id。2026-11-19 起按例行监控追加新帖。",
   "taxonomy": {
     "forms": [
       {
@@ -68,13 +68,13 @@
   },
   "counts": {
     "by_form": {
-      "article": 211,
+      "article": 212,
       "main": 258,
       "reply": 501,
       "note": 17
     },
     "by_topic": {
-      "industry": 97,
+      "industry": 98,
       "workflow": 80,
       "misc": 464,
       "model-review": 122,
@@ -84,7 +84,7 @@
     },
     "by_form_topic": {
       "article": {
-        "industry": 62,
+        "industry": 63,
         "workflow": 40,
         "model-review": 32,
         "creation": 10,
@@ -112,12 +112,24 @@
         "misc": 17
       }
     },
-    "total": 987,
-    "articles": 211,
+    "total": 988,
+    "articles": 212,
     "raw_fetched": 918,
     "edit_snapshots_collapsed": 80
   },
   "items": [
+    {
+      "id": "2138483403771240897",
+      "created_at_shanghai": "2026-12-31 11:52",
+      "form": "article",
+      "topic": "industry",
+      "topic_secondary": null,
+      "title": "2027，欢迎来到AI时代的乱纪元。",
+      "summary": "今天是2026年的最后一天了。\n这一年，过得实在是有点恍惚。\n坦率的讲，本来想写一篇年终总结，跟大家回顾一下这一年AI行业发生的那些事情，再聊聊我对2027年的一些展望。",
+      "url": "https://x.com/Khazix0918/status/2138483403771240897",
+      "article_url": "https://x.com/i/article/2138482305018871808",
+      "likes": 80
+    },
     {
       "id": "2137783884465201645",
       "created_at_shanghai": "2026-12-29 13:32",
