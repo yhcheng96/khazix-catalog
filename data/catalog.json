@@ -1,10 +1,10 @@
 {
   "source": "@Khazix0918",
   "timezone": "Asia/Shanghai",
-  "checked_at": "2026-12-31 12:35",
-  "newest_post_id": "2138483403771240897",
+  "checked_at": "2026-12-31 16:32",
+  "newest_post_id": "2138549042108084612",
   "oldest_post_id": "2010583610324140081",
-  "coverage_note": "覆盖公开接口可见的 @Khazix0918 非转发帖，时间范围 2026-01-12 13:24 至 2026-12-31 11:52（Asia/Shanghai）。共入库 988 条（已合并 80 条同一帖的编辑快照；原始抓取 918 条，此后按例行监控新增 151 条）。账号公开 tweet_count 约 981；对 2026-01-12 之前、以及转发（is:retweet）的搜索与时间线查询均返回空，差额可能来自转发、已删除帖或接口不可见的更早内容，不编造未拉到的帖。2026-01-12 至 2026-11-18 期间按月分页已翻到没有 next_token；用户时间线交叉核对补上了少量搜索遗漏。X Article 均已回填标题、preview 与 article id。2026-11-19 起按例行监控追加新帖。",
+  "coverage_note": "覆盖公开接口可见的 @Khazix0918 非转发帖，时间范围 2026-01-12 13:24 至 2026-12-31 16:13（Asia/Shanghai）。共入库 989 条（已合并 80 条同一帖的编辑快照；原始抓取 918 条，此后按例行监控新增 152 条）。账号公开 tweet_count 约 981；对 2026-01-12 之前、以及转发（is:retweet）的搜索与时间线查询均返回空，差额可能来自转发、已删除帖或接口不可见的更早内容，不编造未拉到的帖。2026-01-12 至 2026-11-18 期间按月分页已翻到没有 next_token；用户时间线交叉核对补上了少量搜索遗漏。X Article 均已回填标题、preview 与 article id。2026-11-19 起按例行监控追加新帖。",
   "taxonomy": {
     "forms": [
       {
@@ -69,7 +69,7 @@
   "counts": {
     "by_form": {
       "article": 212,
-      "main": 258,
+      "main": 259,
       "reply": 501,
       "note": 17
     },
@@ -79,7 +79,7 @@
       "misc": 464,
       "model-review": 122,
       "hiring": 12,
-      "creation": 46,
+      "creation": 47,
       "tools": 166
     },
     "by_form_topic": {
@@ -96,7 +96,7 @@
         "model-review": 61,
         "misc": 50,
         "hiring": 10,
-        "creation": 21,
+        "creation": 22,
         "tools": 67,
         "industry": 30
       },
@@ -112,12 +112,24 @@
         "misc": 17
       }
     },
-    "total": 988,
+    "total": 989,
     "articles": 212,
     "raw_fetched": 918,
     "edit_snapshots_collapsed": 80
   },
   "items": [
+    {
+      "id": "2138549042108084612",
+      "created_at_shanghai": "2026-12-31 16:13",
+      "form": "main",
+      "topic": "creation",
+      "topic_secondary": null,
+      "title": "如果一定要给2026年的AI贯穿全年的事件的话，我觉得就是，鹈鹕骑车。\n如果，把一整年的鹈鹕骑车，全部串起来，会是什么样子？\n于是，我花了几天的时间，用纯3D+渲染，做了这么一支2分43 秒的动画。\n片子里，我给鹈鹕办了场展，11件贯穿全年作品，请了两位观众，一只小鹈鹕，和它妈妈。 https://t.co/XHXHyf1ui7",
+      "summary": "如果一定要给2026年的AI贯穿全年的事件的话，我觉得就是，鹈鹕骑车。\n如果，把一整年的鹈鹕骑车，全部串起来，会是什么样子？\n于是，我花了几天的时间，用纯3D+渲染，做了这么一支2分43 秒的动画。\n片子里，我给鹈鹕办了场展，11件贯穿全年作品，请了两位观众，一只小鹈鹕，和它妈妈。 https://t.co/XHXHyf1ui7",
+      "url": "https://x.com/Khazix0918/status/2138549042108084612",
+      "article_url": null,
+      "likes": 59
+    },
     {
       "id": "2138483403771240897",
       "created_at_shanghai": "2026-12-31 11:52",

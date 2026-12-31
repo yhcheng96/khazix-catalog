@@ -1,0 +1,9 @@
+{
+  "post_id": "2138549042108084612",
+  "source_url": "https://x.com/Khazix0918/status/2138549042108084612",
+  "title": "如果一定要给2026年的AI贯穿全年的事件的话，我觉得就是，鹈鹕骑车。\n如果，把一整年的鹈鹕骑车，全部串起来，会是什么样子？\n于是，我花了几天的时间，用纯3D+渲染，做了这么一支2分43 秒的动画。\n片子里，我给鹈鹕办了场展，11件贯穿全年作品，请了两位观众，一只小鹈鹕，和它妈妈。 https://t.co/XHXHyf1ui7",
+  "content_text": "如果一定要给2026年的AI贯穿全年的事件的话，我觉得就是，鹈鹕骑车。\n如果，把一整年的鹈鹕骑车，全部串起来，会是什么样子？\n于是，我花了几天的时间，用纯3D+渲染，做了这么一支2分43 秒的动画。\n片子里，我给鹈鹕办了场展，11件贯穿全年作品，请了两位观众，一只小鹈鹕，和它妈妈。\n而最后的作品，我把它留在了片子的最后几秒，大家一定要看到最后。\nAI时代，最温柔的、最珍贵的，应该就是人与人之间那朴素的情感了。\n再见，2026。\n各位，新年快乐。",
+  "fetched_at": "2026-12-31 16:34 Asia/Shanghai",
+  "status": "complete",
+  "reason": "connectors/x getPostsById and getUsersPosts with post.fields including note_post; the interface auto-added note_tweet. The text field is the opening and ends with the video t.co link https://t.co/XHXHyf1ui7. note_tweet.text is the full long-post body and continues after the exhibition sentence with 「而最后的作品，我把它留在了片子的最后几秒……各位，新年快乐。」 Used note_tweet.text, not the truncated text field. No article field. No referenced posts, so nothing quoted or replied-to was concatenated. Video transcript and image OCR were not stored as the post text. edit_history_tweet_ids is only this post id, so the source was not edited. Completeness judged from note_tweet being the expanded long-post field and ending at the post closing lines, not from character count."
+}
