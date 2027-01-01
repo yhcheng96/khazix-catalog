@@ -1,0 +1,9 @@
+{
+  "post_id": "2138684532178235470",
+  "source_url": "https://x.com/Khazix0918/status/2138684532178235470",
+  "title": "@Mulight 新年快乐！！",
+  "content_text": "@Mulight 新年快乐！！",
+  "fetched_at": "2027-01-01 08:27 Asia/Shanghai",
+  "status": "complete",
+  "reason": "connectors/x getUsersPosts since_id=2138563618853552341, getPostsByIds, and getPostsById with post.fields including note_post and article; the interface auto-added note_tweet and article. No note_post/note_tweet and no article field present. Used field=text, which is the whole short reply \"@Mulight 新年快乐！！\". display_text_range is [9, 15], covering the reply text after the leading mention, and the text is not truncated. The replied-to post 2138645548022546586 by @Mulight (「@Khazix0918 新年快乐，卡兹克老师」) was not concatenated; relationship: replied_to, in conversation 2138549042108084612 under the pelican animation post. Image OCR and video transcripts were not stored. edit_history_tweet_ids is only this post id, so the source was not edited. Completeness judged from the absence of a long-post or article field and from display_text_range matching the returned text, not from character count."
+}

@@ -1,10 +1,10 @@
 {
   "source": "@Khazix0918",
   "timezone": "Asia/Shanghai",
-  "checked_at": "2026-12-31 20:29",
-  "newest_post_id": "2138563618853552341",
+  "checked_at": "2027-01-01 08:27",
+  "newest_post_id": "2138684532178235470",
   "oldest_post_id": "2010583610324140081",
-  "coverage_note": "覆盖公开接口可见的 @Khazix0918 非转发帖，时间范围 2026-01-12 13:24 至 2026-12-31 17:11（Asia/Shanghai）。共入库 990 条（已合并 80 条同一帖的编辑快照；原始抓取 918 条，此后按例行监控新增 153 条）。账号公开 tweet_count 约 981；对 2026-01-12 之前、以及转发（is:retweet）的搜索与时间线查询均返回空，差额可能来自转发、已删除帖或接口不可见的更早内容，不编造未拉到的帖。2026-01-12 至 2026-11-18 期间按月分页已翻到没有 next_token；用户时间线交叉核对补上了少量搜索遗漏。X Article 均已回填标题、preview 与 article id。2026-11-19 起按例行监控追加新帖。",
+  "coverage_note": "覆盖公开接口可见的 @Khazix0918 非转发帖，时间范围 2026-01-12 13:24 至 2027-01-01 01:11（Asia/Shanghai）。共入库 991 条（已合并 80 条同一帖的编辑快照；原始抓取 918 条，此后按例行监控新增 154 条）。账号公开 tweet_count 约 981；对 2026-01-12 之前、以及转发（is:retweet）的搜索与时间线查询均返回空，差额可能来自转发、已删除帖或接口不可见的更早内容，不编造未拉到的帖。2026-01-12 至 2026-11-18 期间按月分页已翻到没有 next_token；用户时间线交叉核对补上了少量搜索遗漏。X Article 均已回填标题、preview 与 article id。2026-11-19 起按例行监控追加新帖。",
   "taxonomy": {
     "forms": [
       {
@@ -70,13 +70,13 @@
     "by_form": {
       "article": 212,
       "main": 259,
-      "reply": 502,
+      "reply": 503,
       "note": 17
     },
     "by_topic": {
       "industry": 98,
       "workflow": 80,
-      "misc": 464,
+      "misc": 465,
       "model-review": 122,
       "hiring": 12,
       "creation": 48,
@@ -101,7 +101,7 @@
         "industry": 30
       },
       "reply": {
-        "misc": 397,
+        "misc": 398,
         "model-review": 29,
         "workflow": 21,
         "creation": 16,
@@ -112,12 +112,24 @@
         "misc": 17
       }
     },
-    "total": 990,
+    "total": 991,
     "articles": 212,
     "raw_fetched": 918,
     "edit_snapshots_collapsed": 80
   },
   "items": [
+    {
+      "id": "2138684532178235470",
+      "created_at_shanghai": "2027-01-01 01:11",
+      "form": "reply",
+      "topic": "misc",
+      "topic_secondary": null,
+      "title": "@Mulight 新年快乐！！",
+      "summary": "回复 @Mulight：新年快乐！！",
+      "url": "https://x.com/Khazix0918/status/2138684532178235470",
+      "article_url": null,
+      "likes": 1
+    },
     {
       "id": "2138563618853552341",
       "created_at_shanghai": "2026-12-31 17:11",
